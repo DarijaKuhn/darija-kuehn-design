@@ -31,25 +31,28 @@ type Book = {
   img: string;
   author: string;
   cat: Cat;
+  readUrl: string; // free online reading / download
 };
 
+const GB = (q: string) => `https://www.google.com/search?tbm=bks&q=${encodeURIComponent(q)}`;
+
 const BOOKS: Book[] = [
-  { id: "history2", img: "https://propovednik.my1.ru/Buch-Titel/Buch_Istorija_Hristianstva-2.jpg", author: "Justo L. González", cat: "early" },
-  { id: "history1", img: "https://propovednik.my1.ru/Buch-Titel/Buch_Istorija_Hristianstva-1.jpg", author: "Justo L. González", cat: "early" },
-  { id: "answers", img: "https://propovednik.my1.ru/Buch-Titel/Buch_Kniga_otwetow.jpg", author: "Ken Ham, Andrew Snelling, Carl Wieland", cat: "apologetics" },
-  { id: "cults", img: "https://propovednik.my1.ru/Buch-Titel/Buch_Kulti_i_mirovie_religii.jpg", author: "Nikolai Porublev", cat: "apologetics" },
-  { id: "twobabylons", img: "https://propovednik.my1.ru/Buch-Titel/Buch_Dva_Vavilona.jpg", author: "Alexander Hislop", cat: "apologetics" },
-  { id: "antiquities", img: "https://propovednik.my1.ru/Buch-Titel/Buch_Iudejskie_drevnosti-tom_1.jpg", author: "Flavius Josephus", cat: "early" },
-  { id: "jewishwar", img: "https://propovednik.my1.ru/Buch-Titel/Buch_Iudejskaya_vojna-1.jpg", author: "Flavius Josephus", cat: "early" },
-  { id: "homiletics", img: "https://propovednik.my1.ru/Buch-Titel/Buch_Gomiletika_1.jpg", author: "", cat: "homiletics" },
-  { id: "prophets", img: "https://propovednik.my1.ru/Buch-Titel/Buch_Ostorozhno_proroki.jpg", author: "Wolfgang Bühne", cat: "apologetics" },
-  { id: "fire", img: "https://propovednik.my1.ru/Buch-Titel/Buch_Igra_s_ognjom-1.jpg", author: "Wolfgang Bühne", cat: "apologetics" },
-  { id: "luther", img: "https://propovednik.my1.ru/Buch-Titel/Buch_Na_sem_stoju.jpg", author: "Roland Bainton", cat: "reformation" },
-  { id: "otspeaks", img: "https://propovednik.my1.ru/Buch-Titel/Buch_Vethij_Savet_govorit.jpg", author: "Samuel J. Schultz", cat: "ot" },
-  { id: "ntsurvey", img: "https://propovednik.my1.ru/Buch-Titel/Buch_Obsor_Novogo-Zaveta.jpg", author: "Merrill C. Tenney", cat: "nt" },
-  { id: "hermeneutics", img: "https://propovednik.my1.ru/Buch-Titel/Buch_Germenewtika.jpg", author: "Henry A. Virkler", cat: "hermeneutics" },
-  { id: "howtoread", img: "https://propovednik.my1.ru/Buch-Titel/Buch_Kak_zitaty_Bibliju.png", author: "Gordon D. Fee, Douglas Stuart", cat: "hermeneutics" },
-  { id: "ntexegesis", img: "https://propovednik.my1.ru/Buch-Titel/Buch_Ekzegetika_Novogo_Zaveta.jpg", author: "Gordon D. Fee", cat: "hermeneutics" },
+  { id: "history2", img: "https://propovednik.my1.ru/Buch-Titel/Buch_Istorija_Hristianstva-2.jpg", author: "Justo L. González", cat: "early", readUrl: GB("Гонсалес История христианства том 2") },
+  { id: "history1", img: "https://propovednik.my1.ru/Buch-Titel/Buch_Istorija_Hristianstva-1.jpg", author: "Justo L. González", cat: "early", readUrl: GB("Гонсалес История христианства том 1") },
+  { id: "answers", img: "https://propovednik.my1.ru/Buch-Titel/Buch_Kniga_otwetow.jpg", author: "Ken Ham, Andrew Snelling, Carl Wieland", cat: "apologetics", readUrl: GB("Кен Хэм Книга ответов") },
+  { id: "cults", img: "https://propovednik.my1.ru/Buch-Titel/Buch_Kulti_i_mirovie_religii.jpg", author: "Nikolai Porublev", cat: "apologetics", readUrl: GB("Порублев Культы и мировые религии") },
+  { id: "twobabylons", img: "https://propovednik.my1.ru/Buch-Titel/Buch_Dva_Vavilona.jpg", author: "Alexander Hislop", cat: "apologetics", readUrl: "https://archive.org/details/twobabylonsorpap0000alex_r5k4" },
+  { id: "antiquities", img: "https://propovednik.my1.ru/Buch-Titel/Buch_Iudejskie_drevnosti-tom_1.jpg", author: "Flavius Josephus", cat: "early", readUrl: "https://archive.org/details/antiquities-of-the-jews-by-josephus" },
+  { id: "jewishwar", img: "https://propovednik.my1.ru/Buch-Titel/Buch_Iudejskaya_vojna-1.jpg", author: "Flavius Josephus", cat: "early", readUrl: "https://archive.org/details/completeworksofj1900jose" },
+  { id: "homiletics", img: "https://propovednik.my1.ru/Buch-Titel/Buch_Gomiletika_1.jpg", author: "", cat: "homiletics", readUrl: GB("Гомилетика учебное пособие") },
+  { id: "prophets", img: "https://propovednik.my1.ru/Buch-Titel/Buch_Ostorozhno_proroki.jpg", author: "Wolfgang Bühne", cat: "apologetics", readUrl: GB("Wolfgang Bühne Vorsicht Propheten") },
+  { id: "fire", img: "https://propovednik.my1.ru/Buch-Titel/Buch_Igra_s_ognjom-1.jpg", author: "Wolfgang Bühne", cat: "apologetics", readUrl: GB("Wolfgang Bühne Spiel mit dem Feuer") },
+  { id: "luther", img: "https://propovednik.my1.ru/Buch-Titel/Buch_Na_sem_stoju.jpg", author: "Roland Bainton", cat: "reformation", readUrl: GB("Бейнтон На сём стою Жизнь Мартина Лютера") },
+  { id: "otspeaks", img: "https://propovednik.my1.ru/Buch-Titel/Buch_Vethij_Savet_govorit.jpg", author: "Samuel J. Schultz", cat: "ot", readUrl: GB("Шульц Ветхий Завет говорит") },
+  { id: "ntsurvey", img: "https://propovednik.my1.ru/Buch-Titel/Buch_Obsor_Novogo-Zaveta.jpg", author: "Merrill C. Tenney", cat: "nt", readUrl: GB("Тенни Обзор Нового Завета") },
+  { id: "hermeneutics", img: "https://propovednik.my1.ru/Buch-Titel/Buch_Germenewtika.jpg", author: "Henry A. Virkler", cat: "hermeneutics", readUrl: GB("Вирклер Герменевтика") },
+  { id: "howtoread", img: "https://propovednik.my1.ru/Buch-Titel/Buch_Kak_zitaty_Bibliju.png", author: "Gordon D. Fee, Douglas Stuart", cat: "hermeneutics", readUrl: GB("Фи Стюарт Как читать Библию и видеть всю её ценность") },
+  { id: "ntexegesis", img: "https://propovednik.my1.ru/Buch-Titel/Buch_Ekzegetika_Novogo_Zaveta.jpg", author: "Gordon D. Fee", cat: "hermeneutics", readUrl: GB("Гордон Фи Экзегетика Нового Завета") },
 ];
 
 type Info = { title: string; desc: string; long: string };
@@ -237,6 +240,15 @@ function Books() {
                     >
                       {isOpen ? t("pages.books.readLess") : t("pages.books.readMore")} {isOpen ? "↑" : "↓"}
                     </button>
+                    <a
+                      href={b.readUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="btn btn-primary"
+                      style={{ display: "inline-block", marginTop: 12, fontSize: 14, padding: "8px 20px" }}
+                    >
+                      {t("pages.books.readFree")} →
+                    </a>
                   </div>
                 </div>
               );
