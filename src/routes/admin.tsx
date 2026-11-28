@@ -918,6 +918,35 @@ const PATH_LABELS: Record<string, string> = {
   "/datenschutz": "Datenschutz",
 };
 
+// Шкала «человек в месяц»: 0 → 10 → 30 → 70 → 100 → 300 → 1000 → более 1000.
+// Между метками — равномерные полосы, чтобы количество читалось с одного взгляда.
+const MONTH_NAMES = ["янв", "фев", "мар", "апр", "май", "июн", "июл", "авг", "сен", "окт", "ноя", "дек"];
+const SCALE_STOPS = [0, 10, 30, 70, 100, 300, 1000, 2000]; // 2000 — верх невидимой полосы «1000+»
+const SCALE_LABELS = ["0", "10", "30", "70", "100", "300", "1000", "1000+"];
+
+function scaleToPercent(v: number): number {
+  const n = SCALE_STOPS.length - 1;
+  const top = SCALE_STOPS[n] ?? 2000;
+  if (v >= top) return 100;
+  for (let i = 0; i < n; i++) {
+    const lo = SCALE_STOPS[i] ?? 0;
+    const hi = SCALE_STOPS[i + 1] ?? top;
+    if (v <= hi) {
+      const t = hi > lo ? (v - lo) / (hi - lo) : 0;
+      return ((i + t) / n) * 100;
+    }
+  }
+  return 100;
+}
+
+function monthLabel(key: string): string {
+  const parts = key.split("-");
+  const y = Number(parts[0]);
+  const m = Number(parts[1]);
+  const name = MONTH_NAMES[(m || 1) - 1] ?? "";
+  return `${name} ${String(y).slice(2)}`;
+}
+
 function StatsTab({ password, onError }: { password: string; onError: (m: string) => void }) {
   const [loading, setLoading] = useState(true);
   const [stats, setStats] = useState<Awaited<ReturnType<typeof fetchStats>> | null>(null);
@@ -947,6 +976,32 @@ function StatsTab({ password, onError }: { password: string; onError: (m: string
     return Object.entries(stats.daily).sort((a, b) => a[0].localeCompare(b[0])).slice(-30);
   }, [stats]);
   const maxDaily = Math.max(1, ...last30.map(([, v]) => v.views));
+  const monthly = useMemo(() => {
+    if (!stats) return [] as [string, { views: number; unique: number }][];
+    const map = new Map<string, { views: number; unique: number }>();
+    for (const [day, v] of Object.entries(stats.daily)) {
+      const m = day.slice(0, 7);
+      const cur = map.get(m) ?? { views: 0, unique: 0 };
+      cur.views += v.views;
+      cur.unique += v.unique;
+      map.set(m, cur);
+    }
+    if (map.size === 0) return [];
+    const keys = [...map.keys()].sort();
+    const first = keys[0] ?? "";
+    const last = keys[keys.length - 1] ?? "";
+    const [fy, fm] = first.split("-").map(Number);
+    const [ly, lm] = last.split("-").map(Number);
+    const out: [string, { views: number; unique: number }][] = [];
+    let y = fy, m = fm;
+    while (y < ly || (y === ly && m <= lm)) {
+      const key = `${y}-${String(m).padStart(2, "0")}`;
+      out.push([key, map.get(key) ?? { views: 0, unique: 0 }]);
+      m += 1;
+      if (m > 12) { m = 1; y += 1; }
+    }
+    return out;
+  }, [stats]);
 
   if (loading) return <p>Загрузка статистики…</p>;
   if (!stats) return <p>Нет данных.</p>;
@@ -990,6 +1045,54 @@ function StatsTab({ password, onError }: { password: string; onError: (m: string
           <span>{last30[0]?.[0]}</span>
           <span>{last30[last30.length - 1]?.[0]}</span>
         </div>
+      </div>
+
+      <div style={styles.card} data-admin-card>
+        <h2 style={styles.h2}>👥 Посетителей в месяц</h2>
+        {monthly.length === 0 ? (
+          <p style={styles.empty}>Пока нет данных.</p>
+        ) : (
+          <>
+            <div style={{ display: "flex", gap: 8 }}>
+              <div style={{ position: "relative", width: 46, height: 220, flexShrink: 0 }}>
+                {SCALE_LABELS.map((lab, i) => (
+                  <div key={lab} style={{
+                    position: "absolute", right: 4,
+                    bottom: `calc(${(i / (SCALE_LABELS.length - 1)) * 100}% - 6px)`,
+                    fontSize: 11, color: "#888", lineHeight: "12px",
+                  }}>{lab}</div>
+                ))}
+              </div>
+              <div style={{ position: "relative", flex: 1, height: 220, borderLeft: "1px solid #d8d8d0", borderBottom: "1px solid #d8d8d0" }}>
+                {SCALE_LABELS.map((lab, i) => i > 0 && (
+                  <div key={lab} style={{
+                    position: "absolute", left: 0, right: 0,
+                    bottom: `${(i / (SCALE_LABELS.length - 1)) * 100}%`,
+                    borderTop: "1px dashed #e8e8e0",
+                  }} />
+                ))}
+                <div style={{ position: "absolute", inset: 0, display: "flex", alignItems: "flex-end", gap: 6 }}>
+                  {monthly.map(([m, v]) => (
+                    <div key={m} title={`${monthLabel(m)}: ${v.unique.toLocaleString("ru")} уникальных · ${v.views.toLocaleString("ru")} посещений`}
+                         style={{ flex: 1, height: `${scaleToPercent(v.unique)}%`, minHeight: v.unique > 0 ? 3 : 0, background: "linear-gradient(180deg, #3f8a3b, #2a5c27)", borderRadius: "4px 4px 0 0" }} />
+                  ))}
+                </div>
+              </div>
+            </div>
+            <div style={{ display: "flex", gap: 6, marginLeft: 54, marginTop: 6 }}>
+              {monthly.map(([m, v]) => (
+                <div key={m} style={{ flex: 1, textAlign: "center", fontSize: 11, color: "#888", minWidth: 0 }}>
+                  <div style={{ whiteSpace: "nowrap", overflow: "hidden", textOverflow: "ellipsis" }}>{monthLabel(m)}</div>
+                  <div style={{ fontWeight: 700, color: "#2a5c27", fontSize: 12 }}>{v.unique.toLocaleString("ru")}</div>
+                </div>
+              ))}
+            </div>
+            <p style={{ fontSize: 12, color: "#888", margin: "10px 0 0" }}>
+              Шкала: до 10 · до 30 · до 70 · до 100 · до 300 · до 1000 · более 1000 человек в месяц.
+              Считаются уникальные посетители за день, сложенные по месяцам.
+            </p>
+          </>
+        )}
       </div>
 
       <div style={styles.card} data-admin-card>
