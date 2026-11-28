@@ -475,7 +475,33 @@
         "ot": "Ancien Testament"
       },
       "readLess": "Réduire",
-      "readFree": "Lire gratuitement"
+      "readFree": "Lire gratuitement",
+      "moreDownloads": "Autres livres à télécharger",
+      "download": "Télécharger"
     }
+  },
+  "ui": {
+    "versesTitle": "Poèmes",
+    "versesEyebrow": "Poésie chrétienne",
+    "search": "Rechercher par titre, auteur, texte…",
+    "category": "Catégorie :",
+    "sort": "Tri :",
+    "byCategory": "Par catégorie",
+    "byTitle": "Par titre",
+    "byAuthor": "Par auteur",
+    "nothing": "Aucun résultat.",
+    "all": "Tous",
+    "total": "Total",
+    "source": "Poèmes recueillis sur le site",
+    "photos": "Photos",
+    "gallery": "Galerie",
+    "galleryH1": "Photos de la vie de l'église",
+    "noPhotos": "Aucune photo pour le moment.",
+    "close": "Fermer",
+    "notFound": "Page introuvable",
+    "home": "Retour à l'accueil",
+    "error": "Une erreur s'est produite",
+    "retry": "Réessayer",
+    "accessibility": "Accessibilité"
   }
 }

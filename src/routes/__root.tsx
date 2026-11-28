@@ -20,6 +20,7 @@ import { loadContent } from "@/lib/site-content";
 
 function NotFoundComponent() {
   const pathname = useLocation({ select: (location) => location.pathname });
+  const { t } = useI18n();
 
   if (pathname === "/index") {
     return <Navigate to="/" replace />;
@@ -29,8 +30,8 @@ function NotFoundComponent() {
     <div style={{ minHeight: "100vh", display: "grid", placeItems: "center", padding: 24 }}>
       <div style={{ textAlign: "center" }}>
         <h1 style={{ fontSize: 64, margin: 0 }}>404</h1>
-        <p style={{ color: "#7a9076" }}>Страница не найдена</p>
-        <Link to="/" className="btn btn-primary" style={{ display: "inline-block", marginTop: 16 }}>На главную</Link>
+        <p style={{ color: "#7a9076" }}>{t("ui.notFound")}</p>
+        <Link to="/" className="btn btn-primary" style={{ display: "inline-block", marginTop: 16 }}>{t("ui.home")}</Link>
       </div>
     </div>
   );
@@ -39,11 +40,12 @@ function NotFoundComponent() {
 function ErrorComponent({ error, reset }: ErrorComponentProps) {
   console.error(error);
   const router = useRouter();
+  const { t } = useI18n();
   return (
     <div style={{ minHeight: "100vh", display: "grid", placeItems: "center", padding: 24 }}>
       <div style={{ textAlign: "center" }}>
-        <h1>Что-то пошло не так</h1>
-        <button className="btn btn-primary" onClick={() => { router.invalidate(); reset(); }}>Попробовать снова</button>
+        <h1>{t("ui.error")}</h1>
+        <button className="btn btn-primary" onClick={() => { router.invalidate(); reset(); }}>{t("ui.retry")}</button>
       </div>
     </div>
   );
@@ -305,7 +307,7 @@ function Footer() {
             <h4>{t("footer.legal")}</h4>
             <Link to="/impressum">{t("legal.impressumTitle")}</Link>
             <Link to="/datenschutz">{t("legal.datenschutzTitle")}</Link>
-            <Link to="/barrierefreiheit">Barrierefreiheit</Link>
+            <Link to="/barrierefreiheit">{t("ui.accessibility")}</Link>
             <p style={{ marginTop: 10, fontSize: 12, color: "rgba(255,255,255,.55)", lineHeight: 1.6 }}>
               Vereinsregister: <strong>Amtsgericht Dresden, VR 4186</strong><br />
               Vorstand (§ 26 BGB): <strong>Piotr Iks</strong> (1. Vors.), <strong>Artur Root</strong> (2. Vors.)<br />

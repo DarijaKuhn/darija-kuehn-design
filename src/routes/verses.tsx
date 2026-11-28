@@ -76,14 +76,14 @@ function VersesPage() {
         <div className="page-breadcrumb-inner container">
           <Link to="/">{t("legal.breadcrumbHome")}</Link>
           <span>›</span>
-          <span className="crumb-here">Стихи</span>
+          <span className="crumb-here">{t("ui.versesTitle")}</span>
         </div>
       </div>
 
       <section className="section section-white">
         <div className="container">
-          <div className="label" style={{ marginBottom: 8 }}>Христианская поэзия</div>
-          <h1 className="section-h" style={{ marginBottom: 8 }}>Стихи</h1>
+          <div className="label" style={{ marginBottom: 8 }}>{t("ui.versesEyebrow")}</div>
+          <h1 className="section-h" style={{ marginBottom: 8 }}>{t("ui.versesTitle")}</h1>
           <p style={{ maxWidth: 720, color: "#556" }}>
             Собрание христианских стихов о вере, покаянии, любви к Богу и ближнему,
             Голгофе, небесной жизни и повседневных размышлениях верующего сердца.
@@ -104,7 +104,7 @@ function VersesPage() {
           >
             <input
               type="search"
-              placeholder="Поиск по названию, автору, тексту…"
+              placeholder={t("ui.search")}
               value={query}
               onChange={(e) => setQuery(e.target.value)}
               style={{
@@ -117,13 +117,13 @@ function VersesPage() {
               }}
             />
             <label style={{ display: "inline-flex", alignItems: "center", gap: 8, fontSize: 14 }}>
-              <span>Категория:</span>
+              <span>{t("ui.category")}</span>
               <select
                 value={category}
                 onChange={(e) => setCategory(e.target.value)}
                 style={{ padding: "8px 16px", border: "1px solid #ccc", borderRadius: 999, background: "#fff", fontSize: 14 }}
               >
-                <option value="all">Все ({allPoems.length})</option>
+                <option value="all">{t("ui.all")} ({allPoems.length})</option>
                 {categories.map((c) => (
                   <option key={c} value={c}>
                     {c} ({allPoems.filter((p) => p.category === c).length})
@@ -132,21 +132,21 @@ function VersesPage() {
               </select>
             </label>
             <label style={{ display: "inline-flex", alignItems: "center", gap: 8, fontSize: 14 }}>
-              <span>Сортировка:</span>
+              <span>{t("ui.sort")}</span>
               <select
                 value={sortBy}
                 onChange={(e) => setSortBy(e.target.value as SortKey)}
                 style={{ padding: "8px 16px", border: "1px solid #ccc", borderRadius: 999, background: "#fff", fontSize: 14 }}
               >
-                <option value="category">По категории</option>
-                <option value="title">По названию</option>
-                <option value="author">По автору</option>
+                <option value="category">{t("ui.byCategory")}</option>
+                <option value="title">{t("ui.byTitle")}</option>
+                <option value="author">{t("ui.byAuthor")}</option>
               </select>
             </label>
           </div>
 
           {filtered.length === 0 ? (
-            <p style={{ color: "#666" }}>Ничего не найдено.</p>
+            <p style={{ color: "#666" }}>{t("ui.nothing")}</p>
           ) : (
             <div style={{ display: "grid", gap: 14 }}>
               {filtered.map((p, i) => {
@@ -211,7 +211,7 @@ function VersesPage() {
           )}
 
           <p style={{ marginTop: 30, fontSize: 12, color: "#888" }}>
-            Стихи собраны с сайта{" "}
+            {t("ui.source")}{" "}
             <a
               href="https://propovednik.my1.ru/board/"
               target="_blank"
@@ -220,7 +220,7 @@ function VersesPage() {
             >
               propovednik.my1.ru
             </a>
-            . Всего: {allPoems.length}.
+            . {t("ui.total")}: {allPoems.length}.
           </p>
         </div>
       </section>

@@ -29,14 +29,14 @@ function Gallery() {
         <div className="page-breadcrumb-inner container">
           <Link to="/">{t("legal.breadcrumbHome")}</Link>
           <span>›</span>
-          <span className="crumb-here">Fotos</span>
+          <span className="crumb-here">{t("ui.photos")}</span>
         </div>
       </div>
 
       <section className="section section-bg">
         <div className="container">
-          <div className="label" style={{ marginBottom: 8 }}>Galerie</div>
-          <h1 className="section-h">Fotos aus dem Gemeindeleben</h1>
+          <div className="label" style={{ marginBottom: 8 }}>{t("ui.gallery")}</div>
+          <h1 className="section-h">{t("ui.galleryH1")}</h1>
           <LocalPhotos onOpen={(src, alt) => setLightbox({ src, alt, caption: alt })} />
         </div>
       </section>
@@ -59,7 +59,7 @@ function Gallery() {
           <button
             type="button"
             onClick={(e) => { e.stopPropagation(); setLightbox(null); }}
-            aria-label="Schließen"
+            aria-label={t("ui.close")}
             style={{
               position: "absolute", top: 16, right: 20, background: "rgba(255,255,255,.15)",
               color: "#fff", border: "1px solid rgba(255,255,255,.3)", borderRadius: 999,
@@ -87,7 +87,7 @@ function LocalPhotos({ onOpen }: { onOpen: (src: string, alt: string) => void })
     });
   }, [items, category, sortOrder]);
 
-  if (items.length === 0) return <p style={{ color: "var(--muted-fg, #555)", marginTop: 12 }}>Noch keine Fotos hochgeladen.</p>;
+  if (items.length === 0) return <p style={{ color: "var(--muted-fg, #555)", marginTop: 12 }}>{t("ui.noPhotos")}</p>;
 
   const selectStyle: React.CSSProperties = { padding: "8px 16px", border: "1px solid #ccc", borderRadius: 999, background: "#fff", fontSize: 14 };
 

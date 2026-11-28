@@ -475,7 +475,33 @@
         "ot": "Eski Ahit"
       },
       "readLess": "Daha az göster",
-      "readFree": "Ücretsiz oku"
+      "readFree": "Ücretsiz oku",
+      "moreDownloads": "İndirilebilir diğer kitaplar",
+      "download": "İndir"
     }
+  },
+  "ui": {
+    "versesTitle": "Şiirler",
+    "versesEyebrow": "Hristiyan şiiri",
+    "search": "Başlık, yazar, metin ile ara…",
+    "category": "Kategori:",
+    "sort": "Sıralama:",
+    "byCategory": "Kategoriye göre",
+    "byTitle": "Başlığa göre",
+    "byAuthor": "Yazara göre",
+    "nothing": "Hiçbir şey bulunamadı.",
+    "all": "Tümü",
+    "total": "Toplam",
+    "source": "Şiirler şu siteden derlendi",
+    "photos": "Fotoğraflar",
+    "gallery": "Galeri",
+    "galleryH1": "Kilise yaşamından fotoğraflar",
+    "noPhotos": "Henüz fotoğraf yüklenmedi.",
+    "close": "Kapat",
+    "notFound": "Sayfa bulunamadı",
+    "home": "Ana sayfaya",
+    "error": "Bir şeyler ters gitti",
+    "retry": "Tekrar dene",
+    "accessibility": "Erişilebilirlik"
   }
 }

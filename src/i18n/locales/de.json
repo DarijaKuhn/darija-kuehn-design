@@ -475,7 +475,33 @@
         "ot": "Altes Testament"
       },
       "readLess": "Weniger anzeigen",
-      "readFree": "Kostenlos lesen"
+      "readFree": "Kostenlos lesen",
+      "moreDownloads": "Weitere Bücher zum Herunterladen",
+      "download": "Herunterladen"
     }
+  },
+  "ui": {
+    "versesTitle": "Gedichte",
+    "versesEyebrow": "Christliche Poesie",
+    "search": "Suche nach Titel, Autor, Text…",
+    "category": "Kategorie:",
+    "sort": "Sortierung:",
+    "byCategory": "Nach Kategorie",
+    "byTitle": "Nach Titel",
+    "byAuthor": "Nach Autor",
+    "nothing": "Nichts gefunden.",
+    "all": "Alle",
+    "total": "Insgesamt",
+    "source": "Gedichte gesammelt von der Website",
+    "photos": "Fotos",
+    "gallery": "Galerie",
+    "galleryH1": "Fotos aus dem Gemeindeleben",
+    "noPhotos": "Noch keine Fotos hochgeladen.",
+    "close": "Schließen",
+    "notFound": "Seite nicht gefunden",
+    "home": "Zur Startseite",
+    "error": "Etwas ist schiefgelaufen",
+    "retry": "Erneut versuchen",
+    "accessibility": "Barrierefreiheit"
   }
 }

@@ -475,7 +475,33 @@
         "ot": "התנ״ך"
       },
       "readLess": "הצג פחות",
-      "readFree": "קרא בחינם"
+      "readFree": "קרא בחינם",
+      "moreDownloads": "ספרים נוספים להורדה",
+      "download": "הורדה"
     }
+  },
+  "ui": {
+    "versesTitle": "שירים",
+    "versesEyebrow": "שירה נוצרית",
+    "search": "חיפוש לפי כותרת, מחבר, טקסט…",
+    "category": "קטגוריה:",
+    "sort": "מיון:",
+    "byCategory": "לפי קטגוריה",
+    "byTitle": "לפי כותרת",
+    "byAuthor": "לפי מחבר",
+    "nothing": "לא נמצא דבר.",
+    "all": "הכול",
+    "total": "סך הכול",
+    "source": "השירים נאספו מהאתר",
+    "photos": "תמונות",
+    "gallery": "גלריה",
+    "galleryH1": "תמונות מחיי הקהילה",
+    "noPhotos": "עדיין לא הועלו תמונות.",
+    "close": "סגור",
+    "notFound": "הדף לא נמצא",
+    "home": "לדף הבית",
+    "error": "משהו השתבש",
+    "retry": "נסה שוב",
+    "accessibility": "נגישות"
   }
 }

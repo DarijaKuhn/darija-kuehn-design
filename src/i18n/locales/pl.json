@@ -475,7 +475,33 @@
         "ot": "Stary Testament"
       },
       "readLess": "Pokaż mniej",
-      "readFree": "Czytaj za darmo"
+      "readFree": "Czytaj za darmo",
+      "moreDownloads": "Więcej książek do pobrania",
+      "download": "Pobierz"
     }
+  },
+  "ui": {
+    "versesTitle": "Wiersze",
+    "versesEyebrow": "Poezja chrześcijańska",
+    "search": "Szukaj po tytule, autorze, tekście…",
+    "category": "Kategoria:",
+    "sort": "Sortowanie:",
+    "byCategory": "Według kategorii",
+    "byTitle": "Według tytułu",
+    "byAuthor": "Według autora",
+    "nothing": "Nic nie znaleziono.",
+    "all": "Wszystkie",
+    "total": "Łącznie",
+    "source": "Wiersze zebrane ze strony",
+    "photos": "Zdjęcia",
+    "gallery": "Galeria",
+    "galleryH1": "Zdjęcia z życia zboru",
+    "noPhotos": "Nie przesłano jeszcze zdjęć.",
+    "close": "Zamknij",
+    "notFound": "Nie znaleziono strony",
+    "home": "Na stronę główną",
+    "error": "Coś poszło nie tak",
+    "retry": "Spróbuj ponownie",
+    "accessibility": "Dostępność"
   }
 }

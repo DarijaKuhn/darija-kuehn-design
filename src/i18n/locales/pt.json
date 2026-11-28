@@ -475,7 +475,33 @@
         "ot": "Antigo Testamento"
       },
       "readLess": "Mostrar menos",
-      "readFree": "Ler gratuitamente"
+      "readFree": "Ler gratuitamente",
+      "moreDownloads": "Mais livros para baixar",
+      "download": "Baixar"
     }
+  },
+  "ui": {
+    "versesTitle": "Poemas",
+    "versesEyebrow": "Poesia cristã",
+    "search": "Pesquisar por título, autor, texto…",
+    "category": "Categoria:",
+    "sort": "Ordenar:",
+    "byCategory": "Por categoria",
+    "byTitle": "Por título",
+    "byAuthor": "Por autor",
+    "nothing": "Nada encontrado.",
+    "all": "Todos",
+    "total": "Total",
+    "source": "Poemas reunidos do site",
+    "photos": "Fotos",
+    "gallery": "Galeria",
+    "galleryH1": "Fotos da vida da igreja",
+    "noPhotos": "Ainda não há fotos.",
+    "close": "Fechar",
+    "notFound": "Página não encontrada",
+    "home": "Ir para o início",
+    "error": "Algo deu errado",
+    "retry": "Tentar novamente",
+    "accessibility": "Acessibilidade"
   }
 }

@@ -475,7 +475,33 @@
         "ot": "Vechiul Testament"
       },
       "readLess": "Arată mai puțin",
-      "readFree": "Citește gratuit"
+      "readFree": "Citește gratuit",
+      "moreDownloads": "Alte cărți de descărcat",
+      "download": "Descarcă"
     }
+  },
+  "ui": {
+    "versesTitle": "Poezii",
+    "versesEyebrow": "Poezie creștină",
+    "search": "Caută după titlu, autor, text…",
+    "category": "Categorie:",
+    "sort": "Sortare:",
+    "byCategory": "După categorie",
+    "byTitle": "După titlu",
+    "byAuthor": "După autor",
+    "nothing": "Nu s-a găsit nimic.",
+    "all": "Toate",
+    "total": "Total",
+    "source": "Poezii adunate de pe site-ul",
+    "photos": "Fotografii",
+    "gallery": "Galerie",
+    "galleryH1": "Fotografii din viața bisericii",
+    "noPhotos": "Încă nu există fotografii.",
+    "close": "Închide",
+    "notFound": "Pagina nu a fost găsită",
+    "home": "La pagina principală",
+    "error": "Ceva n-a mers bine",
+    "retry": "Încearcă din nou",
+    "accessibility": "Accesibilitate"
   }
 }

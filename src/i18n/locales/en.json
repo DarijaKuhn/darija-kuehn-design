@@ -475,7 +475,33 @@
         "ot": "Old Testament"
       },
       "readLess": "Show less",
-      "readFree": "Read for free"
+      "readFree": "Read for free",
+      "moreDownloads": "More books to download",
+      "download": "Download"
     }
+  },
+  "ui": {
+    "versesTitle": "Poems",
+    "versesEyebrow": "Christian poetry",
+    "search": "Search by title, author, text…",
+    "category": "Category:",
+    "sort": "Sort:",
+    "byCategory": "By category",
+    "byTitle": "By title",
+    "byAuthor": "By author",
+    "nothing": "Nothing found.",
+    "all": "All",
+    "total": "Total",
+    "source": "Poems collected from",
+    "photos": "Photos",
+    "gallery": "Gallery",
+    "galleryH1": "Photos from church life",
+    "noPhotos": "No photos uploaded yet.",
+    "close": "Close",
+    "notFound": "Page not found",
+    "home": "Go to home page",
+    "error": "Something went wrong",
+    "retry": "Try again",
+    "accessibility": "Accessibility"
   }
 }

@@ -38,6 +38,7 @@ export function I18nProvider({ children }: { children: ReactNode }) {
   useEffect(() => {
     const onChange = (lng: string) => setLangState(lng as Lang);
     i18nInstance.on("languageChanged", onChange);
+    setLangState(i18nInstance.language as Lang);
     return () => {
       i18nInstance.off("languageChanged", onChange);
     };

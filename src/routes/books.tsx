@@ -2,6 +2,7 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { useEffect, useState } from "react";
 import { useI18n } from "@/i18n";
 import { loadContent, type Book as LocalBook } from "@/lib/site-content";
+import BOOKS_I18N from "@/data/books-i18n.json";
 
 export const Route = createFileRoute("/books")({
   component: Books,
@@ -179,8 +180,8 @@ const TXT: TxtByLang = {
 
 function Books() {
   const { t, lang } = useI18n();
-  const items = TXT[lang] ?? TXT.de;
-  const fallbackNotice = lang !== "de" && lang !== "en" && lang !== "ru";
+  const items = TXT[lang] ?? (BOOKS_I18N as TxtByLang)[lang === "syr" ? "ar" : lang] ?? TXT.de;
+  const fallbackNotice = false;
   const [open, setOpen] = useState<Record<string, boolean>>({});
 
   return (
@@ -260,20 +261,21 @@ function Books() {
 }
 
 function LocalBooks() {
+  const { t } = useI18n();
   const [items, setItems] = useState<LocalBook[]>([]);
   useEffect(() => { loadContent().then((c) => setItems(c.books)); }, []);
   if (items.length === 0) return null;
   return (
     <section className="section section-white" style={{ borderTop: "1px solid #eee" }}>
       <div className="container">
-        <h2 className="section-h" style={{ marginBottom: 20 }}>Weitere Bücher zum Herunterladen</h2>
+        <h2 className="section-h" style={{ marginBottom: 20 }}>{t("pages.books.moreDownloads")}</h2>
         <div style={{ display: "grid", gap: 16 }}>
           {items.map((b) => (
             <article key={b.id} style={{ padding: 20, border: "1px solid #e2e2dc", borderRadius: 20, background: "#fff", boxShadow: "0 2px 10px rgba(0,0,0,.04)" }}>
               <h3 style={{ margin: "0 0 4px", fontSize: 18 }}>{b.title}</h3>
               <div style={{ fontSize: 13, color: "#666", marginBottom: 8 }}>{b.author}</div>
               {b.description && <p style={{ margin: "0 0 10px", fontSize: 14 }}>{b.description}</p>}
-              <a href={b.fileUrl} target="_blank" rel="noopener noreferrer" className="btn btn-primary">Herunterladen</a>
+              <a href={b.fileUrl} target="_blank" rel="noopener noreferrer" className="btn btn-primary">{t("pages.books.download")}</a>
             </article>
           ))}
         </div>
