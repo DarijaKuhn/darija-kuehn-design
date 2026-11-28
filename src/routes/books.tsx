@@ -37,22 +37,22 @@ type Book = {
 const GB = (q: string) => `https://www.google.com/search?tbm=bks&q=${encodeURIComponent(q)}`;
 
 const BOOKS: Book[] = [
-  { id: "history2", img: "https://propovednik.my1.ru/Buch-Titel/Buch_Istorija_Hristianstva-2.jpg", author: "Justo L. González", cat: "early", readUrl: GB("Гонсалес История христианства том 2") },
-  { id: "history1", img: "https://propovednik.my1.ru/Buch-Titel/Buch_Istorija_Hristianstva-1.jpg", author: "Justo L. González", cat: "early", readUrl: GB("Гонсалес История христианства том 1") },
-  { id: "answers", img: "https://propovednik.my1.ru/Buch-Titel/Buch_Kniga_otwetow.jpg", author: "Ken Ham, Andrew Snelling, Carl Wieland", cat: "apologetics", readUrl: GB("Кен Хэм Книга ответов") },
-  { id: "cults", img: "https://propovednik.my1.ru/Buch-Titel/Buch_Kulti_i_mirovie_religii.jpg", author: "Nikolai Porublev", cat: "apologetics", readUrl: "https://www.blagovestnik.org/books/00283.htm" },
+  { id: "history2", img: "https://propovednik.my1.ru/Buch-Titel/Buch_Istorija_Hristianstva-2.jpg", author: "Justo L. González", cat: "early", readUrl: "https://soteria.ru/s682/" },
+  { id: "history1", img: "https://propovednik.my1.ru/Buch-Titel/Buch_Istorija_Hristianstva-1.jpg", author: "Justo L. González", cat: "early", readUrl: "https://soteria.ru/s680/" },
+  { id: "answers", img: "https://propovednik.my1.ru/Buch-Titel/Buch_Kniga_otwetow.jpg", author: "Ken Ham, Andrew Snelling, Carl Wieland", cat: "apologetics", readUrl: "https://soteria.ru/s2597/" },
+  { id: "cults", img: "https://propovednik.my1.ru/Buch-Titel/Buch_Kulti_i_mirovie_religii.jpg", author: "Nikolai Porublev", cat: "apologetics", readUrl: "https://soteria.ru/s1192/" },
   { id: "twobabylons", img: "https://propovednik.my1.ru/Buch-Titel/Buch_Dva_Vavilona.jpg", author: "Alexander Hislop", cat: "apologetics", readUrl: "https://archive.org/details/twobabylonsorpap0000alex_r5k4" },
-  { id: "antiquities", img: "https://propovednik.my1.ru/Buch-Titel/Buch_Iudejskie_drevnosti-tom_1.jpg", author: "Flavius Josephus", cat: "early", readUrl: "https://archive.org/details/antiquities-of-the-jews-by-josephus" },
-  { id: "jewishwar", img: "https://propovednik.my1.ru/Buch-Titel/Buch_Iudejskaya_vojna-1.jpg", author: "Flavius Josephus", cat: "early", readUrl: "https://archive.org/details/completeworksofj1900jose" },
+  { id: "antiquities", img: "https://propovednik.my1.ru/Buch-Titel/Buch_Iudejskie_drevnosti-tom_1.jpg", author: "Flavius Josephus", cat: "early", readUrl: "https://soteria.ru/s3122/" },
+  { id: "jewishwar", img: "https://propovednik.my1.ru/Buch-Titel/Buch_Iudejskaya_vojna-1.jpg", author: "Flavius Josephus", cat: "early", readUrl: "https://soteria.ru/s3158/" },
   { id: "homiletics", img: "https://propovednik.my1.ru/Buch-Titel/Buch_Gomiletika_1.jpg", author: "", cat: "homiletics", readUrl: "https://www.blagovestnik.org/books/00212.htm" },
-  { id: "prophets", img: "https://propovednik.my1.ru/Buch-Titel/Buch_Ostorozhno_proroki.jpg", author: "Wolfgang Bühne", cat: "apologetics", readUrl: "https://www.blagovestnik.org/books/00066.htm" },
+  { id: "prophets", img: "https://propovednik.my1.ru/Buch-Titel/Buch_Ostorozhno_proroki.jpg", author: "Wolfgang Bühne", cat: "apologetics", readUrl: "https://soteria.ru/s3954/" },
   { id: "fire", img: "https://propovednik.my1.ru/Buch-Titel/Buch_Igra_s_ognjom-1.jpg", author: "Wolfgang Bühne", cat: "apologetics", readUrl: "https://www.blagovestnik.org/books/00021.htm" },
-  { id: "luther", img: "https://propovednik.my1.ru/Buch-Titel/Buch_Na_sem_stoju.jpg", author: "Roland Bainton", cat: "reformation", readUrl: GB("Бейнтон На сём стою Жизнь Мартина Лютера") },
-  { id: "otspeaks", img: "https://propovednik.my1.ru/Buch-Titel/Buch_Vethij_Savet_govorit.jpg", author: "Samuel J. Schultz", cat: "ot", readUrl: GB("Шульц Ветхий Завет говорит") },
+  { id: "luther", img: "https://propovednik.my1.ru/Buch-Titel/Buch_Na_sem_stoju.jpg", author: "Roland Bainton", cat: "reformation", readUrl: "https://soteria.ru/s1407/" },
+  { id: "otspeaks", img: "https://propovednik.my1.ru/Buch-Titel/Buch_Vethij_Savet_govorit.jpg", author: "Samuel J. Schultz", cat: "ot", readUrl: "https://soteria.ru/s3458/" },
   { id: "ntsurvey", img: "https://propovednik.my1.ru/Buch-Titel/Buch_Obsor_Novogo-Zaveta.jpg", author: "Merrill C. Tenney", cat: "nt", readUrl: GB("Тенни Обзор Нового Завета") },
-  { id: "hermeneutics", img: "https://propovednik.my1.ru/Buch-Titel/Buch_Germenewtika.jpg", author: "Henry A. Virkler", cat: "hermeneutics", readUrl: "https://www.blagovestnik.org/books/00250.htm" },
-  { id: "howtoread", img: "https://propovednik.my1.ru/Buch-Titel/Buch_Kak_zitaty_Bibliju.png", author: "Gordon D. Fee, Douglas Stuart", cat: "hermeneutics", readUrl: GB("Фи Стюарт Как читать Библию и видеть всю её ценность") },
-  { id: "ntexegesis", img: "https://propovednik.my1.ru/Buch-Titel/Buch_Ekzegetika_Novogo_Zaveta.jpg", author: "Gordon D. Fee", cat: "hermeneutics", readUrl: GB("Гордон Фи Экзегетика Нового Завета") },
+  { id: "hermeneutics", img: "https://propovednik.my1.ru/Buch-Titel/Buch_Germenewtika.jpg", author: "Henry A. Virkler", cat: "hermeneutics", readUrl: "https://soteria.ru/s1910/" },
+  { id: "howtoread", img: "https://propovednik.my1.ru/Buch-Titel/Buch_Kak_zitaty_Bibliju.png", author: "Gordon D. Fee, Douglas Stuart", cat: "hermeneutics", readUrl: "https://soteria.ru/s3454/" },
+  { id: "ntexegesis", img: "https://propovednik.my1.ru/Buch-Titel/Buch_Ekzegetika_Novogo_Zaveta.jpg", author: "Gordon D. Fee", cat: "hermeneutics", readUrl: "https://soteria.ru/s1914/" },
 ];
 
 type Info = { title: string; desc: string; long: string };
