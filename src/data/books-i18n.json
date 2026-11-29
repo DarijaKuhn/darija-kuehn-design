@@ -1,740 +1,740 @@
 {
- "he": {
-  "history2": {
-   "title": "תולדות הנצרות, כרך ב׳ — מהרפורמציה ועד ימינו",
-   "desc": "חיי הכנסייה מהמאה ה-16 ועד זמננו.",
-   "long": "הכרך השני ביצירת המופת הקלאסית של חוסטו ל. גונזלס סוקר את הרפורמציה, את התגובה הקתולית, את התפשטות הנצרות אל העולם החדש, את תנועות ההתעוררות הגדולות, את עידן המיסיון, את האתגרים התיאולוגיים של העידן המודרני ואת צמיחת הכנסייה באסיה, אפריקה ואמריקה הלטינית. סקירה מעולה עבור רועים, סטודנטים וקוראים מן השורה."
+  "he": {
+    "history2": {
+      "title": "תולדות הנצרות, כרך ב׳ — מהרפורמציה ועד ימינו",
+      "desc": "חיי הכנסייה מהמאה ה-16 ועד זמננו.",
+      "long": "הכרך השני ביצירת המופת הקלאסית של חוסטו ל. גונזלס סוקר את הרפורמציה, את התגובה הקתולית, את התפשטות הנצרות אל העולם החדש, את תנועות ההתעוררות הגדולות, את עידן המיסיון, את האתגרים התיאולוגיים של העידן המודרני ואת צמיחת הכנסייה באסיה, אפריקה ואמריקה הלטינית. סקירה מעולה עבור רועים, סטודנטים וקוראים מן השורה."
+    },
+    "history1": {
+      "title": "תולדות הנצרות, כרך א׳ — מהכנסייה הקדומה ועד לרפורמציה",
+      "desc": "כיצד התפשטה האמונה המשיחית ברחבי העולם.",
+      "long": "הכרך הראשון עוקב אחר האירועים החל מהברית החדשה דרך הכנסייה הקדומה, הרדיפות, הוועידות האקומניות, הנזירות, מוסד האפיפיורות בימי הביניים, הסכולסטיקה ומבשרי הרפורמציה. גונזלס משלב מחקר מעמיק עם שפה נגישה, ומציג תמיד את תולדות הכנסייה על רקע הקשרן הפוליטי והתרבותי."
+    },
+    "answers": {
+      "title": "ספר התשובות",
+      "desc": "תשובות ל-12 שאלות נפוצות על ספר בראשית וסוגיית הראשית.",
+      "long": "קן האם, אנדרו סנלינג וקארל וילנד עונים על שתים-עשרה מהשאלות הנפוצות ביותר בנוגע לבראשית, בריאה ואבולוציה: מנין באה אשת קין, מה בנוגע לדינוזאורים, כיצד מיליוני שנים מתיישבים עם התנ״ך, האם המבול היה אירוע היסטורי, וכיצד ניתן להסביר את מגוון הגזעים. מקור רב-ערך להורים, למורים ולצעירים."
+    },
+    "cults": {
+      "title": "כתות ודתות העולם לאור כתבי הקודש",
+      "desc": "סקירה של הכתות והדתות המרכזיות לצד הערכה מקראית.",
+      "long": "ניקולאי פורובלב מציג סקירה מאוזנת של דתות העולם הגדולות (אסלאם, הינדואיזם, בודהיזם, יהדות) ושל כתות ותנועות פסבדו-משיחיות מוכרות (עדי יהוה, מורמונים, המדע הנוצרי, העידן החדש). עבור כל תנועה הוא מתאר את ההיסטוריה, העיקרים, כתבי הקודש והמנהגים, ולאחר מכן בוחן אותם לאור כתבי הקודש — מדריך מועיל למתן עדות אישית."
+    },
+    "twobabylons": {
+      "title": "שתי בבליות",
+      "desc": "מחקר משנת 1853 על השורשים הפגאניים של מנהגים דתיים רבים.",
+      "long": "חיבורו של אלכסנדר היסלופ, שראה אור לראשונה בשנת 1853, נעזר בראיות היסטוריות נרחבות כדי להתחקות אחר קווי דמיון בין פולחנים בבליים עתיקים לבין מסורות דתיות מאוחרות יותר — חגים, סמלים, תפקידים וטקסים. זהו מזה זמן רב אחד הניתוחים הפרוטסטנטיים המשפיעים ביותר בנושא, הנקרא גם כיום תוך בחינה ביקורתית ראויה לאור כתבי הקודש."
+    },
+    "antiquities": {
+      "title": "קדמוניות היהודים",
+      "desc": "תולדות עם ישראל מבריאת העולם ועד הורדוס הגדול.",
+      "long": "יוסף בן מתתיהו (פלאביוס יוספוס, 37 – כ-100 לספירה), היסטוריון וכהן יהודי, כתב חיבור זה בן עשרים כרכים עבור קהל יווני-רומי: מבריאת העולם, דרך האבות, יציאת מצרים, השופטים והמלכים, הגלות והשיבה, תקופת החשמונאים ועד להורדוס הגדול. מקור רב-ערך להכרת הרקע ההיסטורי של שני חלקי המקרא."
+    },
+    "jewishwar": {
+      "title": "מלחמת היהודים",
+      "desc": "המצור על ירושלים ואירועי מלחמת היהודים ברומאים.",
+      "long": "כעד ראייה, יוסף בן מתתיהו מגולל את המרד הגדול של היהודים ברומא (66–73 לספירה), את המצור ההרסני על ירושלים בידי טיטוס, את חורבן בית שני ואת הלחימה במצדה. אחד המקורות החוץ-מקראיים החשובים ביותר להבנת ארץ ישראל במאה הראשונה ולפירוש דברי ישוע על חורבן ירושלים."
+    },
+    "homiletics": {
+      "title": "כיצד להכין דרשה מקראית",
+      "desc": "הכנה ונשיאה של דרשות מקראיות.",
+      "long": "ספר לימוד זה להומילטיקה מציג צעד אחר צעד את אומנות הדרשה המשיחית: פירוש הטקסט, מבנה הדרשה, סגנונות דרשה, שפה, שימוש במשלים ודוגמאות, יישום מעשי, הכנתו הרוחנית של הדרשן וסוגיות מעשיות של מסירת הדרשה. חיבור יסוד לדרשנים ולתלמידי בתי ספר למקרא."
+    },
+    "prophets": {
+      "title": "זהירות: נביאים!",
+      "desc": "מבט ביקורתי על הונאות אחרית הימים.",
+      "long": "וולפגנג בינה ממשיך בבחינת התנועה הכריזמטית, ומראה באמצעות דוגמאות קונקרטיות כיצד 'נביאים', 'שליחים' ועושי מופתים בני זמננו יוצרים ציפיות שווא ומערערים קהילות. קריאה לעמדה שקולה, מיושבת ובדוקה על פי כתבי הקודש כלפי נבואה וחוויות על-טבעיות."
+    },
+    "fire": {
+      "title": "משחק באש",
+      "desc": "מקורן והתפתחותן של התנועות הפנטקוסטליות והכריזמטיות.",
+      "long": "וולפגנג בינה עוקב אחר תולדות התנועות הפנטקוסטליות והכריזמטיות מראשית המאה ה-20 ועד ל'גל השלישי', ובוחן מנהיגים, תורות, טענות לנבואה, אותות ומופתים לאור כתבי הקודש. אין זה כתב פולמוס משתלח, אלא אזהרה מנומקת היטב ובעלת אחריות רועית."
+    },
+    "luther": {
+      "title": "על זאת אני עומד — חיי מרטין לותר",
+      "desc": "ביוגרפיה קלאסית של מרטין לותר.",
+      "long": "ספרו של רולנד ביינטון 'על זאת אני עומד' הוא הביוגרפיה המפורסמת ביותר בעולם של מרטין לותר, המתארת את מסעו מנזיר אוגוסטיני לרפורמטור: המאבקים במנזר, 95 התזות, ועידת וורמס, תרגום כתבי הקודש בטירת וארטבורג, מלחמות האיכרים, כינון הכנסייה החדשה ושנותיו האחרונות בוויטנברג — תוך הבהרת התובנות התיאולוגיות של הרפורמציה."
+    },
+    "otspeaks": {
+      "title": "הברית הישנה מדברת",
+      "desc": "מדוע התנ״ך הוא הרבה מעבר למצבה היסטורית.",
+      "long": "סמואל ג׳. שולץ סוקר את התנ״ך בהקשרו ההיסטורי, הגיאוגרפי והתיאולוגי: מספר בראשית, דרך האבות, ברית סיני, כיבוש הארץ, המלכים, הנביאים ועד לסוף התקופה הפרסית, ומראה כיצד התנ״ך מעיד על אלוהים חיים ומצביע על המשיח."
+    },
+    "ntsurvey": {
+      "title": "מבוא לברית החדשה",
+      "desc": "רקע וספרי הברית החדשה.",
+      "long": "מריל ק. טני מספק סקירה מקיפה של 27 ספרי הברית החדשה: הרקע ההיסטורי של היהדות ורומא, חיי ישוע, מעשי השליחים, איגרות פאולוס, האיגרות הכלליות וספר ההתגלות. עבור כל ספר: המחבר, הנמענים, המבנה, הדגשים התיאולוגיים והיישום המעשי. ספר יסוד לבתי ספר למקרא ולדרשנים."
+    },
+    "hermeneutics": {
+      "title": "הרמנויטיקה",
+      "desc": "עקרונות ותהליך פרשנות כתבי הקודש.",
+      "long": "ספר הלימוד של הנרי א. וירקלר הוא מבוא שיטתי לפרשנות המקרא: תולדות ההרמנויטיקה, השיטה ההיסטורית-דקדוקית, הקשר, סוגות ספרותיות (סיפורת, שירה, חוכמה, נבואה, משלים, איגרות), טיפולוגיה ויישום מעשי. חיבור מדעי, מובנה בבהירות ועשיר בתרגילים מעשיים."
+    },
+    "howtoread": {
+      "title": "איך לקרוא את התנ״ך במלוא משמעותו",
+      "desc": "הבנה עמוקה של כתבי הקודש בהישג ידו של כל קורא.",
+      "long": "הספר הקלאסי של פי וסטיוארט מראה כיצד לקרוא נכון את הסוגות השונות במקרא — סיפורת, חוק, תהילים, חוכמה, נבואה, בשורות, משלים, איגרות והתגלות. כל פרק שופע דוגמאות ויישום מעשי, וממחיש כיצד קריאה קפדנית מובילה לפרשנות נאמנה וליישום רלוונטי."
+    },
+    "ntexegesis": {
+      "title": "אקסגזה של הברית החדשה",
+      "desc": "מחקר היסטורי של כוונת מחבר המקרא.",
+      "long": "גורדון ד. פי מתאר צעד אחר צעד את הדרך מהתבוננות בטקסט ועד לפרשנות מוגמרת של קטע מהברית החדשה: ביקורת נוסח, השוואת תרגומים, הקשר היסטורי-תרבותי, הקשר ספרותי, דקדוק, חקר מילים, הקשר מקראי-תיאולוגי, ספרות מחקר ויישום מעשי. מיועד לדרשנים, סטודנטים וקוראי מקרא רציניים."
+    }
   },
-  "history1": {
-   "title": "תולדות הנצרות, כרך א׳ — מהכנסייה הקדומה ועד לרפורמציה",
-   "desc": "כיצד התפשטה האמונה המשיחית ברחבי העולם.",
-   "long": "הכרך הראשון עוקב אחר האירועים החל מהברית החדשה דרך הכנסייה הקדומה, הרדיפות, הוועידות האקומניות, הנזירות, מוסד האפיפיורות בימי הביניים, הסכולסטיקה ומבשרי הרפורמציה. גונזלס משלב מחקר מעמיק עם שפה נגישה, ומציג תמיד את תולדות הכנסייה על רקע הקשרן הפוליטי והתרבותי."
+  "ar": {
+    "history2": {
+      "title": "قصة المسيحية، المجلد الثاني — من عصر الإصلاح إلى يومنا هذا",
+      "desc": "حياة الكنيسة من القرن السادس عشر حتى عصرنا الحاضر.",
+      "long": "يغطي المجلد الثاني من العمل الكلاسيكي للمؤلف خوستو ل. غونزاليس عصر الإصلاح، والاستجابة الكاثوليكية، وانتشار المسيحية في العالم الجديد، والنهضات الكبرى، وعصر الإرساليات، والتحديات اللاهوتية للحداثة، ونمو الكنيسة في آسيا وإفريقيا وأمريكا اللاتينية. نظرة عامة متميزة للرعاة والطلاب والقراء العامين."
+    },
+    "history1": {
+      "title": "قصة المسيحية، المجلد الأول — من الكنيسة الأولى إلى عصر الإصلاح",
+      "desc": "كيف انتشر الإيمان المسيحي عبر العالم.",
+      "long": "ينتقل المجلد الأول من العهد الجديد عبر الكنيسة الأولى، والاضطهادات، والمجامع، والرهبنة، والبابوية في العصور الوسطى، واللاهوت المدرسي (السكولاستية)، ورواد الإصلاح. يجمع غونزاليس بين البحث الأكاديمي الدقيق والأسلوب السلس المتاح للجميع، ويضع تاريخ الكنيسة دائماً في سياقه السياسي والثقافي."
+    },
+    "answers": {
+      "title": "كتاب الإجابات",
+      "desc": "إجابات على 12 سؤالاً شائعاً حول سفر التكوين والأصول.",
+      "long": "يجيب كين هام، وأندرو سنيلينغ، وكارل ويلاند على اثني عشر سؤالاً من أكثر الأسئلة شيوعاً حول سفر التكوين والخلق والتطور: من أين جاءت زوجة قايين، وماذا عن الديناصورات، وكيف تتوافق ملايين السنين مع الكتاب المقدس، وهل طوفان نوح حدث تاريخي، وكيف نفسر تنوع الأجناس البشرية. مرجع قيّم للآباء والمعلمين والشباب."
+    },
+    "cults": {
+      "title": "البدع والأديان العالمية في ضوء الكتاب المقدس",
+      "desc": "نظرة عامة على البدع والأديان الرئيسية مع تقييم كتابي.",
+      "long": "يقدم نيكولاي بوربليف نظرة عامة متوازنة على الأديان العالمية الكبرى (الإسلام، الهندوسية، البوذية، اليهودية) وكذلك على البدع والحركات شبه المسيحية المعروفة (شهود يهوه، المورمون، العلم المسيحي، العصر الجديد). يعرض لكل حركة تاريخها وتعاليمها وكتبها وممارساتها، ثم يقيّمها في ضوء كلمة الله — دليل عملي ومفيد للمؤمنين في الشهادة لإيمانهم."
+    },
+    "twobabylons": {
+      "title": "البابليتان",
+      "desc": "دراسة تعود لعام 1853 حول الجذور الوثنية للعديد من الطقوس الدينية.",
+      "long": "نُشر عمل ألكسندر هيسلوب لأول مرة عام 1853، ويستخدم أدلة تاريخية موسعة لتتبع أوجه الشبه بين الطقوس البابلية القديمة والتقاليد الدينية اللاحقة — الأعياد والرموز والرتب الكهنوتية والاحتفالات. ظل لفترة طويلة أحد أكثر المعالجات البروتستانتية تأثيراً في هذا الموضوع، ولا يزال يُقرأ حتى اليوم مع مراعاة التفكير النقدي في ضوء الكتاب المقدس."
+    },
+    "antiquities": {
+      "title": "عاديات اليهود",
+      "desc": "تاريخ الشعب اليهودي من الخليقة حتى هيرودس الكبير.",
+      "long": "كتب المؤرخ والكاهن اليهودي فلافيوس يوسيفوس (37 – نحو 100 م) هذا التاريخ المكون من عشرين كتاباً لجمهور يوناني روماني: بدءاً من الخليقة مروراً بالآباء، والخروج، والقضاة والملوك، والسبي والرجوع، والمكابيين، وصولاً إلى هيرودس الكبير. مرجع لا يُقدّر بثمن لفهم الخلفية التاريخية لكلا العهدين."
+    },
+    "jewishwar": {
+      "title": "الحرب اليهودية",
+      "desc": "حصار أورشليم وأحداث الحرب اليهودية.",
+      "long": "يروي يوسيفوس، بصفته شاهد عيان، تفاصيل الثورة اليهودية ضد روما (66–73 م)، والحصار المدمر الذي فرضه تيطس على أورشليم، وتدمير الهيكل الثاني، والمقاومة في متسادا. يُعد من أهم المصادر غير الكتابية عن فلسطين في القرن الأول ولفهم نبوات يسوع حول سقوط أورشليم."
+    },
+    "homiletics": {
+      "title": "كيف تُعِدّ عظة كتابية",
+      "desc": "إعداد العظات الكتابية وإلقاؤها.",
+      "long": "يقدم هذا الكتاب المنهجي في علم الوعظ مدخلاً خطوة بخطوة لفن وعلم الوعظ المسيحي: تفسير النص، وبناء هيكل العظة، وأنواع العظات، واللغة، واستخدام الإيضاحات، والتطبيق، والاستعداد الروحي للواعظ، بالإضافة إلى المسائل العملية المتعلقة بالإلقاء. عمل أساسي للوعاظ وطلاب كليات اللاهوت."
+    },
+    "prophets": {
+      "title": "احذروا: أنبياء!",
+      "desc": "نظرة نقدية على الخداع في أزمنة النهاية.",
+      "long": "يواصل فولفغانغ بينه فحص الحركة الكاريزماتية، مبيناً بأمثلة ملموسة كيف يخلق 'الأنبياء' و'الرسل' وصانعو المعجزات المحدثون توقعات كاذبة ويثيرون البلبلة في الكنائس. نداء ملح لتبني موقف رصين ومختبر كتابياً تجاه النبوة والخبرات الاستثنائية."
+    },
+    "fire": {
+      "title": "اللعب بالنار",
+      "desc": "نشأة وتطور الحركتين الخمسينية والكاريزماتية.",
+      "long": "يتتبع فولفغانغ بينه تاريخ الحركتين الخمسينية والكاريزماتية منذ مطلع القرن العشرين وحتى 'الموجة الثالثة'، متفحصاً قادتها وتعاليمها والادعاءات النبوية والآيات والعجائب في ضوء الكتاب المقدس. ليس الكتاب هجوماً جدلياً، بل تحذيراً موثقاً بدقة ومسؤولاً رعوياً."
+    },
+    "luther": {
+      "title": "هنا أقف — حياة مارتن لوثر",
+      "desc": "السيرة الكلاسيكية لمارتن لوثر.",
+      "long": "يُعد كتاب 'هنا أقف' لرولاند بينتون أشهر سيرة ذاتية لمارتن لوثر في العالم، حيث يروي قصته من راهب أوغسطيني إلى مصلح ديني: صراعاته في الدير، والقضايا الـ 95، ومجمع فورمس، وترجمة الكتاب المقدس في قلعة فارتبورغ، وحروب الفلاحين، وتنظيم الكنيسة الجديدة، وسنواته الأخيرة في فيتنبرغ — مع شرح وافٍ للرؤى اللاهوتية لحركة الإصلاح."
+    },
+    "otspeaks": {
+      "title": "العهد القديم يتكلم",
+      "desc": "لماذا يعد العهد القديم أكثر بكثير من مجرد أثر تاريخي.",
+      "long": "يقدم صموئيل ج. شولتز مسحاً شاملاً للعهد القديم في سياقه التاريخي والجغرافي واللاهوتي: من سفر التكوين عبر الآباء، وعهد سيناء، وامتلاك الأرض، والملوك، والأنبياء، حتى نهاية الحقبة الفارسية، مبيناً كيف يشهد العهد القديم للإله الحي ويشير بوضوح إلى المسيح."
+    },
+    "ntsurvey": {
+      "title": "مسح العهد الجديد",
+      "desc": "خلفية وأسفار العهد الجديد.",
+      "long": "يقدم ميريل س. تيني نظرة شاملة على أسفار العهد الجديد الـ 27: الإطار التاريخي لليهودية والإمبراطورية الرومانية، وحياة يسوع، وسفر أعمال الرسل، ورسائل بولس، والرسائل الجامعة، وسفر الرؤيا. ويوضح لكل سفر: الكاتب، والمتلقين، والهيكل، والتركيزات اللاهوتية، والتطبيق. عمل مرجعي لمدارس الكتاب المقدس والوعاظ."
+    },
+    "hermeneutics": {
+      "title": "علم التفسير (الهرمنيوطيقا)",
+      "desc": "مبادئ ومسار تفسير الكتاب المقدس.",
+      "long": "يمثل كتاب هنري أ. فيركلر مدخلاً منهجياً لتفسير الكتاب المقدس: تاريخ علم التفسير، والمنهج التاريخي النحوي، والسياق، والأنواع الأدبية (السرد، والشعر، والحكمة، والنبوة، والأمثال، والرسائل)، والرموز، والتطبيق العملي. عمل أكاديمي رصين وواضح التنظيم، ومزود بالعديد من التدريبات العملية."
+    },
+    "howtoread": {
+      "title": "كيف تقرأ الكتاب المقدس بكل ما يحمله من قيمة",
+      "desc": "الفهم العميق للكتاب المقدس متاح لكل قارئ.",
+      "long": "يوضح هذا العمل الكلاسيكي العالمي لغوردون في ودوغلاس ستيوارت كيفية قراءة مختلف الأجناس الأدبية للكتاب المقدس بشكل صحيح — السرد، والشريعة، والمزامير، والحكمة، والنبوة، والأناجيل، والأمثال، والرسائل، والرؤى. كل فصل غني بالأمثلة والتطبيقات العملية، مبيناً كيف تؤدي القراءة الدقيقة إلى تفسير أمين وتطبيق ملائم لحياتنا."
+    },
+    "ntexegesis": {
+      "title": "التفسير التحليلي للعهد الجديد",
+      "desc": "دراسة تاريخية لما قصده الكاتب الكتابي.",
+      "long": "يشرح غوردون د. في خطوة بخطوة الطريق من الملاحظة إلى التفسير التحليلي الكامل لنص من نصوص العهد الجديد: النقد النصي، ومقارنة الترجمات، والسياق التاريخي والثقافي، والسياق الأدبي، وقواعد اللغة، ودراسة الكلمات، والسياق اللاهوتي الكتابي، والمراجع الثانوية، والتطبيق. موجه للوعاظ والطلاب وقراء الكتاب المقدس الجادين."
+    }
   },
-  "answers": {
-   "title": "ספר התשובות",
-   "desc": "תשובות ל-12 שאלות נפוצות על ספר בראשית וסוגיית הראשית.",
-   "long": "קן האם, אנדרו סנלינג וקארל וילנד עונים על שתים-עשרה מהשאלות הנפוצות ביותר בנוגע לבראשית, בריאה ואבולוציה: מנין באה אשת קין, מה בנוגע לדינוזאורים, כיצד מיליוני שנים מתיישבים עם התנ״ך, האם המבול היה אירוע היסטורי, וכיצד ניתן להסביר את מגוון הגזעים. מקור רב-ערך להורים, למורים ולצעירים."
+  "pt": {
+    "history2": {
+      "title": "A História do Cristianismo, Vol. 2 — Da Reforma aos Dias Atuais",
+      "desc": "A vida da Igreja desde o século XVI até os nossos dias.",
+      "long": "O segundo volume do clássico de Justo L. González abrange a Reforma, a resposta católica, a expansão do cristianismo no Novo Mundo, os grandes avivamentos, a era das missões, os desafios teológicos da modernidade e o crescimento da igreja na Ásia, África e América Latina. Uma visão panorâmica magnífica para pastores, estudantes e leitores leigos."
+    },
+    "history1": {
+      "title": "A História do Cristianismo, Vol. 1 — Da Igreja Primitiva à Reforma",
+      "desc": "Como a fé cristã se espalhou pelo mundo.",
+      "long": "O primeiro volume avança desde o Novo Testamento, passando pela igreja primitiva, as perseguições, os concílios, o monasticismo, o papado medieval, a escolástica até os precursores da Reforma. González combina erudição rigorosa com linguagem acessível, inserindo sempre a história da igreja em seu contexto político e cultural."
+    },
+    "answers": {
+      "title": "O Livro das Respostas",
+      "desc": "Respostas a 12 perguntas frequentes sobre Gênesis e as origens.",
+      "long": "Ken Ham, Andrew Snelling e Carl Wieland respondem a doze das perguntas mais frequentes sobre Gênesis, criação e evolução: de onde veio a esposa de Caim, o que dizer sobre os dinossauros, como conciliar milhões de anos com a Bíblia, o Dilúvio foi histórico, como explicar a diversidade das raças. Um recurso valioso para pais, professores e jovens."
+    },
+    "cults": {
+      "title": "Seitas e Religiões Mundiais à Luz da Bíblia",
+      "desc": "Visão geral das principais seitas e religiões com uma avaliação bíblica.",
+      "long": "Nikolai Porublev oferece uma visão equilibrada das principais religiões mundiais (islamismo, hinduísmo, budismo, judaísmo) e de conhecidas seitas e movimentos pseudocristãos (Testemunhas de Jeová, mórmons, Ciência Cristã, Nova Era). Para cada movimento, apresenta história, ensinamentos, escrituras e práticas, avaliando-os em seguida pelas Escrituras — um guia prático para o testemunho leigo."
+    },
+    "twobabylons": {
+      "title": "As Duas Babilônias",
+      "desc": "Estudo de 1853 sobre as raízes pagãs de muitos ritos religiosos.",
+      "long": "Publicada originalmente em 1853, a obra de Alexander Hislop recorre a amplas evidências históricas para traçar paralelos entre antigos cultos babilônicos e tradições religiosas posteriores — festas, símbolos, ofícios e cerimônias. Considerada por muito tempo uma das mais influentes análises protestantes sobre o tema, ainda é lida com a devida reflexão crítica à luz das Escrituras."
+    },
+    "antiquities": {
+      "title": "Antiguidades Judaicas",
+      "desc": "História do povo judeu desde a criação até Herodes, o Grande.",
+      "long": "Flávio Josefo (37 d.C. – c. 100), historiador e sacerdote judeu, escreveu esta história em vinte livros para o público greco-romano: da criação, passando pelos patriarcas, o êxodo, os juízes e reis, o exílio e retorno, os macabeus, até Herodes, o Grande. Um recurso inestimável para compreender o contexto histórico de ambos os Testamentos."
+    },
+    "jewishwar": {
+      "title": "A Guerra dos Judeus",
+      "desc": "O cerco de Jerusalém e os acontecimentos da Guerra Judaica.",
+      "long": "Como testemunha ocular, Josefo narra a revolta judaica contra Roma (66–73 d.C.), o devastador cerco de Jerusalém por Tito, a destruição do Segundo Templo e a resistência em Massada. Uma das mais importantes fontes extrabíblicas sobre a Palestina do primeiro século e para a compreensão das palavras de Jesus a respeito da queda de Jerusalém."
+    },
+    "homiletics": {
+      "title": "Como preparar mensagens bíblicas",
+      "desc": "Preparação e ministração de sermões bíblicos.",
+      "long": "Este livro-texto de homilética apresenta passo a passo a arte e a ciência da pregação cristã: interpretação do texto, estruturação do sermão, modelos de pregação, linguagem, ilustrações, aplicação, o preparo espiritual do pregador e questões práticas de entrega. Uma obra fundamental para pregadores e estudantes de escolas bíblicas."
+    },
+    "prophets": {
+      "title": "Cuidado: Profetas!",
+      "desc": "Um olhar crítico sobre os enganos dos últimos tempos.",
+      "long": "Wolfgang Bühne dá continuidade à sua análise do movimento carismático, demonstrando com exemplos concretos como 'profetas', 'apóstolos' e operadores de milagres modernos geram falsas expectativas e desestabilizam congregações. Um apelo a uma postura sóbria e biblicamente fundamentada diante da profecia e de experiências extraordinárias."
+    },
+    "fire": {
+      "title": "Brincando com Fogo",
+      "desc": "Origem e desenvolvimento dos movimentos pentecostal e carismático.",
+      "long": "Wolfgang Bühne traça a história dos movimentos pentecostal e carismático desde o início do século XX até a 'Terceira Onda', examinando líderes, doutrinas, reivindicações proféticas, sinais e maravilhas à luz das Escrituras. Longe de ser um ataque polêmico, trata-se de um alerta rigorosamente documentado e de responsabilidade pastoral."
+    },
+    "luther": {
+      "title": "Aqui Estou — Uma Vida de Martinho Lutero",
+      "desc": "Biografia clássica de Martinho Lutero.",
+      "long": "A obra 'Aqui Estou', de Roland Bainton, é a biografia mais conhecida de Martinho Lutero no mundo, narrando sua trajetória de monge agostiniano a Reformador: as lutas no mosteiro, as 95 Teses, a Dieta de Worms, a tradução da Bíblia no Castelo de Wartburg, a Guerra dos Camponeses, a organização da nova igreja e os últimos anos em Wittenberg — sem deixar de transmitir os fundamentos teológicos da Reforma."
+    },
+    "otspeaks": {
+      "title": "O Antigo Testamento Fala",
+      "desc": "Por que o Antigo Testamento é muito mais que um monumento histórico.",
+      "long": "Samuel J. Schultz examina o Antigo Testamento em seus contextos histórico, geográfico e teológico: de Gênesis, passando pelos patriarcas, a aliança no Sinai, a conquista da terra, os reis, os profetas, até o encerramento do período persa, evidenciando como o Antigo Testamento dá testemunho do Deus vivo e aponta para Cristo."
+    },
+    "ntsurvey": {
+      "title": "Panorama do Novo Testamento",
+      "desc": "Contexto histórico e livros do Novo Testamento.",
+      "long": "Merrill C. Tenney oferece uma visão abrangente dos 27 livros do Novo Testamento: o cenário histórico do judaísmo e de Roma, a vida de Jesus, Atos, as Epístolas Paulinas, as Epístolas Gerais e o Apocalipse. Para cada livro são abordados: autoria, destinatários, estrutura, ênfases teológicas e aplicação. Obra de referência para institutos bíblicos e pregadores."
+    },
+    "hermeneutics": {
+      "title": "Hermenêutica",
+      "desc": "Princípios e processos da interpretação bíblica.",
+      "long": "O livro didático de Henry A. Virkler é uma introdução sistemática à interpretação bíblica: história da hermenêutica, método histórico-gramatical, contexto, gêneros literários (narrativa, poesia, sabedoria, profecia, parábolas, epístolas), tipologia e aplicação prática. Erudito, estruturado com clareza e repleto de exercícios práticos."
+    },
+    "howtoread": {
+      "title": "Entendes o que Lês? — Como Ler a Bíblia com Todo o Seu Valor",
+      "desc": "A compreensão profunda da Bíblia está ao alcance de todo leitor.",
+      "long": "Este clássico internacional de Fee e Stuart ensina a ler corretamente os diversos gêneros da Bíblia — narrativas, leis, salmos, literatura sapiencial, profecias, evangelhos, parábolas, epístolas e revelações apocalípticas. Rico em exemplos práticos, demonstra como uma leitura atenta conduz a uma interpretação fiel e a uma aplicação relevante."
+    },
+    "ntexegesis": {
+      "title": "Exegese do Novo Testamento",
+      "desc": "Estudo histórico da intenção original do autor bíblico.",
+      "long": "Gordon D. Fee apresenta passo a passo o caminho da observação textual até a exegese completa de uma passagem do Novo Testamento: crítica textual, comparação de traduções, contexto histórico-cultural, contexto literário, gramática, estudo léxico, teologia bíblica, consulta à literatura secundária e aplicação. Ideal para pregadores, acadêmicos e estudantes dedicados da Bíblia."
+    }
   },
-  "cults": {
-   "title": "כתות ודתות העולם לאור כתבי הקודש",
-   "desc": "סקירה של הכתות והדתות המרכזיות לצד הערכה מקראית.",
-   "long": "ניקולאי פורובלב מציג סקירה מאוזנת של דתות העולם הגדולות (אסלאם, הינדואיזם, בודהיזם, יהדות) ושל כתות ותנועות פסבדו-משיחיות מוכרות (עדי יהוה, מורמונים, המדע הנוצרי, העידן החדש). עבור כל תנועה הוא מתאר את ההיסטוריה, העיקרים, כתבי הקודש והמנהגים, ולאחר מכן בוחן אותם לאור כתבי הקודש — מדריך מועיל למתן עדות אישית."
+  "pl": {
+    "history2": {
+      "title": "Historia chrześcijaństwa, tom 2 — Od Reformacji do współczesności",
+      "desc": "Życie Kościoła od XVI wieku do naszych czasów.",
+      "long": "Drugi tom klasycznego dzieła Justo L. Gonzáleza obejmuje Reformację, odpowiedź katolicką, rozprzestrzenianie się chrześcijaństwa w Nowym Świecie, wielkie przebudzenia, wiek misji, teologiczne wyzwania nowożytności oraz rozwój Kościoła w Azji, Afryce i Ameryce Łacińskiej. Znakomity przegląd dla pastorów, studentów i czytelników świeckich."
+    },
+    "history1": {
+      "title": "Historia chrześcijaństwa, tom 1 — Od wczesnego Kościoła do Reformacji",
+      "desc": "Jak wiara chrześcijańska rozprzestrzeniła się na cały świat.",
+      "long": "Pierwszy tom prowadzi od Nowego Testamentu przez wczesny Kościół, prześladowania, sobory, monastycyzm, średniowieczne papiestwo, scholastykę aż po prekursorów Reformacji. González łączy rzetelną wiedzę naukową z przystępnym językiem, zawsze osadzając historię Kościoła w kontekście politycznym i kulturowym."
+    },
+    "answers": {
+      "title": "Księga odpowiedzi",
+      "desc": "Odpowiedzi na 12 częstych pytań dotyczących Księgi Rodzaju i początków.",
+      "long": "Ken Ham, Andrew Snelling i Carl Wieland odpowiadają na dwanaście najczęściej zadawanych pytań dotyczących Księgi Rodzaju, stworzenia i ewolucji: skąd wzięła się żona Kaina, co z dinozaurami, jak pogodzić miliony lat z Biblią, czy potop był wydarzeniem historycznym oraz jak wytłumaczyć różnorodność ras. Cenny podręcznik dla rodziców, nauczycieli i młodzieży."
+    },
+    "cults": {
+      "title": "Sekty i religie świata w świetle Biblii",
+      "desc": "Przegląd głównych sekt i religii wraz z oceną biblijną.",
+      "long": "Nikołaj Porublow przedstawia wyważony przegląd głównych religii świata (islam, hinduizm, buddyzm, judaizm) oraz znanych sekt i ruchów pseudochrześcijańskich (Świadkowie Jehowy, mormoni, Chrześcijańska Nauka, New Age). Dla każdego z nich omawia historię, nauczanie, pisma i praktyki, a następnie ocenia je w świetle Pisma Świętego — pomocny przewodnik dla świadectwa chrześcijańskiego."
+    },
+    "twobabylons": {
+      "title": "Dwa Babilony",
+      "desc": "Studium z 1853 roku na temat pogańskich korzeni wielu obrzędów religijnych.",
+      "long": "Opublikowane po raz pierwszy w 1853 roku dzieło Alexandra Hislopa wykorzystuje bogaty materiał historyczny, aby ukazać paralele między starożytnymi kultami babilońskimi a późniejszymi tradycjami religijnymi — świętami, symbolami, urzędami i ceremoniami. Przez długi czas jedno z najbardziej wpływowych protestanckich opracowań tego tematu, czytane do dziś z należytą refleksją krytyczną w świetle Pisma Świętego."
+    },
+    "antiquities": {
+      "title": "Dawne dzieje Izraela",
+      "desc": "Historia narodu żydowskiego od stworzenia świata do Heroda Wielkiego.",
+      "long": "Józef Flawiusz (37 – ok. 100 n.e.), żydowski historyk i kapłan, napisał to dwudziestotomowe dzieło dla odbiorców grecko-rzymskich: od stworzenia świata, przez patriarchów, wyjście z Egiptu, sędziów i królów, niewolę i powrót, Machabeuszy, aż po Heroda Wielkiego. Nieocenione źródło wiedzy o tle historycznym obu Testamentów."
+    },
+    "jewishwar": {
+      "title": "Wojna żydowska",
+      "desc": "Oblężenie Jerozolimy i wydarzenia wojny żydowskiej.",
+      "long": "Jako naoczny świadek Józef Flawiusz relacjonuje powstanie żydowskie przeciwko Rzymowi (66–73 n.e.), niszczycielskie oblężenie Jerozolimy przez Tytusa, zburzenie Drugiej Świątyni i opór na Masadzie. Jedno z najważniejszych pozabiblijnych źródeł dotyczących Palestyny I wieku i zrozumienia słów Jezusa o upadku Jerozolimy."
+    },
+    "homiletics": {
+      "title": "Jak przygotować biblijne kazanie",
+      "desc": "Przygotowywanie i wygłaszanie kazań biblijnych.",
+      "long": "Niniejszy podręcznik homiletyki krok po kroku wprowadza w sztukę i tajniki chrześcijańskiego zwiastowania: interpretację tekstu, strukturę kazania, formy homiletyczne, język, ilustracje, zastosowanie, duchowe przygotowanie kaznodziei oraz praktyczne kwestie wygłaszania. Podstawowe dzieło dla kaznodziejów i studentów szkół biblijnych."
+    },
+    "prophets": {
+      "title": "Uwaga: Prorocy!",
+      "desc": "Krytyczne spojrzenie na zwiedzenia czasów ostatecznych.",
+      "long": "Wolfgang Bühne kontynuuje analizę ruchu charyzmatycznego, pokazując na konkretnych przykładach, jak współcześni „prorocy”, „apostołowie” i cudotwórcy budzą fałszywe oczekiwania i wprowadzają zamęt w zborach. Wezwanie do trzeźwej, sprawdzonej biblijnie postawy wobec proroctw i nadzwyczajnych doświadczeń."
+    },
+    "fire": {
+      "title": "Igranie z ogniem",
+      "desc": "Geneza i rozwój ruchu zielonoświątkowego oraz charyzmatycznego.",
+      "long": "Wolfgang Bühne przedstawia historię ruchu zielonoświątkowego i charyzmatycznego od początku XX wieku do „Trzeciej Fali”, badając przywódców, nauczanie, roszczenia prorocze oraz znaki i cuda w świetle Pisma Świętego. Nie jest to polemiczny atak, lecz starannie udokumentowane, duszpastersko odpowiedzialne ostrzeżenie."
+    },
+    "luther": {
+      "title": "Oto stoję — Życie Marcina Lutra",
+      "desc": "Klasyczna biografia Marcina Lutra.",
+      "long": "„Oto stoję” Rolanda Baintona to najbardziej znana na świecie biografia Marcina Lutra, ukazująca jego drogę od mnicha augustiańskiego do Reformatora: zmagania w klasztorze, 95 tez, sejm w Wormacji, tłumaczenie Biblii na zamku w Wartburgu, wojny chłopskie, organizację nowego Kościoła oraz ostatnie lata w Wittenberdze — jednocześnie przybliżając teologiczne odkrycia Reformacji."
+    },
+    "otspeaks": {
+      "title": "Stary Testament przemawia",
+      "desc": "Dlaczego Stary Testament to znacznie więcej niż pomnik historii.",
+      "long": "Samuel J. Schultz omawia Stary Testament w jego kontekście historycznym, geograficznym i teologicznym: od Księgi Rodzaju, przez patriarchów, przymierze na Synaju, podbój Kanaanu, królów i proroków, aż po koniec okresu perskiego, ukazując, jak Stary Testament daje świadectwo o żywym Bogu i wskazuje na Chrystusa."
+    },
+    "ntsurvey": {
+      "title": "Przegląd Nowego Testamentu",
+      "desc": "Tło historyczne i księgi Nowego Testamentu.",
+      "long": "Merrill C. Tenney przedstawia wyczerpujący przegląd 27 ksiąg Nowego Testamentu: tło historyczne judaizmu i Rzymu, życie Jezusa, Dzieje Apostolskie, listy Pawłowe, listy powszechne oraz Apokalipsę. Dla każdej księgi: autor, adresaci, struktura, akcenty teologiczne i zastosowanie praktyczne. Podstawowe dzieło dla szkół biblijnych i kaznodziejów."
+    },
+    "hermeneutics": {
+      "title": "Hermeneutyka",
+      "desc": "Zasady i proces interpretacji Biblii.",
+      "long": "Podręcznik Henry'ego A. Virklera to systematyczne wprowadzenie do interpretacji biblijnej: historia hermeneutyki, metoda historyczno-gramatyczna, kontekst, gatunki literackie (narracja, poezja, literatura mądrościowa, proroctwo, przypowieści, listy), typologia oraz zastosowanie. Dzieło naukowe, przejrzyście ustrukturyzowane, z wieloma praktycznymi ćwiczeniami."
+    },
+    "howtoread": {
+      "title": "Jak czytać Biblię z korzyścią dla siebie",
+      "desc": "Głębokie zrozumienie Biblii jest dostępne dla każdego czytelnika.",
+      "long": "Międzynarodowy klasyk Gordona Fee i Douglasa Stuarta pokazuje, jak prawidłowo czytać różne gatunki literackie Biblii — narrację, prawo, psalmy, literaturę mądrościową, proroctwa, ewangelie, przypowieści, listy i apokalipsę. Każdy rozdział obfituje w przykłady i praktyczne wskazówki, ukazując, jak uważna lektura prowadzi do wiernej interpretacji i trafnego zastosowania."
+    },
+    "ntexegesis": {
+      "title": "Egzegeza Nowego Testamentu",
+      "desc": "Historyczne badanie intencji autora biblijnego.",
+      "long": "Gordon D. Fee opisuje krok po kroku drogę od obserwacji do gotowej egzegezy tekstu Nowego Testamentu: krytykę tekstu, porównywanie przekładów, kontekst historyczno-kulturowy, kontekst literacki, gramatykę, analizę słów, kontekst biblijno-teologiczny, literaturę przedmiotu i zastosowanie. Dla kaznodziejów, studentów i wnikliwych czytelników Biblii."
+    }
   },
-  "twobabylons": {
-   "title": "שתי בבליות",
-   "desc": "מחקר משנת 1853 על השורשים הפגאניים של מנהגים דתיים רבים.",
-   "long": "חיבורו של אלכסנדר היסלופ, שראה אור לראשונה בשנת 1853, נעזר בראיות היסטוריות נרחבות כדי להתחקות אחר קווי דמיון בין פולחנים בבליים עתיקים לבין מסורות דתיות מאוחרות יותר — חגים, סמלים, תפקידים וטקסים. זהו מזה זמן רב אחד הניתוחים הפרוטסטנטיים המשפיעים ביותר בנושא, הנקרא גם כיום תוך בחינה ביקורתית ראויה לאור כתבי הקודש."
+  "fr": {
+    "history2": {
+      "title": "Histoire du christianisme, Vol. 2 — De la Réforme à nos jours",
+      "desc": "La vie de l'Église du XVIe siècle à notre époque.",
+      "long": "Le second volume du classique de Justo L. González couvre la Réforme, la réponse catholique, l'expansion du christianisme dans le Nouveau Monde, les grands réveils, l'ère des missions, les défis théologiques de la modernité et la croissance de l'Église en Asie, en Afrique et en Amérique latine. Un superbe aperçu pour les pasteurs, les étudiants et les lecteurs laïcs."
+    },
+    "history1": {
+      "title": "Histoire du christianisme, Vol. 1 — De l'Église primitive à la Réforme",
+      "desc": "Comment la foi chrétienne s'est répandue à travers le monde.",
+      "long": "Le premier volume va du Nouveau Testament à la Réforme en passant par l'Église primitive, les persécutions, les conciles, le monachisme, la papauté médiévale, la scolastique et les précurseurs de la Réforme. González allie une rigueur universitaire à un style accessible, situant toujours l'histoire de l'Église dans son contexte politique et culturel."
+    },
+    "answers": {
+      "title": "Le livre des réponses",
+      "desc": "Réponses à 12 questions fréquentes sur la Genèse et les origines.",
+      "long": "Ken Ham, Andrew Snelling et Carl Wieland répondent à douze des questions les plus fréquemment posées sur la Genèse, la création et l'évolution : d'où venait la femme de Caïn, qu'en est-il des dinosaures, comment concilier des millions d'années avec la Bible, le Déluge est-il historique, comment expliquer la diversité des origines ethniques. Une ressource précieuse pour les parents, les enseignants et les jeunes."
+    },
+    "cults": {
+      "title": "Sectes et religions du monde à la lumière de la Bible",
+      "desc": "Panorama des principales sectes et religions avec une évaluation biblique.",
+      "long": "Nikolai Porublev offre un panorama équilibré des grandes religions mondiales (islam, hindouisme, bouddhisme, judaïsme) ainsi que des sectes et mouvements pseudo-chrétiens bien connus (Témoins de Jéhovah, Mormons, Science Chrétienne, New Age). Pour chaque mouvement, il présente l'histoire, les doctrines, les écrits sacrés et les pratiques, avant de les évaluer à la lumière des Écritures — un guide précieux pour le témoignage chrétien au quotidien."
+    },
+    "twobabylons": {
+      "title": "Les Deux Babylones",
+      "desc": "Étude de 1853 sur les racines païennes de nombreux rites religieux.",
+      "long": "Publié pour la première fois en 1853, l'ouvrage d'Alexander Hislop s'appuie sur une vaste documentation historique pour établir des parallèles entre les cultes babyloniens antiques et des traditions religieuses plus tardives — fêtes, symboles, fonctions et cérémonies. Longtemps l'un des traités protestants les plus influents sur le sujet, il se lit encore aujourd'hui avec le recul critique nécessaire à la lumière des Écritures."
+    },
+    "antiquities": {
+      "title": "Antiquités judaïques",
+      "desc": "Histoire du peuple juif, de la création à Hérode le Grand.",
+      "long": "Flavius Josèphe (37 – env. 100 apr. J.-C.), historien et prêtre juif, a rédigé cette histoire en vingt livres pour un public gréco-romain : depuis la création à travers les patriarches, l'exode, les juges et les rois, l'exil et le retour, les Maccabées, jusqu'à Hérode le Grand. Une ressource inestimable pour comprendre le contexte historique des deux Testaments."
+    },
+    "jewishwar": {
+      "title": "La Guerre des Juifs",
+      "desc": "Le siège de Jérusalem et les événements de la guerre des Juifs.",
+      "long": "En tant que témoin oculaire, Josèphe relate la révolte juive contre Rome (66–73 apr. J.-C.), le siège dévastateur de Jérusalem par Titus, la destruction du Second Temple et la résistance à Massada. L'une des sources non bibliques les plus importantes sur la Palestine du premier siècle et pour comprendre les paroles de Jésus concernant la chute de Jérusalem."
+    },
+    "homiletics": {
+      "title": "Comment préparer une prédication biblique",
+      "desc": "Préparer et proclamer des sermons bibliques.",
+      "long": "Ce manuel d'homilétique initie pas à pas à l'art et à la science de la prédication chrétienne : interprétation du texte, structuration du message, types de sermons, langage, illustration, application, préparation spirituelle du prédicateur et aspects pratiques de la prédication. Un ouvrage fondamental pour les prédicateurs et les étudiants en théologie."
+    },
+    "prophets": {
+      "title": "Attention : prophètes !",
+      "desc": "Un regard critique sur les séductions des temps de la fin.",
+      "long": "Wolfgang Bühne poursuit son examen du mouvement charismatique en montrant, à l'aide d'exemples concrets, comment les « prophètes », « apôtres » et faiseurs de miracles modernes créent de fausses attentes et troublent les assemblées. Un appel à une attitude sobre et éprouvée par la Bible face à la prophétie et aux expériences extraordinaires."
+    },
+    "fire": {
+      "title": "Jouer avec le feu",
+      "desc": "Origine et développement des mouvements pentecôtiste et charismatique.",
+      "long": "Wolfgang Bühne retrace l'histoire des mouvements pentecôtiste et charismatique depuis le début du XXe siècle jusqu'à la « troisième vague », examinant les dirigeants, les doctrines, les prétentions prophétiques, les signes et les prodiges à la lumière des Écritures. Non pas un réquisitoire polémique, mais une mise en garde rigoureusement documentée et animée d'un souci pastoral."
+    },
+    "luther": {
+      "title": "Me voici — La vie de Martin Luther",
+      "desc": "Biographie classique de Martin Luther.",
+      "long": "L'ouvrage de Roland Bainton est la biographie de Martin Luther la plus célèbre au monde. Il raconte son parcours, de moine augustin à réformateur : les luttes au monastère, les 95 thèses, la diète de Worms, la traduction de la Bible à la Wartbourg, la guerre des paysans, l'organisation de la nouvelle Église et ses dernières années à Wittenberg — tout en exposant avec clarté les intuitions théologiques de la Réforme."
+    },
+    "otspeaks": {
+      "title": "L'Ancien Testament s'exprime",
+      "desc": "Pourquoi l'Ancien Testament est bien plus qu'un simple monument historique.",
+      "long": "Samuel J. Schultz explore l'Ancien Testament dans son contexte historique, géographique et théologique : de la Genèse aux patriarches, de l'alliance du Sinaï à la conquête, des rois aux prophètes, jusqu'à la fin de la période perse, montrant comment l'Ancien Testament rend témoignage au Dieu vivant et annonce le Christ."
+    },
+    "ntsurvey": {
+      "title": "Survol du Nouveau Testament",
+      "desc": "Contexte et livres du Nouveau Testament.",
+      "long": "Merrill C. Tenney offre un panorama complet des 27 livres du Nouveau Testament : le contexte historique du judaïsme et de Rome, la vie de Jésus, les Actes, les épîtres pauliniennes, les épîtres générales et l'Apocalypse. Pour chaque livre : auteur, destinataires, plan, thèmes théologiques majeurs et application. Un ouvrage de référence pour les instituts bibliques et les prédicateurs."
+    },
+    "hermeneutics": {
+      "title": "Herméneutique",
+      "desc": "Principes et méthode d'interprétation de la Bible.",
+      "long": "Le manuel de Henry A. Virkler propose une introduction systématique à l'interprétation biblique : histoire de l'herméneutique, méthode historico-grammaticale, contexte, genres littéraires (récit, poésie, sagesse, prophétie, paraboles, épîtres), typologie et application. Rigoureux, structuré avec clarté et enrichi de nombreux exercices pratiques."
+    },
+    "howtoread": {
+      "title": "La Bible pas à pas",
+      "desc": "Une compréhension profonde de la Bible à la portée de chaque lecteur.",
+      "long": "Ce classique international de Fee et Stuart montre comment aborder correctement les différents genres de la Bible : récits, lois, psaumes, sagesse, prophéties, évangiles, paraboles, épîtres et apocalypse. Chaque chapitre abonde en exemples et en repères pratiques, illustrant comment une lecture attentive conduit à une interprétation fidèle et à une application pertinente."
+    },
+    "ntexegesis": {
+      "title": "Exégèse du Nouveau Testament",
+      "desc": "Étude historique de l'intention originelle de l'auteur biblique.",
+      "long": "Gordon D. Fee détaille étape par étape le cheminement allant de l'observation initiale à l'exégèse aboutie d'un texte du Nouveau Testament : critique textuelle, comparaison des versions, contexte historico-culturel, contexte littéraire, grammaire, analyse lexicale, contexte biblique et théologique, littérature secondaire et application. Pour les prédicateurs, les étudiants et les lecteurs attentifs de la Bible."
+    }
   },
-  "antiquities": {
-   "title": "קדמוניות היהודים",
-   "desc": "תולדות עם ישראל מבריאת העולם ועד הורדוס הגדול.",
-   "long": "יוסף בן מתתיהו (פלאביוס יוספוס, 37 – כ-100 לספירה), היסטוריון וכהן יהודי, כתב חיבור זה בן עשרים כרכים עבור קהל יווני-רומי: מבריאת העולם, דרך האבות, יציאת מצרים, השופטים והמלכים, הגלות והשיבה, תקופת החשמונאים ועד להורדוס הגדול. מקור רב-ערך להכרת הרקע ההיסטורי של שני חלקי המקרא."
+  "it": {
+    "history2": {
+      "title": "Storia del cristianesimo, Vol. 2 — Dalla Riforma ai giorni nostri",
+      "desc": "La vita della Chiesa dal XVI secolo al nostro tempo.",
+      "long": "Il secondo volume del classico di Justo L. González copre la Riforma, la risposta cattolica, la diffusione del cristianesimo nel Nuovo Mondo, i grandi risvegli, l'era delle missioni, le sfide teologiche della modernità e la crescita della Chiesa in Asia, Africa e America Latina. Una panoramica superba per pastori, studenti e lettori laici."
+    },
+    "history1": {
+      "title": "Storia del cristianesimo, Vol. 1 — Dalla Chiesa primitiva alla Riforma",
+      "desc": "Come la fede cristiana si è diffusa in tutto il mondo.",
+      "long": "Il primo volume spazia dal Nuovo Testamento alla Chiesa primitiva, le persecuzioni, i concili, il monachesimo, il papato medievale, la scolastica e i precursori della Riforma. González unisce un'accurata ricerca accademica a un linguaggio accessibile, collocando sempre la storia della Chiesa nel suo contesto politico e culturale."
+    },
+    "answers": {
+      "title": "Il libro delle risposte",
+      "desc": "Risposte a 12 domande comuni sulla Genesi e sulle origini.",
+      "long": "Ken Ham, Andrew Snelling e Carl Wieland rispondono a dodici delle domande più frequenti su Genesi, creazione ed evoluzione: da dove veniva la moglie di Caino, cosa dire dei dinosauri, come conciliare milioni di anni con la Bibbia, se il Diluvio sia storico, come spiegare la diversità delle razze. Una risorsa preziosa per genitori, insegnanti e giovani."
+    },
+    "cults": {
+      "title": "Sette e religioni mondiali alla luce della Bibbia",
+      "desc": "Panoramica delle principali sette e religioni con una valutazione biblica.",
+      "long": "Nikolai Porublev offre una panoramica equilibrata delle principali religioni mondiali (Islam, Induismo, Buddismo, Ebraismo) e di note sette e movimenti pseudo-cristiani (Testimoni di Geova, Mormoni, Scienza Cristiana, New Age). Per ciascun movimento ne presenta la storia, gli insegnamenti, i testi sacri e le pratiche, valutandoli poi alla luce della Scrittura: una guida utile per la testimonianza dei credenti."
+    },
+    "twobabylons": {
+      "title": "Le due Babilonie",
+      "desc": "Studio del 1853 sulle radici pagane di molti riti religiosi.",
+      "long": "Pubblicata per la prima volta nel 1853, l'opera di Alexander Hislop si avvale di ampie prove storiche per rintracciare i parallelismi tra gli antichi culti babilonesi e le tradizioni religiose successive: festività, simboli, cariche e cerimonie. A lungo uno dei trattati protestanti più influenti sull'argomento, ancora oggi letto con debita riflessione critica alla luce della Scrittura."
+    },
+    "antiquities": {
+      "title": "Antichità giudaiche",
+      "desc": "Storia del popolo ebraico dalla creazione a Erode il Grande.",
+      "long": "Flavio Giuseppe (37 – ca. 100 d.C.), storico e sacerdote ebreo, scrisse questa storia in venti libri per un pubblico greco-romano: dalla creazione attraverso i patriarchi, l'esodo, i giudici e i re, l'esilio e il ritorno, i Maccabei ed Erode il Grande. Una risorsa inestimabile per comprendere il contesto storico di entrambi i Testamenti."
+    },
+    "jewishwar": {
+      "title": "La guerra giudaica",
+      "desc": "L'assedio di Gerusalemme e le vicende della guerra giudaica.",
+      "long": "Come testimone oculare, Giuseppe Flavio racconta la rivolta ebraica contro Roma (66–73 d.C.), il devastante assedio di Gerusalemme da parte di Tito, la distruzione del Secondo Tempio e la resistenza a Masada. Una delle fonti extrabibliche più importanti per la Palestina del primo secolo e per comprendere le parole di Gesù sulla caduta di Gerusalemme."
+    },
+    "homiletics": {
+      "title": "Come preparare una predicazione biblica",
+      "desc": "Preparare ed esporre sermoni biblici.",
+      "long": "Questo manuale di omiletica introduce passo dopo passo all'arte e alla scienza della predicazione cristiana: interpretazione del testo, strutturazione del sermone, forme di predicazione, linguaggio, illustrazioni, applicazione, preparazione spirituale del predicatore e questioni pratiche di esposizione. Un'opera fondamentale per predicatori e studenti di scuole bibliche."
+    },
+    "prophets": {
+      "title": "Attenzione: profeti!",
+      "desc": "Uno sguardo critico sugli inganni della fine dei tempi.",
+      "long": "Wolfgang Bühne prosegue il suo esame del movimento carismatico, mostrando con esempi concreti come moderni \"profeti\", \"apostoli\" e taumaturghi creino false aspettative e disorientino le chiese. Un richiamo a un atteggiamento sobrio ed esaminato alla luce della Bibbia nei confronti della profezia e delle esperienze straordinarie."
+    },
+    "fire": {
+      "title": "Giocare con il fuoco",
+      "desc": "Origine e sviluppo dei movimenti pentecostale e carismatico.",
+      "long": "Wolfgang Bühne ripercorre la storia dei movimenti pentecostale e carismatico dall'inizio del XX secolo fino alla \"Terza Ondata\", esaminando leader, dottrine, rivendicazioni profetiche, segni e prodigi alla luce della Scrittura. Non una bordata polemica, bensì un avvertimento accuratamente documentato e pastoralmente responsabile."
+    },
+    "luther": {
+      "title": "Qui sto saldo — Vita di Martin Lutero",
+      "desc": "Classica biografia di Martin Lutero.",
+      "long": "\"Qui sto saldo\" di Roland Bainton è la biografia di Martin Lutero più conosciuta al mondo; racconta la sua vicenda da monaco agostiniano a Riformatore: le lotte nel monastero, le 95 tesi, la Dieta di Worms, la traduzione della Bibbia alla Wartburg, le guerre dei contadini, l'organizzazione della nuova chiesa e gli ultimi anni a Wittenberg, trasmettendo al contempo le intuizioni teologiche della Riforma."
+    },
+    "otspeaks": {
+      "title": "L'Antico Testamento parla",
+      "desc": "Perché l'Antico Testamento è molto più di un monumento storico.",
+      "long": "Samuel J. Schultz esamina l'Antico Testamento nel suo contesto storico, geografico e teologico: dalla Genesi attraverso i patriarchi, il patto del Sinai, la conquista, i re, i profeti, fino alla fine del periodo persiano, mostrando come l'Antico Testamento renda testimonianza al Dio vivente e punti verso Cristo."
+    },
+    "ntsurvey": {
+      "title": "Panorama del Nuovo Testamento",
+      "desc": "Contesto storico e libri del Nuovo Testamento.",
+      "long": "Merrill C. Tenney offre una panoramica completa dei 27 libri del Nuovo Testamento: il contesto storico del giudaismo e di Roma, la vita di Gesù, gli Atti, le epistole paoline, le epistole generali e l'Apocalisse. Per ogni libro: autore, destinatari, struttura, enfasi teologiche e applicazione. Un'opera di riferimento per scuole bibliche e predicatori."
+    },
+    "hermeneutics": {
+      "title": "Ermeneutica",
+      "desc": "Principi e processo di interpretazione della Bibbia.",
+      "long": "Il manuale di Henry A. Virkler è un'introduzione sistematica all'interpretazione biblica: storia dell'ermeneutica, metodo storico-grammaticale, contesto, generi letterari (narrativa, poesia, sapienza, profezia, parabole, epistole), tipologia e applicazione. Accademico, chiaramente strutturato e corredato di molti esercizi pratici."
+    },
+    "howtoread": {
+      "title": "Come leggere la Bibbia per coglierne tutto il valore",
+      "desc": "Una comprensione profonda della Bibbia è accessibile a ogni lettore.",
+      "long": "Il classico internazionale di Fee e Stuart mostra come leggere correttamente i diversi generi della Bibbia: narrativa, legge, salmi, sapienza, profezia, vangeli, parabole, epistole e apocalisse. Ogni capitolo è ricco di esempi e applicazioni pratiche, mostrando come una lettura attenta conduca a un'interpretazione fedele e a un'applicazione rilevante."
+    },
+    "ntexegesis": {
+      "title": "Esegesi del Nuovo Testamento",
+      "desc": "Studio storico dell'intenzione dell'autore biblico.",
+      "long": "Gordon D. Fee descrive passo dopo passo il percorso dall'osservazione a un'esegesi compiuta di un testo neotestamentario: critica testuale, confronto tra traduzioni, contesto storico-culturale, contesto letterario, grammatica, studi lessicali, contesto biblico-teologico, letteratura secondaria e applicazione. Per predicatori, studenti e lettori attenti della Bibbia."
+    }
   },
-  "jewishwar": {
-   "title": "מלחמת היהודים",
-   "desc": "המצור על ירושלים ואירועי מלחמת היהודים ברומאים.",
-   "long": "כעד ראייה, יוסף בן מתתיהו מגולל את המרד הגדול של היהודים ברומא (66–73 לספירה), את המצור ההרסני על ירושלים בידי טיטוס, את חורבן בית שני ואת הלחימה במצדה. אחד המקורות החוץ-מקראיים החשובים ביותר להבנת ארץ ישראל במאה הראשונה ולפירוש דברי ישוע על חורבן ירושלים."
+  "tr": {
+    "history2": {
+      "title": "Hristiyanlığın Öyküsü, Cilt 2 — Reform'dan Günümüze",
+      "desc": "16. yüzyıldan günümüze kilise yaşamı.",
+      "long": "Justo L. González'in klasik eserinin ikinci cildi; Reform'u, Katolik karşı-reformunu, Hristiyanlığın Yeni Dünya'ya yayılışını, büyük uyanışları, misyon çağını, modernitenin teolojik meydan okumalarını ve kilisenin Asya, Afrika ve Latin Amerika'daki büyümesini ele alıyor. Pastörler, öğrenciler ve genel okuyucular için mükemmel bir genel bakış."
+    },
+    "history1": {
+      "title": "Hristiyanlığın Öyküsü, Cilt 1 — Erken Kiliseden Reform'a",
+      "desc": "Hristiyan inancının dünyaya nasıl yayıldığı.",
+      "long": "İlk cilt; Yeni Antlaşma döneminden başlayarak erken kiliseyi, zulümleri, konsilleri, manastır yaşamını, ortaçağ papalık dönemini, skolastisizmi ve Reform'un öncülerini anlatıyor. González, titiz akademik çalışmasını anlaşılır bir dille birleştirerek kilise tarihini her zaman siyasi ve kültürel bağlamı içine yerleştiriyor."
+    },
+    "answers": {
+      "title": "Cevaplar Kitabı",
+      "desc": "Yaratılış ve kökenler hakkında sıkça sorulan 12 soruya yanıtlar.",
+      "long": "Ken Ham, Andrew Snelling ve Carl Wieland; Yaratılış, yaratılış ve evrim hakkında en sık sorulan on iki soruyu yanıtlıyor: Kayin'in karısı nereden geldi, dinozorlar ne olacak, milyonlarca yıllık süreç Kutsal Kitap'la nasıl bağdaşır, Nuh Tufanı tarihsel bir olay mıdır, ırkların çeşitliliğini nasıl açıklarız? Ebeveynler, öğretmenler ve gençler için değerli bir kaynak."
+    },
+    "cults": {
+      "title": "Kutsal Kitap Işığında Tarikatlar ve Dünya Dinleri",
+      "desc": "Kutsal Kitap temelli bir değerlendirmeyle başlıca tarikatlar ve dinlere genel bakış.",
+      "long": "Nikolai Porublev, başlıca dünya dinlerine (İslam, Hinduizm, Budizm, Yahudilik) ve tanınmış tarikatlar ile sahte Hristiyan akımlarına (Yehova'nın Şahitleri, Mormonlar, Hristiyan Bilimi, New Age) dengeli bir genel bakış sunuyor. Her akımın tarihini, öğretilerini, kutsal metinlerini ve uygulamalarını aktardıktan sonra Kutsal Yazılar ışığında değerlendiriyor; inananların tanıklığı için yararlı bir rehber."
+    },
+    "twobabylons": {
+      "title": "İki Babil",
+      "desc": "Birçok dini ayinin pagan kökenlerine dair 1853 tarihli bir inceleme.",
+      "long": "İlk olarak 1853'te yayımlanan Alexander Hislop'un bu eseri, kadim Babil kültleri ile daha sonraki dini gelenekler (bayramlar, semboller, mevkiler ve törenler) arasındaki paralellikleri kapsamlı tarihsel kanıtlarla ortaya koyuyor. Konu hakkındaki en etkili Protestan incelemelerden biri olup bugün hâlâ Kutsal Yazılar ışığında eleştirel bir yaklaşımla okunmaktadır."
+    },
+    "antiquities": {
+      "title": "Yahudilerin Eski Eserleri",
+      "desc": "Yaratılıştan Büyük Hirodes'e kadar Yahudi halkının tarihi.",
+      "long": "Yahudi tarihçi ve kâhin Flavius Josephus (MS 37 – y. 100), Greko-Romen okuyucu kitlesi için yirmi kitaptan oluşan bu tarihi kaleme aldı: yaratılıştan atalara, mısır'dan çıkışa, hâkimler ve krallara, sürgün ve dönüşe, Makabelere ve Büyük Hirodes'e kadar. Her iki Antlaşma'nın tarihsel arka planı için paha biçilmez bir kaynak."
+    },
+    "jewishwar": {
+      "title": "Yahudi Savaşı",
+      "desc": "Kudüs kuşatması ve Yahudi Savaşı olayları.",
+      "long": "Bir görgü tanığı olan Josephus, Yahudilerin Roma'ya karşı isyanını (MS 66–73), Titus tarafından gerçekleştirilen yıkıcı Kudüs kuşatmasını, İkinci Tapınak'ın yıkılışını ve Masada'daki direnişi anlatıyor. Birinci yüzyıl Filistin'i ve İsa'nın Kudüs'ün yıkılışı hakkındaki sözlerini anlamak için en önemli kutsal metin dışı kaynaklardan biri."
+    },
+    "homiletics": {
+      "title": "Kutsal Kitap'a dayalı vaaz nasıl hazırlanır",
+      "desc": "Kutsal Kitap'a dayalı vaazlar hazırlamak ve sunmak.",
+      "long": "Bu vaaz sanatı (homiletik) ders kitabı, Hristiyan vaazının sanatını ve bilimini adım adım tanıtıyor: metni yorumlama, vaazı yapılandırma, vaaz türleri, dil, örnekleme, uygulama, vaizin ruhsal hazırlığı ve sunumun pratik boyutları. Vaizler ve Kutsal Kitap okulu öğrencileri için temel bir başvuru kaynağı."
+    },
+    "prophets": {
+      "title": "Dikkat: Peygamberler!",
+      "desc": "Son zaman aldanışlarına eleştirel bir bakış.",
+      "long": "Wolfgang Bühne, karizmatik hareketi incelemeye devam ederek günümüzdeki 'peygamberlerin', 'elçilerin' ve mucize yaratanların nasıl sahte beklentiler oluşturduğunu ve kiliseleri nasıl huzursuz ettiğini somut örneklerle gösteriyor. Peygamberliklere ve olağanüstü deneyimlere karşı ölçülü ve Kutsal Kitap'la sınanmış bir tutum takınmaya yönelik bir çağrı."
+    },
+    "fire": {
+      "title": "Ateşle Oynamak",
+      "desc": "Pentikostal ve karizmatik hareketlerin kökeni ve gelişimi.",
+      "long": "Wolfgang Bühne, Pentikostal ve karizmatik hareketlerin tarihini 20. yüzyılın başından 'Üçüncü Dalga'ya kadar izliyor; önderleri, öğretileri, peygamberlik iddialarını, belirti ve harikaları Kutsal Yazılar ışığında inceliyor. Polemik amaçlı bir saldırı değil, dikkatle belgelenmiş, pastörel sorumlulukla yazılmış bir uyarı."
+    },
+    "luther": {
+      "title": "İşte Buradayım — Martin Luther'in Yaşamı",
+      "desc": "Martin Luther'in klasik biyografisi.",
+      "long": "Roland Bainton'ın 'İşte Buradayım' adlı eseri, Martin Luther'in Augustinusçu bir keşişten Reformcuya uzanan öyküsünü anlatan dünyanın en tanınmış biyografisidir: manastırdaki iç çatışmaları, 95 Tez'i, Worms Diyet Meclisi'ni, Wartburg'da Kutsal Kitap çevirisini, köylü savaşlarını, yeni kilisenin düzenlenmesini ve Wittenberg'deki son yıllarını anlatırken aynı zamanda Reform'un teolojik içgörülerini de aktarıyor."
+    },
+    "otspeaks": {
+      "title": "Eski Antlaşma Konuşuyor",
+      "desc": "Eski Antlaşma neden tarihsel bir anıttan çok daha fazlasıdır?",
+      "long": "Samuel J. Schultz, Eski Antlaşma'yı tarihsel, coğrafi ve teolojik bağlamında inceliyor: Yaratılış'tan atalara, Sina antlaşmasına, fethe, krallara, peygamberlere ve Pers döneminin sonuna kadar uzanarak Eski Antlaşma'nın yaşayan Tanrı'ya nasıl tanıklık ettiğini ve Mesih'e nasıl işaret ettiğini gösteriyor."
+    },
+    "ntsurvey": {
+      "title": "Yeni Antlaşma İncelemesi",
+      "desc": "Yeni Antlaşma'nın arka planı ve kitapları.",
+      "long": "Merrill C. Tenney, Yeni Antlaşma'nın 27 kitabına dair kapsamlı bir genel bakış sunuyor: Yahudilik ve Roma'nın tarihsel ortamı, İsa'nın yaşamı, Elçilerin İşleri, Pavlus'un Mektupları, Genel Mektuplar ve Esinleme. Her kitap için: yazar, muhataplar, yapı, teolojik vurgular ve uygulama. Kutsal Kitap okulları ve vaizler için standart bir kaynak."
+    },
+    "hermeneutics": {
+      "title": "Yorumbilim",
+      "desc": "Kutsal Kitap'ı yorumlamanın ilkeleri ve süreci.",
+      "long": "Henry A. Virkler'in bu ders kitabı Kutsal Kitap yorumuna sistematik bir giriştir: yorumbilim tarihi, tarihsel-dilbilgisel yöntem, bağlam, edebi türler (anlatı, şiir, bilgelik, peygamberlik, benzetmeler, mektuplar), tipoloji ve uygulama. Akademik, açık biçimde yapılandırılmış ve birçok pratik alıştırma içeren bir eser."
+    },
+    "howtoread": {
+      "title": "Kutsal Kitap Bütün Değeriyle Nasıl Okunur?",
+      "desc": "Kutsal Kitap'ı derinlemesine anlamak her okuyucu için mümkündür.",
+      "long": "Fee ve Stuart'ın uluslararası klasiği, Kutsal Kitap'ın farklı türlerinin nasıl doğru okunacağını gösteriyor: anlatı, yasa, mezmurlar, bilgelik, peygamberlik, müjdeler, benzetmeler, mektuplar, esinleme. Her bölüm örnekler ve pratik uygulamalar bakımından zengin olup dikkatli bir okumanın sadık bir yoruma ve hayatla bağlantılı bir uygulamaya nasıl yol açtığını gösteriyor."
+    },
+    "ntexegesis": {
+      "title": "Yeni Antlaşma Tefsiri",
+      "desc": "Kutsal Kitap yazarının ne kastettiğine dair tarihsel inceleme.",
+      "long": "Gordon D. Fee, bir Yeni Antlaşma metninin gözlemden tamamlanmış bir tefsirine giden yolu adım adım açıklıyor: metin eleştirisi, çevirilerin karşılaştırılması, tarihsel-kültürel bağlam, edebi bağlam, dilbilgisi, sözcük incelemeleri, Kutsal Kitap teolojisi bağlamı, ikincil literatür ve uygulama. Vaizler, öğrenciler ve Kutsal Kitap'ı derinlemesine okumak isteyenler için."
+    }
   },
-  "homiletics": {
-   "title": "הומילטיקה — ספר לימוד",
-   "desc": "הכנה ונשיאה של דרשות מקראיות.",
-   "long": "ספר לימוד זה להומילטיקה מציג צעד אחר צעד את אומנות הדרשה המשיחית: פירוש הטקסט, מבנה הדרשה, סגנונות דרשה, שפה, שימוש במשלים ודוגמאות, יישום מעשי, הכנתו הרוחנית של הדרשן וסוגיות מעשיות של מסירת הדרשה. חיבור יסוד לדרשנים ולתלמידי בתי ספר למקרא."
+  "ro": {
+    "history2": {
+      "title": "Istoria creștinismului, Vol. 2 — De la Reformă până în zilele noastre",
+      "desc": "Viața Bisericii din secolul al XVI-lea până în vremea noastră.",
+      "long": "Al doilea volum al operei clasice a lui Justo L. González acoperă Reforma, răspunsul catolic, răspândirea creștinismului în Lumea Nouă, marile treziri spirituale, epoca misiunilor, provocările teologice ale modernității și creșterea bisericii în Asia, Africa și America Latină. O privire de ansamblu excelentă pentru pastori, studenți și cititori obișnuiți."
+    },
+    "history1": {
+      "title": "Istoria creștinismului, Vol. 1 — De la Biserica primară până la Reformă",
+      "desc": "Cum s-a răspândit credința creștină în întreaga lume.",
+      "long": "Primul volum pornește de la Noul Testament, trecând prin Biserica primară, persecuții, concilii, monahism, papalitatea medievală, scolastică și precursorii Reformei. González îmbină rigoarea academică cu un limbaj accesibil și așază întotdeauna istoria bisericii în contextul ei politic și cultural."
+    },
+    "answers": {
+      "title": "Cartea răspunsurilor",
+      "desc": "Răspunsuri la 12 întrebări comune despre Geneza și origini.",
+      "long": "Ken Ham, Andrew Snelling și Carl Wieland răspund la douăsprezece dintre cele mai frecvente întrebări despre Geneza, creație și evoluție: de unde a provenit soția lui Cain, ce este cu dinozaurii, cum se împacă milioanele de ani cu Biblia, este Potopul un eveniment istoric, cum explicăm diversitatea raselor. O resursă valoroasă pentru părinți, învățători și tineri."
+    },
+    "cults": {
+      "title": "Secte și religii ale lumii în lumina Bibliei",
+      "desc": "Prezentare generală a principalelor secte și religii cu o evaluare biblică.",
+      "long": "Nikolai Porublev oferă o imagine de ansamblu echilibrată a marilor religii ale lumii (islam, hinduism, budism, iudaism) și a unor secte și mișcări pseudo-creștine bine-cunoscute (Martorii lui Iehova, mormonii, Știința Creștină, New Age). Pentru fiecare mișcare, el prezintă istoria, învățăturile, scrierile și practicile, evaluându-le apoi prin Scriptură — un ghid util pentru mărturia credincioșilor."
+    },
+    "twobabylons": {
+      "title": "Cele două Babiloane",
+      "desc": "Un studiu din 1853 despre rădăcinile păgâne ale multor rituri religioase.",
+      "long": "Publicată pentru prima dată în 1853, lucrarea lui Alexander Hislop folosește dovezi istorice ample pentru a evidenția paralelele dintre cultele vechiului Babilon și tradițiile religioase ulterioare — sărbători, simboluri, funcții ecleziastice și ceremonii. Multă vreme una dintre cele mai influente tratări protestante ale subiectului, este citită și astăzi cu reflecția critică cuvenită în lumina Scripturii."
+    },
+    "antiquities": {
+      "title": "Antichități iudaice",
+      "desc": "Istoria poporului evreu de la creație până la Irod cel Mare.",
+      "long": "Flavius Josephus (37 – c. 100 d.Hr.), istoric și preot evreu, a scris această istorie în douăzeci de cărți pentru publicul greco-roman: de la creație, prin patriarhi, exod, judecători și regi, exil și întoarcere, macabei și până la Irod cel Mare. O resursă inestimabilă pentru contextul istoric al ambelor Testamente."
+    },
+    "jewishwar": {
+      "title": "Războiul iudaic",
+      "desc": "Asediul Ierusalimului și evenimentele Războiului Iudaic.",
+      "long": "Ca martor ocular, Josephus relatează revolta evreiască împotriva Romei (66–73 d.Hr.), asediul devastator al Ierusalimului de către Titus, distrugerea celui de-al Doilea Templu și rezistența de la Masada. Una dintre cele mai importante surse nebiblice pentru Palestina primului secol și pentru înțelegerea cuvintelor lui Isus despre căderea Ierusalimului."
+    },
+    "homiletics": {
+      "title": "Cum să pregătești o predică biblică",
+      "desc": "Pregătirea și susținerea predicilor biblice.",
+      "long": "Acest manual de omiletică introduce pas cu pas arta și știința predicării creștine: interpretarea textului, structurarea predicii, tipuri de predici, limbaj, ilustrații, aplicare, pregătirea spirituală a predicatorului și aspecte practice ale expunerii. O lucrare fundamentală pentru predicatori și studenți la școlile biblice."
+    },
+    "prophets": {
+      "title": "Atenție: Profeți!",
+      "desc": "O privire critică asupra amăgirilor vremurilor de pe urmă.",
+      "long": "Wolfgang Bühne își continuă analiza mișcării carismatice, arătând prin exemple concrete cum „profeții”, „apostolii” și făcătorii de minuni din zilele noastre creează așteptări false și tulbură bisericile. O chemare la o atitudine sobră și verificată biblic față de profeție și de experiențele extraordinare."
+    },
+    "fire": {
+      "title": "Jocul cu focul",
+      "desc": "Originea și dezvoltarea mișcărilor penticostale și carismatice.",
+      "long": "Wolfgang Bühne urmărește istoria mișcărilor penticostale și carismatice de la începutul secolului al XX-lea până la „al treilea val”, examinând liderii, învățăturile, pretențiile profetice, semnele și minunile în lumina Scripturii. Nu este un atac polemic, ci un avertisment atent documentat și responsabil din punct de vedere pastoral."
+    },
+    "luther": {
+      "title": "Aici stau — O viață a lui Martin Luther",
+      "desc": "Biografia clasică a lui Martin Luther.",
+      "long": "Cartea „Aici stau” de Roland Bainton este cea mai cunoscută biografie a lui Martin Luther la nivel mondial, relatând drumul său de la călugăr augustinian la Reformator: frământările din mănăstire, cele 95 de teze, Dieta de la Worms, traducerea Bibliei la Wartburg, războaiele țărănești, organizarea noii biserici și ultimii ani la Wittenberg — prezentând totodată convingerile teologice fundamentale ale Reformei."
+    },
+    "otspeaks": {
+      "title": "Vechiul Testament vorbește",
+      "desc": "De ce Vechiul Testament este mult mai mult decât un monument istoric.",
+      "long": "Samuel J. Schultz analizează Vechiul Testament în contextul său istoric, geografic și teologic: de la Geneza, prin patriarhi, legământul de la Sinai, cucerirea Canaanului, regi și profeți, până la sfârșitul perioadei persane, arătând cum Vechiul Testament dă mărturie despre Dumnezeul cel viu și arată spre Hristos."
+    },
+    "ntsurvey": {
+      "title": "Studiu introductiv al Noului Testament",
+      "desc": "Contextul și cărțile Noului Testament.",
+      "long": "Merrill C. Tenney oferă o privire de ansamblu cuprinzătoare asupra celor 27 de cărți ale Noului Testament: cadrul istoric al iudaismului și al Romei, viața lui Isus, Faptele Apostolilor, epistolele pauline, epistolele generale și Apocalipsa. Pentru fiecare carte sunt prezentate: autorul, destinatarii, structura, accentele teologice și aplicarea practică. O lucrare de referință pentru școlile biblice și predicatori."
+    },
+    "hermeneutics": {
+      "title": "Hermeneutică",
+      "desc": "Principiile și procesul interpretării Bibliei.",
+      "long": "Manualul lui Henry A. Virkler este o introducere sistematică în interpretarea biblică: istoria hermeneuticii, metoda istorico-gramaticală, contextul, genurile literare (narațiune, poezie, înțelepciune, profeție, parabole, epistole), tipologia și aplicarea. Riguros din punct de vedere academic, clar structurat, însoțit de numeroase exerciții practice."
+    },
+    "howtoread": {
+      "title": "Cum să citim Biblia cu folos",
+      "desc": "O înțelegere profundă a Bibliei este accesibilă oricărui cititor.",
+      "long": "Lucrarea clasică internațională a autorilor Fee și Stuart arată cum să citim corect diferitele genuri literare ale Bibliei — narațiune, lege, psalmi, înțelepciune, profeție, evanghelii, parabole, epistole, apocalipsă. Fiecare capitol este bogat în exemple și aplicații practice, arătând cum o citire atentă conduce la o interpretare fidelă și o aplicare relevantă."
+    },
+    "ntexegesis": {
+      "title": "Exegeza Noului Testament",
+      "desc": "Studiul istoric al intenției autorului biblic.",
+      "long": "Gordon D. Fee descrie pas cu pas drumul de la observație la o exegeză completă a unui text din Noul Testament: critica textuală, compararea traducerilor, contextul istorico-cultural, contextul literar, gramatica, studiile de cuvinte, contextul biblico-teologic, literatura secundară și aplicarea. Destinată predicatorilor, studenților și cititorilor serioși ai Bibliei."
+    }
   },
-  "prophets": {
-   "title": "זהירות: נביאים!",
-   "desc": "מבט ביקורתי על הונאות אחרית הימים.",
-   "long": "וולפגנג בינה ממשיך בבחינת התנועה הכריזמטית, ומראה באמצעות דוגמאות קונקרטיות כיצד 'נביאים', 'שליחים' ועושי מופתים בני זמננו יוצרים ציפיות שווא ומערערים קהילות. קריאה לעמדה שקולה, מיושבת ובדוקה על פי כתבי הקודש כלפי נבואה וחוויות על-טבעיות."
-  },
-  "fire": {
-   "title": "משחק באש",
-   "desc": "מקורן והתפתחותן של התנועות הפנטקוסטליות והכריזמטיות.",
-   "long": "וולפגנג בינה עוקב אחר תולדות התנועות הפנטקוסטליות והכריזמטיות מראשית המאה ה-20 ועד ל'גל השלישי', ובוחן מנהיגים, תורות, טענות לנבואה, אותות ומופתים לאור כתבי הקודש. אין זה כתב פולמוס משתלח, אלא אזהרה מנומקת היטב ובעלת אחריות רועית."
-  },
-  "luther": {
-   "title": "על זאת אני עומד — חיי מרטין לותר",
-   "desc": "ביוגרפיה קלאסית של מרטין לותר.",
-   "long": "ספרו של רולנד ביינטון 'על זאת אני עומד' הוא הביוגרפיה המפורסמת ביותר בעולם של מרטין לותר, המתארת את מסעו מנזיר אוגוסטיני לרפורמטור: המאבקים במנזר, 95 התזות, ועידת וורמס, תרגום כתבי הקודש בטירת וארטבורג, מלחמות האיכרים, כינון הכנסייה החדשה ושנותיו האחרונות בוויטנברג — תוך הבהרת התובנות התיאולוגיות של הרפורמציה."
-  },
-  "otspeaks": {
-   "title": "הברית הישנה מדברת",
-   "desc": "מדוע התנ״ך הוא הרבה מעבר למצבה היסטורית.",
-   "long": "סמואל ג׳. שולץ סוקר את התנ״ך בהקשרו ההיסטורי, הגיאוגרפי והתיאולוגי: מספר בראשית, דרך האבות, ברית סיני, כיבוש הארץ, המלכים, הנביאים ועד לסוף התקופה הפרסית, ומראה כיצד התנ״ך מעיד על אלוהים חיים ומצביע על המשיח."
-  },
-  "ntsurvey": {
-   "title": "מבוא לברית החדשה",
-   "desc": "רקע וספרי הברית החדשה.",
-   "long": "מריל ק. טני מספק סקירה מקיפה של 27 ספרי הברית החדשה: הרקע ההיסטורי של היהדות ורומא, חיי ישוע, מעשי השליחים, איגרות פאולוס, האיגרות הכלליות וספר ההתגלות. עבור כל ספר: המחבר, הנמענים, המבנה, הדגשים התיאולוגיים והיישום המעשי. ספר יסוד לבתי ספר למקרא ולדרשנים."
-  },
-  "hermeneutics": {
-   "title": "הרמנויטיקה",
-   "desc": "עקרונות ותהליך פרשנות כתבי הקודש.",
-   "long": "ספר הלימוד של הנרי א. וירקלר הוא מבוא שיטתי לפרשנות המקרא: תולדות ההרמנויטיקה, השיטה ההיסטורית-דקדוקית, הקשר, סוגות ספרותיות (סיפורת, שירה, חוכמה, נבואה, משלים, איגרות), טיפולוגיה ויישום מעשי. חיבור מדעי, מובנה בבהירות ועשיר בתרגילים מעשיים."
-  },
-  "howtoread": {
-   "title": "איך לקרוא את התנ״ך במלוא משמעותו",
-   "desc": "הבנה עמוקה של כתבי הקודש בהישג ידו של כל קורא.",
-   "long": "הספר הקלאסי של פי וסטיוארט מראה כיצד לקרוא נכון את הסוגות השונות במקרא — סיפורת, חוק, תהילים, חוכמה, נבואה, בשורות, משלים, איגרות והתגלות. כל פרק שופע דוגמאות ויישום מעשי, וממחיש כיצד קריאה קפדנית מובילה לפרשנות נאמנה וליישום רלוונטי."
-  },
-  "ntexegesis": {
-   "title": "אקסגזה של הברית החדשה",
-   "desc": "מחקר היסטורי של כוונת מחבר המקרא.",
-   "long": "גורדון ד. פי מתאר צעד אחר צעד את הדרך מהתבוננות בטקסט ועד לפרשנות מוגמרת של קטע מהברית החדשה: ביקורת נוסח, השוואת תרגומים, הקשר היסטורי-תרבותי, הקשר ספרותי, דקדוק, חקר מילים, הקשר מקראי-תיאולוגי, ספרות מחקר ויישום מעשי. מיועד לדרשנים, סטודנטים וקוראי מקרא רציניים."
+  "mn": {
+    "history2": {
+      "title": "Христийн шашны түүх, 2-р боть — Шинэчлэлээс өнөөг хүртэл",
+      "desc": "XVI зуунаас өнөө үе хүртэлх сүмийн амьдрал.",
+      "long": "Хусто Л. Гонзалесын энэхүү сонгодог бүтээлийн хоёрдугаар боть нь Шинэчлэл, Католик сүмийн хариу үйлдэл, Христийн шашин Шинэ тивд түгсэн явдал, агуу сэргэлтүүд, илгээлтийн эрин үе, орчин үеийн теологийн сорилтууд болон Ази, Африк, Латин Америк дахь сүмийн өсөлтийг хамардаг. Пасторууд, оюутнууд болон нийт итгэгчдэд зориулсан гайхалтай тойм юм."
+    },
+    "history1": {
+      "title": "Христийн шашны түүх, 1-р боть — Анхны сүмээс Шинэчлэл хүртэл",
+      "desc": "Христийн итгэл дэлхий даяар хэрхэн түгсэн тухай.",
+      "long": "Нэгдүгээр боть нь Шинэ Гэрээний үеэс эхлэн анхны сүм, хавчлага хяхалт, сүмийн чуулганууд, лам хуврагийн ёс, дундад зууны папын эрх мэдэл, схоластик болон Шинэчлэлийн анхдагчдын үеийг өгүүлдэг. Гонзалес нягт нямбай судалгааг ойлгомжтой хэл найруулгатай хослуулж, сүмийн түүхийг улс төр, соёлын нөхцөл байдалтай нь уялдуулан үзүүлжээ."
+    },
+    "answers": {
+      "title": "Хариултын ном",
+      "desc": "Эхлэл ном болон орчлон ертөнцийн үүслийн талаарх түгээмэл 12 асуултын хариулт.",
+      "long": "Кен Хэм, Эндрю Снеллинг, Карл Виланд нар Эхлэл ном, бүтээл болон хувьслын тухай хамгийн түгээмэл асуудаг арван хоёр асуултад хариулжээ: Каины эхнэр хаанаас ирсэн бэ, үлэг гүрвэлүүд юу болсон бэ, олон сая жил Библитэй хэрхэн нийцэх вэ, Их үер түүхэн үйл явдал мөн үү, арьсны өнгө, үндэстнүүдийн олон янз байдлыг хэрхэн тайлбарлах вэ. Эцэг эхчүүд, багш нар болон залуучуудад нэн үнэтэй бүтээл."
+    },
+    "cults": {
+      "title": "Гаж урсгалууд ба дэлхийн шашнууд Библийн гэрэлд",
+      "desc": "Голлох гаж урсгалууд болон шашнуудын тойм ба библийн үнэлэлт дүгнэлт.",
+      "long": "Николай Порублев дэлхийн гол шашнууд (Ислам, Хинди, Буддын шашин, Иудейн шашин) болон олны танил гаж урсгалууд, хуурамч христийн хөдөлгөөнүүдийг (Иеговагийн Гэрчүүд, Мормончууд, Христийн Шинжлэх Ухаан, Шинэ Эрин Үе) тэнцвэртэйгээр тоймлон харуулжээ. Тэрээр урсгал бүрийн түүх, сургаал, судар, зан үйлийг танилцуулж, дараа нь Бичээсээр үнэлэн дүгнэсэн нь итгэгчдэд гэрчлэл хийхэд туслах хөтөч болдог."
+    },
+    "twobabylons": {
+      "title": "Хоёр Вавилон",
+      "desc": "Олон шашны зан үйлийн харийн шүтлэгийн үндэс сурвалжийг судалсан 1853 оны бүтээл.",
+      "long": "Анх 1853 онд хэвлэгдсэн Александр Хислопын энэхүү бүтээл нь эртний Вавилоны шүтлэг болон хожмын шашны уламжлалуудын баяр наадам, бэлгэдэл, тушаал дэвшил, зан үйлийн ижил төстэй талуудыг түүхийн өргөн хүрээтэй баримтад тулгуурлан мөшгижээ. Энэ сэдвээрх Протестант ертөнцийн хамгийн нөлөө бүхий бүтээлүүдийн нэг бөгөөд Бичээсийн гэрэлд шүүмжлэлтэйгээр эргэцүүлэн уншигдсаар байна."
+    },
+    "antiquities": {
+      "title": "Иудейн эртний түүх",
+      "desc": "Бүтээлээс эхлээд Их Херод хаан хүртэлх Еврей ард түмний түүх.",
+      "long": "Иудейн түүхч бөгөөд тахилч Иосиф Флавий (МЭ 37 – ойролцоогоор 100) грек-ромын уншигчдад зориулан энэхүү хорин боть түүхийг бүтээжээ: бүтээлээс эхлээд өвөг дээдсийн үе, Египетээс гарсан нь, шүүгчид ба хаад, цөллөг ба эргэн ирэлт, Маккавейн үе, Их Херод хаан хүртэлх цаг үеийг хамардаг. Хуучин ба Шинэ Гэрээний түүхэн нөхцөл байдлыг ойлгоход үнэлж баршгүй эх сурвалж юм."
+    },
+    "jewishwar": {
+      "title": "Иудейн дайн",
+      "desc": "Иерусалимын бүслэлт болон Иудейн дайны үйл явдлууд.",
+      "long": "Иосиф Флавий өөрийн биеэр гэрч болсны хувьд Ромын эсрэг Иудейн бослого (МЭ 66–73), Тит жанжны Иерусалимыг сүйрүүлсэн бүслэлт, Хоёр дахь сүмийн сүйрэл, Масада дахь эсэргүүцлийг хүүрнэн өгүүлдэг. Нэгдүгээр зууны Палестиныг болон Иерусалимын уналтын талаарх Есүсийн үгсийг ойлгоход Библийн бус хамгийн чухал эх сурвалжуудын нэг юм."
+    },
+    "homiletics": {
+      "title": "Библийн номлолыг хэрхэн бэлтгэх вэ",
+      "desc": "Библийн номлол бэлтгэх ба хүргэх тухай.",
+      "long": "Гомилетикийн энэхүү сурах бичиг нь Христийн номлолын урлаг болон шинжлэх ухааныг алхам алхмаар заадаг: бичвэрийг тайлбарлах, номлолыг бүтэцжүүлэх, номлолын хэлбэрүүд, хэл найруулга, жишээ зураглал, хэрэгжүүлэлт, номлогчийн сүнслэг бэлтгэл болон номлол хүргэх практик асуудлууд. Номлогчид болон Библийн сургуулийн оюутнуудад зориулсан суурь бүтээл."
+    },
+    "prophets": {
+      "title": "Болгоомжил: Эш үзүүлэгчид!",
+      "desc": "Төгсгөлийн цаг үеийн мэхлэлтүүдийг шүүмжлэлтэйгээр авч үзэх нь.",
+      "long": "Вольфганг Бюне харизматик хөдөлгөөний талаарх судалгаагаа үргэлжлүүлэн, орчин үеийн 'эш үзүүлэгчид', 'элч нар' болон гайхамшиг үйлдэгчид чуулгануудад хэрхэн хуурамч хүлээлт үүсгэж, бужигнуулж буйг бодит жишээн дээр харуулжээ. Эш үзүүлэг болон ер бусын туршлагуудад эрүүл ухаанаар, Библиэр шалгагдсан хандлагатай байхыг уриалсан бүтээл."
+    },
+    "fire": {
+      "title": "Галтай наадах нь",
+      "desc": "Пентекост ба харизматик хөдөлгөөний үүсэл, хөгжил.",
+      "long": "Вольфганг Бюне Пентекост ба харизматик хөдөлгөөний түүхийг XX зууны эхэн үеэс 'Гурав дахь давалгаа' хүртэл судалж, удирдагчид, сургаалууд, эш үзүүллэгийн мэдэгдлүүд, тэмдэг гайхамшгуудыг Бичээсийн гэрэлд нягтлан үзжээ. Энэ нь хий хоосон маргаан бус, харин нягт нямбай баримтжуулсан, хоньчны хариуцлага бүхий сэрэмжлүүлэг юм."
+    },
+    "luther": {
+      "title": "Би энд зогсож байна — Мартин Лютерийн амьдрал",
+      "desc": "Мартин Лютерийн сонгодог намтар.",
+      "long": "Роланд Бэйнтоны 'Би энд зогсож байна' хэмээх ном нь Мартин Лютерийн дэлхийд хамгийн алдартай намтар бөгөөд түүний Августины лам байснаас эхлээд Шинэчлэгч болсон замналыг өгүүлдэг: хийд дэх дотоод тэмцэл, 95 сэдэв, Вормсын хурал, Вартбург цайзад Библийг орчуулсан явдал, тариачдын дайн, шинэ чуулганы зохион байгуулалт болон Виттенберг дэх сүүлийн он жилүүд — мөн түүнчлэн Шинэчлэлийн теологийн ойлголтуудыг дамжуулдаг."
+    },
+    "otspeaks": {
+      "title": "Хуучин Гэрээ өгүүлж байна",
+      "desc": "Хуучин Гэрээ яагаад зөвхөн түүхийн дурсгалаас хавьгүй илүү зүйл болох тухай.",
+      "long": "Сэмюэл Ж. Шульц Хуучин Гэрээг түүх, газар зүй, теологийн хүрээнд тоймлон авч үзжээ: Эхлэл номоос өвөг дээдэс, Синайн гэрээ, газар нутгийг эзлэн авсан нь, хаад, эш үзүүлэгчдээс эхлээд Персийн эзэнт гүрний төгсгөл хүртэл судалж, Хуучин Гэрээ нь амьд Бурханыг хэрхэн гэрчилж, Христ рүү хэрхэн заадгийг харуулсан байна."
+    },
+    "ntsurvey": {
+      "title": "Шинэ Гэрээний тойм",
+      "desc": "Шинэ Гэрээний номууд ба түүхэн нөхцөл байдал.",
+      "long": "Меррилл С. Тенни Шинэ Гэрээний 27 номыг бүхэлд нь тоймлон харуулжээ: Иудей болон Ромын түүхэн нөхцөл, Есүсийн амьдрал, Үйлс, Паулын захидлууд, Ерөнхий захидлууд болон Илчлэлт. Ном бүрийн зохиогч, хүлээн авагчид, бүтэц, теологийн онцлог болон хэрэгжүүлэлтийг багтаасан. Библийн сургуулиуд болон номлогчдод зориулсан жишиг бүтээл юм."
+    },
+    "hermeneutics": {
+      "title": "Герменевтик",
+      "desc": "Библийг тайлбарлах зарчим ба үйл явц.",
+      "long": "Хенри А. Вирклер энэхүү сурах бичигтээ библийн тайлбарлалын талаар системтэй удиртгалыг өгчээ: герменевтикийн түүх, түүх-хэл зүйн арга, хам сэдэв, уран зохиолын төрөл жанрууд (хүүрнэл, яруу найраг, мэргэн ухаан, эш үзүүлэг, сургаалт зүйрлэл, захидал), бэлгэдэл (типологи) болон практик хэрэгжүүлэлт. Эрдэм шинжилгээний үндэслэлтэй, ойлгомжтой бүтэцтэй, олон тооны практик дасгалуудтай."
+    },
+    "howtoread": {
+      "title": "Библийг бүх үнэ цэнээр нь хэрхэн унших вэ",
+      "desc": "Библийн гүн гүнзгий ойлголт уншигч бүрд боломжтой.",
+      "long": "Фи ба Стюарт нарын олон улсын сонгодог бүтээл нь Библийн янз бүрийн төрөл жанрыг (хүүрнэл, хууль, дуулал, мэргэн ухаан, эш үзүүлэг, сайн мэдээ, сургаалт зүйрлэл, захидал, илчлэлт) хэрхэн зөв уншихыг заадаг. Бүлэг бүр нь жишээ ба практик хэрэглээгээр баялаг бөгөөд анхааралтай унших нь хэрхэн үнэнч тайлбарлал ба бодит хэрэгжүүлэлтэд хүргэдгийг харуулдаг."
+    },
+    "ntexegesis": {
+      "title": "Шинэ Гэрээний экзегез",
+      "desc": "Библийн зохиогчийн санаа зорилгыг түүхэн талаас нь судлах нь.",
+      "long": "Гордон Д. Фи нь Шинэ Гэрээний эх бичвэрийг ажиглахаас эхлээд бүрэн гүйцэд экзегез (тайлбарлал) хийх хүртэлх алхмуудыг тайлбарласан: эх бичвэрийн шүүмжлэл, орчуулгуудын харьцуулалт, түүх-соёлын нөхцөл байдал, уран зохиолын хам сэдэв, хэл зүй, үгийн судалгаа, библи-теологийн хам сэдэв, нэмэлт ном зохиол болон хэрэгжүүлэлт. Номлогчид, оюутнууд болон Библийг нухацтай судалдаг уншигчдад зориулав."
+    }
   }
- },
- "ar": {
-  "history2": {
-   "title": "قصة المسيحية، المجلد الثاني — من عصر الإصلاح إلى يومنا هذا",
-   "desc": "حياة الكنيسة من القرن السادس عشر حتى عصرنا الحاضر.",
-   "long": "يغطي المجلد الثاني من العمل الكلاسيكي للمؤلف خوستو ل. غونزاليس عصر الإصلاح، والاستجابة الكاثوليكية، وانتشار المسيحية في العالم الجديد، والنهضات الكبرى، وعصر الإرساليات، والتحديات اللاهوتية للحداثة، ونمو الكنيسة في آسيا وإفريقيا وأمريكا اللاتينية. نظرة عامة متميزة للرعاة والطلاب والقراء العامين."
-  },
-  "history1": {
-   "title": "قصة المسيحية، المجلد الأول — من الكنيسة الأولى إلى عصر الإصلاح",
-   "desc": "كيف انتشر الإيمان المسيحي عبر العالم.",
-   "long": "ينتقل المجلد الأول من العهد الجديد عبر الكنيسة الأولى، والاضطهادات، والمجامع، والرهبنة، والبابوية في العصور الوسطى، واللاهوت المدرسي (السكولاستية)، ورواد الإصلاح. يجمع غونزاليس بين البحث الأكاديمي الدقيق والأسلوب السلس المتاح للجميع، ويضع تاريخ الكنيسة دائماً في سياقه السياسي والثقافي."
-  },
-  "answers": {
-   "title": "كتاب الإجابات",
-   "desc": "إجابات على 12 سؤالاً شائعاً حول سفر التكوين والأصول.",
-   "long": "يجيب كين هام، وأندرو سنيلينغ، وكارل ويلاند على اثني عشر سؤالاً من أكثر الأسئلة شيوعاً حول سفر التكوين والخلق والتطور: من أين جاءت زوجة قايين، وماذا عن الديناصورات، وكيف تتوافق ملايين السنين مع الكتاب المقدس، وهل طوفان نوح حدث تاريخي، وكيف نفسر تنوع الأجناس البشرية. مرجع قيّم للآباء والمعلمين والشباب."
-  },
-  "cults": {
-   "title": "البدع والأديان العالمية في ضوء الكتاب المقدس",
-   "desc": "نظرة عامة على البدع والأديان الرئيسية مع تقييم كتابي.",
-   "long": "يقدم نيكولاي بوربليف نظرة عامة متوازنة على الأديان العالمية الكبرى (الإسلام، الهندوسية، البوذية، اليهودية) وكذلك على البدع والحركات شبه المسيحية المعروفة (شهود يهوه، المورمون، العلم المسيحي، العصر الجديد). يعرض لكل حركة تاريخها وتعاليمها وكتبها وممارساتها، ثم يقيّمها في ضوء كلمة الله — دليل عملي ومفيد للمؤمنين في الشهادة لإيمانهم."
-  },
-  "twobabylons": {
-   "title": "البابليتان",
-   "desc": "دراسة تعود لعام 1853 حول الجذور الوثنية للعديد من الطقوس الدينية.",
-   "long": "نُشر عمل ألكسندر هيسلوب لأول مرة عام 1853، ويستخدم أدلة تاريخية موسعة لتتبع أوجه الشبه بين الطقوس البابلية القديمة والتقاليد الدينية اللاحقة — الأعياد والرموز والرتب الكهنوتية والاحتفالات. ظل لفترة طويلة أحد أكثر المعالجات البروتستانتية تأثيراً في هذا الموضوع، ولا يزال يُقرأ حتى اليوم مع مراعاة التفكير النقدي في ضوء الكتاب المقدس."
-  },
-  "antiquities": {
-   "title": "عاديات اليهود",
-   "desc": "تاريخ الشعب اليهودي من الخليقة حتى هيرودس الكبير.",
-   "long": "كتب المؤرخ والكاهن اليهودي فلافيوس يوسيفوس (37 – نحو 100 م) هذا التاريخ المكون من عشرين كتاباً لجمهور يوناني روماني: بدءاً من الخليقة مروراً بالآباء، والخروج، والقضاة والملوك، والسبي والرجوع، والمكابيين، وصولاً إلى هيرودس الكبير. مرجع لا يُقدّر بثمن لفهم الخلفية التاريخية لكلا العهدين."
-  },
-  "jewishwar": {
-   "title": "الحرب اليهودية",
-   "desc": "حصار أورشليم وأحداث الحرب اليهودية.",
-   "long": "يروي يوسيفوس، بصفته شاهد عيان، تفاصيل الثورة اليهودية ضد روما (66–73 م)، والحصار المدمر الذي فرضه تيطس على أورشليم، وتدمير الهيكل الثاني، والمقاومة في متسادا. يُعد من أهم المصادر غير الكتابية عن فلسطين في القرن الأول ولفهم نبوات يسوع حول سقوط أورشليم."
-  },
-  "homiletics": {
-   "title": "علم الوعظ — كتاب منهجي",
-   "desc": "إعداد العظات الكتابية وإلقاؤها.",
-   "long": "يقدم هذا الكتاب المنهجي في علم الوعظ مدخلاً خطوة بخطوة لفن وعلم الوعظ المسيحي: تفسير النص، وبناء هيكل العظة، وأنواع العظات، واللغة، واستخدام الإيضاحات، والتطبيق، والاستعداد الروحي للواعظ، بالإضافة إلى المسائل العملية المتعلقة بالإلقاء. عمل أساسي للوعاظ وطلاب كليات اللاهوت."
-  },
-  "prophets": {
-   "title": "احذروا: أنبياء!",
-   "desc": "نظرة نقدية على الخداع في أزمنة النهاية.",
-   "long": "يواصل فولفغانغ بينه فحص الحركة الكاريزماتية، مبيناً بأمثلة ملموسة كيف يخلق 'الأنبياء' و'الرسل' وصانعو المعجزات المحدثون توقعات كاذبة ويثيرون البلبلة في الكنائس. نداء ملح لتبني موقف رصين ومختبر كتابياً تجاه النبوة والخبرات الاستثنائية."
-  },
-  "fire": {
-   "title": "اللعب بالنار",
-   "desc": "نشأة وتطور الحركتين الخمسينية والكاريزماتية.",
-   "long": "يتتبع فولفغانغ بينه تاريخ الحركتين الخمسينية والكاريزماتية منذ مطلع القرن العشرين وحتى 'الموجة الثالثة'، متفحصاً قادتها وتعاليمها والادعاءات النبوية والآيات والعجائب في ضوء الكتاب المقدس. ليس الكتاب هجوماً جدلياً، بل تحذيراً موثقاً بدقة ومسؤولاً رعوياً."
-  },
-  "luther": {
-   "title": "هنا أقف — حياة مارتن لوثر",
-   "desc": "السيرة الكلاسيكية لمارتن لوثر.",
-   "long": "يُعد كتاب 'هنا أقف' لرولاند بينتون أشهر سيرة ذاتية لمارتن لوثر في العالم، حيث يروي قصته من راهب أوغسطيني إلى مصلح ديني: صراعاته في الدير، والقضايا الـ 95، ومجمع فورمس، وترجمة الكتاب المقدس في قلعة فارتبورغ، وحروب الفلاحين، وتنظيم الكنيسة الجديدة، وسنواته الأخيرة في فيتنبرغ — مع شرح وافٍ للرؤى اللاهوتية لحركة الإصلاح."
-  },
-  "otspeaks": {
-   "title": "العهد القديم يتكلم",
-   "desc": "لماذا يعد العهد القديم أكثر بكثير من مجرد أثر تاريخي.",
-   "long": "يقدم صموئيل ج. شولتز مسحاً شاملاً للعهد القديم في سياقه التاريخي والجغرافي واللاهوتي: من سفر التكوين عبر الآباء، وعهد سيناء، وامتلاك الأرض، والملوك، والأنبياء، حتى نهاية الحقبة الفارسية، مبيناً كيف يشهد العهد القديم للإله الحي ويشير بوضوح إلى المسيح."
-  },
-  "ntsurvey": {
-   "title": "مسح العهد الجديد",
-   "desc": "خلفية وأسفار العهد الجديد.",
-   "long": "يقدم ميريل س. تيني نظرة شاملة على أسفار العهد الجديد الـ 27: الإطار التاريخي لليهودية والإمبراطورية الرومانية، وحياة يسوع، وسفر أعمال الرسل، ورسائل بولس، والرسائل الجامعة، وسفر الرؤيا. ويوضح لكل سفر: الكاتب، والمتلقين، والهيكل، والتركيزات اللاهوتية، والتطبيق. عمل مرجعي لمدارس الكتاب المقدس والوعاظ."
-  },
-  "hermeneutics": {
-   "title": "علم التفسير (الهرمنيوطيقا)",
-   "desc": "مبادئ ومسار تفسير الكتاب المقدس.",
-   "long": "يمثل كتاب هنري أ. فيركلر مدخلاً منهجياً لتفسير الكتاب المقدس: تاريخ علم التفسير، والمنهج التاريخي النحوي، والسياق، والأنواع الأدبية (السرد، والشعر، والحكمة، والنبوة، والأمثال، والرسائل)، والرموز، والتطبيق العملي. عمل أكاديمي رصين وواضح التنظيم، ومزود بالعديد من التدريبات العملية."
-  },
-  "howtoread": {
-   "title": "كيف تقرأ الكتاب المقدس بكل ما يحمله من قيمة",
-   "desc": "الفهم العميق للكتاب المقدس متاح لكل قارئ.",
-   "long": "يوضح هذا العمل الكلاسيكي العالمي لغوردون في ودوغلاس ستيوارت كيفية قراءة مختلف الأجناس الأدبية للكتاب المقدس بشكل صحيح — السرد، والشريعة، والمزامير، والحكمة، والنبوة، والأناجيل، والأمثال، والرسائل، والرؤى. كل فصل غني بالأمثلة والتطبيقات العملية، مبيناً كيف تؤدي القراءة الدقيقة إلى تفسير أمين وتطبيق ملائم لحياتنا."
-  },
-  "ntexegesis": {
-   "title": "التفسير التحليلي للعهد الجديد",
-   "desc": "دراسة تاريخية لما قصده الكاتب الكتابي.",
-   "long": "يشرح غوردون د. في خطوة بخطوة الطريق من الملاحظة إلى التفسير التحليلي الكامل لنص من نصوص العهد الجديد: النقد النصي، ومقارنة الترجمات، والسياق التاريخي والثقافي، والسياق الأدبي، وقواعد اللغة، ودراسة الكلمات، والسياق اللاهوتي الكتابي، والمراجع الثانوية، والتطبيق. موجه للوعاظ والطلاب وقراء الكتاب المقدس الجادين."
-  }
- },
- "pt": {
-  "history2": {
-   "title": "A História do Cristianismo, Vol. 2 — Da Reforma aos Dias Atuais",
-   "desc": "A vida da Igreja desde o século XVI até os nossos dias.",
-   "long": "O segundo volume do clássico de Justo L. González abrange a Reforma, a resposta católica, a expansão do cristianismo no Novo Mundo, os grandes avivamentos, a era das missões, os desafios teológicos da modernidade e o crescimento da igreja na Ásia, África e América Latina. Uma visão panorâmica magnífica para pastores, estudantes e leitores leigos."
-  },
-  "history1": {
-   "title": "A História do Cristianismo, Vol. 1 — Da Igreja Primitiva à Reforma",
-   "desc": "Como a fé cristã se espalhou pelo mundo.",
-   "long": "O primeiro volume avança desde o Novo Testamento, passando pela igreja primitiva, as perseguições, os concílios, o monasticismo, o papado medieval, a escolástica até os precursores da Reforma. González combina erudição rigorosa com linguagem acessível, inserindo sempre a história da igreja em seu contexto político e cultural."
-  },
-  "answers": {
-   "title": "O Livro das Respostas",
-   "desc": "Respostas a 12 perguntas frequentes sobre Gênesis e as origens.",
-   "long": "Ken Ham, Andrew Snelling e Carl Wieland respondem a doze das perguntas mais frequentes sobre Gênesis, criação e evolução: de onde veio a esposa de Caim, o que dizer sobre os dinossauros, como conciliar milhões de anos com a Bíblia, o Dilúvio foi histórico, como explicar a diversidade das raças. Um recurso valioso para pais, professores e jovens."
-  },
-  "cults": {
-   "title": "Seitas e Religiões Mundiais à Luz da Bíblia",
-   "desc": "Visão geral das principais seitas e religiões com uma avaliação bíblica.",
-   "long": "Nikolai Porublev oferece uma visão equilibrada das principais religiões mundiais (islamismo, hinduísmo, budismo, judaísmo) e de conhecidas seitas e movimentos pseudocristãos (Testemunhas de Jeová, mórmons, Ciência Cristã, Nova Era). Para cada movimento, apresenta história, ensinamentos, escrituras e práticas, avaliando-os em seguida pelas Escrituras — um guia prático para o testemunho leigo."
-  },
-  "twobabylons": {
-   "title": "As Duas Babilônias",
-   "desc": "Estudo de 1853 sobre as raízes pagãs de muitos ritos religiosos.",
-   "long": "Publicada originalmente em 1853, a obra de Alexander Hislop recorre a amplas evidências históricas para traçar paralelos entre antigos cultos babilônicos e tradições religiosas posteriores — festas, símbolos, ofícios e cerimônias. Considerada por muito tempo uma das mais influentes análises protestantes sobre o tema, ainda é lida com a devida reflexão crítica à luz das Escrituras."
-  },
-  "antiquities": {
-   "title": "Antiguidades Judaicas",
-   "desc": "História do povo judeu desde a criação até Herodes, o Grande.",
-   "long": "Flávio Josefo (37 d.C. – c. 100), historiador e sacerdote judeu, escreveu esta história em vinte livros para o público greco-romano: da criação, passando pelos patriarcas, o êxodo, os juízes e reis, o exílio e retorno, os macabeus, até Herodes, o Grande. Um recurso inestimável para compreender o contexto histórico de ambos os Testamentos."
-  },
-  "jewishwar": {
-   "title": "A Guerra dos Judeus",
-   "desc": "O cerco de Jerusalém e os acontecimentos da Guerra Judaica.",
-   "long": "Como testemunha ocular, Josefo narra a revolta judaica contra Roma (66–73 d.C.), o devastador cerco de Jerusalém por Tito, a destruição do Segundo Templo e a resistência em Massada. Uma das mais importantes fontes extrabíblicas sobre a Palestina do primeiro século e para a compreensão das palavras de Jesus a respeito da queda de Jerusalém."
-  },
-  "homiletics": {
-   "title": "Homilética — Livro Didático",
-   "desc": "Preparação e ministração de sermões bíblicos.",
-   "long": "Este livro-texto de homilética apresenta passo a passo a arte e a ciência da pregação cristã: interpretação do texto, estruturação do sermão, modelos de pregação, linguagem, ilustrações, aplicação, o preparo espiritual do pregador e questões práticas de entrega. Uma obra fundamental para pregadores e estudantes de escolas bíblicas."
-  },
-  "prophets": {
-   "title": "Cuidado: Profetas!",
-   "desc": "Um olhar crítico sobre os enganos dos últimos tempos.",
-   "long": "Wolfgang Bühne dá continuidade à sua análise do movimento carismático, demonstrando com exemplos concretos como 'profetas', 'apóstolos' e operadores de milagres modernos geram falsas expectativas e desestabilizam congregações. Um apelo a uma postura sóbria e biblicamente fundamentada diante da profecia e de experiências extraordinárias."
-  },
-  "fire": {
-   "title": "Brincando com Fogo",
-   "desc": "Origem e desenvolvimento dos movimentos pentecostal e carismático.",
-   "long": "Wolfgang Bühne traça a história dos movimentos pentecostal e carismático desde o início do século XX até a 'Terceira Onda', examinando líderes, doutrinas, reivindicações proféticas, sinais e maravilhas à luz das Escrituras. Longe de ser um ataque polêmico, trata-se de um alerta rigorosamente documentado e de responsabilidade pastoral."
-  },
-  "luther": {
-   "title": "Aqui Estou — Uma Vida de Martinho Lutero",
-   "desc": "Biografia clássica de Martinho Lutero.",
-   "long": "A obra 'Aqui Estou', de Roland Bainton, é a biografia mais conhecida de Martinho Lutero no mundo, narrando sua trajetória de monge agostiniano a Reformador: as lutas no mosteiro, as 95 Teses, a Dieta de Worms, a tradução da Bíblia no Castelo de Wartburg, a Guerra dos Camponeses, a organização da nova igreja e os últimos anos em Wittenberg — sem deixar de transmitir os fundamentos teológicos da Reforma."
-  },
-  "otspeaks": {
-   "title": "O Antigo Testamento Fala",
-   "desc": "Por que o Antigo Testamento é muito mais que um monumento histórico.",
-   "long": "Samuel J. Schultz examina o Antigo Testamento em seus contextos histórico, geográfico e teológico: de Gênesis, passando pelos patriarcas, a aliança no Sinai, a conquista da terra, os reis, os profetas, até o encerramento do período persa, evidenciando como o Antigo Testamento dá testemunho do Deus vivo e aponta para Cristo."
-  },
-  "ntsurvey": {
-   "title": "Panorama do Novo Testamento",
-   "desc": "Contexto histórico e livros do Novo Testamento.",
-   "long": "Merrill C. Tenney oferece uma visão abrangente dos 27 livros do Novo Testamento: o cenário histórico do judaísmo e de Roma, a vida de Jesus, Atos, as Epístolas Paulinas, as Epístolas Gerais e o Apocalipse. Para cada livro são abordados: autoria, destinatários, estrutura, ênfases teológicas e aplicação. Obra de referência para institutos bíblicos e pregadores."
-  },
-  "hermeneutics": {
-   "title": "Hermenêutica",
-   "desc": "Princípios e processos da interpretação bíblica.",
-   "long": "O livro didático de Henry A. Virkler é uma introdução sistemática à interpretação bíblica: história da hermenêutica, método histórico-gramatical, contexto, gêneros literários (narrativa, poesia, sabedoria, profecia, parábolas, epístolas), tipologia e aplicação prática. Erudito, estruturado com clareza e repleto de exercícios práticos."
-  },
-  "howtoread": {
-   "title": "Entendes o que Lês? — Como Ler a Bíblia com Todo o Seu Valor",
-   "desc": "A compreensão profunda da Bíblia está ao alcance de todo leitor.",
-   "long": "Este clássico internacional de Fee e Stuart ensina a ler corretamente os diversos gêneros da Bíblia — narrativas, leis, salmos, literatura sapiencial, profecias, evangelhos, parábolas, epístolas e revelações apocalípticas. Rico em exemplos práticos, demonstra como uma leitura atenta conduz a uma interpretação fiel e a uma aplicação relevante."
-  },
-  "ntexegesis": {
-   "title": "Exegese do Novo Testamento",
-   "desc": "Estudo histórico da intenção original do autor bíblico.",
-   "long": "Gordon D. Fee apresenta passo a passo o caminho da observação textual até a exegese completa de uma passagem do Novo Testamento: crítica textual, comparação de traduções, contexto histórico-cultural, contexto literário, gramática, estudo léxico, teologia bíblica, consulta à literatura secundária e aplicação. Ideal para pregadores, acadêmicos e estudantes dedicados da Bíblia."
-  }
- },
- "pl": {
-  "history2": {
-   "title": "Historia chrześcijaństwa, tom 2 — Od Reformacji do współczesności",
-   "desc": "Życie Kościoła od XVI wieku do naszych czasów.",
-   "long": "Drugi tom klasycznego dzieła Justo L. Gonzáleza obejmuje Reformację, odpowiedź katolicką, rozprzestrzenianie się chrześcijaństwa w Nowym Świecie, wielkie przebudzenia, wiek misji, teologiczne wyzwania nowożytności oraz rozwój Kościoła w Azji, Afryce i Ameryce Łacińskiej. Znakomity przegląd dla pastorów, studentów i czytelników świeckich."
-  },
-  "history1": {
-   "title": "Historia chrześcijaństwa, tom 1 — Od wczesnego Kościoła do Reformacji",
-   "desc": "Jak wiara chrześcijańska rozprzestrzeniła się na cały świat.",
-   "long": "Pierwszy tom prowadzi od Nowego Testamentu przez wczesny Kościół, prześladowania, sobory, monastycyzm, średniowieczne papiestwo, scholastykę aż po prekursorów Reformacji. González łączy rzetelną wiedzę naukową z przystępnym językiem, zawsze osadzając historię Kościoła w kontekście politycznym i kulturowym."
-  },
-  "answers": {
-   "title": "Księga odpowiedzi",
-   "desc": "Odpowiedzi na 12 częstych pytań dotyczących Księgi Rodzaju i początków.",
-   "long": "Ken Ham, Andrew Snelling i Carl Wieland odpowiadają na dwanaście najczęściej zadawanych pytań dotyczących Księgi Rodzaju, stworzenia i ewolucji: skąd wzięła się żona Kaina, co z dinozaurami, jak pogodzić miliony lat z Biblią, czy potop był wydarzeniem historycznym oraz jak wytłumaczyć różnorodność ras. Cenny podręcznik dla rodziców, nauczycieli i młodzieży."
-  },
-  "cults": {
-   "title": "Sekty i religie świata w świetle Biblii",
-   "desc": "Przegląd głównych sekt i religii wraz z oceną biblijną.",
-   "long": "Nikołaj Porublow przedstawia wyważony przegląd głównych religii świata (islam, hinduizm, buddyzm, judaizm) oraz znanych sekt i ruchów pseudochrześcijańskich (Świadkowie Jehowy, mormoni, Chrześcijańska Nauka, New Age). Dla każdego z nich omawia historię, nauczanie, pisma i praktyki, a następnie ocenia je w świetle Pisma Świętego — pomocny przewodnik dla świadectwa chrześcijańskiego."
-  },
-  "twobabylons": {
-   "title": "Dwa Babilony",
-   "desc": "Studium z 1853 roku na temat pogańskich korzeni wielu obrzędów religijnych.",
-   "long": "Opublikowane po raz pierwszy w 1853 roku dzieło Alexandra Hislopa wykorzystuje bogaty materiał historyczny, aby ukazać paralele między starożytnymi kultami babilońskimi a późniejszymi tradycjami religijnymi — świętami, symbolami, urzędami i ceremoniami. Przez długi czas jedno z najbardziej wpływowych protestanckich opracowań tego tematu, czytane do dziś z należytą refleksją krytyczną w świetle Pisma Świętego."
-  },
-  "antiquities": {
-   "title": "Dawne dzieje Izraela",
-   "desc": "Historia narodu żydowskiego od stworzenia świata do Heroda Wielkiego.",
-   "long": "Józef Flawiusz (37 – ok. 100 n.e.), żydowski historyk i kapłan, napisał to dwudziestotomowe dzieło dla odbiorców grecko-rzymskich: od stworzenia świata, przez patriarchów, wyjście z Egiptu, sędziów i królów, niewolę i powrót, Machabeuszy, aż po Heroda Wielkiego. Nieocenione źródło wiedzy o tle historycznym obu Testamentów."
-  },
-  "jewishwar": {
-   "title": "Wojna żydowska",
-   "desc": "Oblężenie Jerozolimy i wydarzenia wojny żydowskiej.",
-   "long": "Jako naoczny świadek Józef Flawiusz relacjonuje powstanie żydowskie przeciwko Rzymowi (66–73 n.e.), niszczycielskie oblężenie Jerozolimy przez Tytusa, zburzenie Drugiej Świątyni i opór na Masadzie. Jedno z najważniejszych pozabiblijnych źródeł dotyczących Palestyny I wieku i zrozumienia słów Jezusa o upadku Jerozolimy."
-  },
-  "homiletics": {
-   "title": "Homiletyka — Podręcznik",
-   "desc": "Przygotowywanie i wygłaszanie kazań biblijnych.",
-   "long": "Niniejszy podręcznik homiletyki krok po kroku wprowadza w sztukę i tajniki chrześcijańskiego zwiastowania: interpretację tekstu, strukturę kazania, formy homiletyczne, język, ilustracje, zastosowanie, duchowe przygotowanie kaznodziei oraz praktyczne kwestie wygłaszania. Podstawowe dzieło dla kaznodziejów i studentów szkół biblijnych."
-  },
-  "prophets": {
-   "title": "Uwaga: Prorocy!",
-   "desc": "Krytyczne spojrzenie na zwiedzenia czasów ostatecznych.",
-   "long": "Wolfgang Bühne kontynuuje analizę ruchu charyzmatycznego, pokazując na konkretnych przykładach, jak współcześni „prorocy”, „apostołowie” i cudotwórcy budzą fałszywe oczekiwania i wprowadzają zamęt w zborach. Wezwanie do trzeźwej, sprawdzonej biblijnie postawy wobec proroctw i nadzwyczajnych doświadczeń."
-  },
-  "fire": {
-   "title": "Igranie z ogniem",
-   "desc": "Geneza i rozwój ruchu zielonoświątkowego oraz charyzmatycznego.",
-   "long": "Wolfgang Bühne przedstawia historię ruchu zielonoświątkowego i charyzmatycznego od początku XX wieku do „Trzeciej Fali”, badając przywódców, nauczanie, roszczenia prorocze oraz znaki i cuda w świetle Pisma Świętego. Nie jest to polemiczny atak, lecz starannie udokumentowane, duszpastersko odpowiedzialne ostrzeżenie."
-  },
-  "luther": {
-   "title": "Oto stoję — Życie Marcina Lutra",
-   "desc": "Klasyczna biografia Marcina Lutra.",
-   "long": "„Oto stoję” Rolanda Baintona to najbardziej znana na świecie biografia Marcina Lutra, ukazująca jego drogę od mnicha augustiańskiego do Reformatora: zmagania w klasztorze, 95 tez, sejm w Wormacji, tłumaczenie Biblii na zamku w Wartburgu, wojny chłopskie, organizację nowego Kościoła oraz ostatnie lata w Wittenberdze — jednocześnie przybliżając teologiczne odkrycia Reformacji."
-  },
-  "otspeaks": {
-   "title": "Stary Testament przemawia",
-   "desc": "Dlaczego Stary Testament to znacznie więcej niż pomnik historii.",
-   "long": "Samuel J. Schultz omawia Stary Testament w jego kontekście historycznym, geograficznym i teologicznym: od Księgi Rodzaju, przez patriarchów, przymierze na Synaju, podbój Kanaanu, królów i proroków, aż po koniec okresu perskiego, ukazując, jak Stary Testament daje świadectwo o żywym Bogu i wskazuje na Chrystusa."
-  },
-  "ntsurvey": {
-   "title": "Przegląd Nowego Testamentu",
-   "desc": "Tło historyczne i księgi Nowego Testamentu.",
-   "long": "Merrill C. Tenney przedstawia wyczerpujący przegląd 27 ksiąg Nowego Testamentu: tło historyczne judaizmu i Rzymu, życie Jezusa, Dzieje Apostolskie, listy Pawłowe, listy powszechne oraz Apokalipsę. Dla każdej księgi: autor, adresaci, struktura, akcenty teologiczne i zastosowanie praktyczne. Podstawowe dzieło dla szkół biblijnych i kaznodziejów."
-  },
-  "hermeneutics": {
-   "title": "Hermeneutyka",
-   "desc": "Zasady i proces interpretacji Biblii.",
-   "long": "Podręcznik Henry'ego A. Virklera to systematyczne wprowadzenie do interpretacji biblijnej: historia hermeneutyki, metoda historyczno-gramatyczna, kontekst, gatunki literackie (narracja, poezja, literatura mądrościowa, proroctwo, przypowieści, listy), typologia oraz zastosowanie. Dzieło naukowe, przejrzyście ustrukturyzowane, z wieloma praktycznymi ćwiczeniami."
-  },
-  "howtoread": {
-   "title": "Jak czytać Biblię z korzyścią dla siebie",
-   "desc": "Głębokie zrozumienie Biblii jest dostępne dla każdego czytelnika.",
-   "long": "Międzynarodowy klasyk Gordona Fee i Douglasa Stuarta pokazuje, jak prawidłowo czytać różne gatunki literackie Biblii — narrację, prawo, psalmy, literaturę mądrościową, proroctwa, ewangelie, przypowieści, listy i apokalipsę. Każdy rozdział obfituje w przykłady i praktyczne wskazówki, ukazując, jak uważna lektura prowadzi do wiernej interpretacji i trafnego zastosowania."
-  },
-  "ntexegesis": {
-   "title": "Egzegeza Nowego Testamentu",
-   "desc": "Historyczne badanie intencji autora biblijnego.",
-   "long": "Gordon D. Fee opisuje krok po kroku drogę od obserwacji do gotowej egzegezy tekstu Nowego Testamentu: krytykę tekstu, porównywanie przekładów, kontekst historyczno-kulturowy, kontekst literacki, gramatykę, analizę słów, kontekst biblijno-teologiczny, literaturę przedmiotu i zastosowanie. Dla kaznodziejów, studentów i wnikliwych czytelników Biblii."
-  }
- },
- "fr": {
-  "history2": {
-   "title": "Histoire du christianisme, Vol. 2 — De la Réforme à nos jours",
-   "desc": "La vie de l'Église du XVIe siècle à notre époque.",
-   "long": "Le second volume du classique de Justo L. González couvre la Réforme, la réponse catholique, l'expansion du christianisme dans le Nouveau Monde, les grands réveils, l'ère des missions, les défis théologiques de la modernité et la croissance de l'Église en Asie, en Afrique et en Amérique latine. Un superbe aperçu pour les pasteurs, les étudiants et les lecteurs laïcs."
-  },
-  "history1": {
-   "title": "Histoire du christianisme, Vol. 1 — De l'Église primitive à la Réforme",
-   "desc": "Comment la foi chrétienne s'est répandue à travers le monde.",
-   "long": "Le premier volume va du Nouveau Testament à la Réforme en passant par l'Église primitive, les persécutions, les conciles, le monachisme, la papauté médiévale, la scolastique et les précurseurs de la Réforme. González allie une rigueur universitaire à un style accessible, situant toujours l'histoire de l'Église dans son contexte politique et culturel."
-  },
-  "answers": {
-   "title": "Le livre des réponses",
-   "desc": "Réponses à 12 questions fréquentes sur la Genèse et les origines.",
-   "long": "Ken Ham, Andrew Snelling et Carl Wieland répondent à douze des questions les plus fréquemment posées sur la Genèse, la création et l'évolution : d'où venait la femme de Caïn, qu'en est-il des dinosaures, comment concilier des millions d'années avec la Bible, le Déluge est-il historique, comment expliquer la diversité des origines ethniques. Une ressource précieuse pour les parents, les enseignants et les jeunes."
-  },
-  "cults": {
-   "title": "Sectes et religions du monde à la lumière de la Bible",
-   "desc": "Panorama des principales sectes et religions avec une évaluation biblique.",
-   "long": "Nikolai Porublev offre un panorama équilibré des grandes religions mondiales (islam, hindouisme, bouddhisme, judaïsme) ainsi que des sectes et mouvements pseudo-chrétiens bien connus (Témoins de Jéhovah, Mormons, Science Chrétienne, New Age). Pour chaque mouvement, il présente l'histoire, les doctrines, les écrits sacrés et les pratiques, avant de les évaluer à la lumière des Écritures — un guide précieux pour le témoignage chrétien au quotidien."
-  },
-  "twobabylons": {
-   "title": "Les Deux Babylones",
-   "desc": "Étude de 1853 sur les racines païennes de nombreux rites religieux.",
-   "long": "Publié pour la première fois en 1853, l'ouvrage d'Alexander Hislop s'appuie sur une vaste documentation historique pour établir des parallèles entre les cultes babyloniens antiques et des traditions religieuses plus tardives — fêtes, symboles, fonctions et cérémonies. Longtemps l'un des traités protestants les plus influents sur le sujet, il se lit encore aujourd'hui avec le recul critique nécessaire à la lumière des Écritures."
-  },
-  "antiquities": {
-   "title": "Antiquités judaïques",
-   "desc": "Histoire du peuple juif, de la création à Hérode le Grand.",
-   "long": "Flavius Josèphe (37 – env. 100 apr. J.-C.), historien et prêtre juif, a rédigé cette histoire en vingt livres pour un public gréco-romain : depuis la création à travers les patriarches, l'exode, les juges et les rois, l'exil et le retour, les Maccabées, jusqu'à Hérode le Grand. Une ressource inestimable pour comprendre le contexte historique des deux Testaments."
-  },
-  "jewishwar": {
-   "title": "La Guerre des Juifs",
-   "desc": "Le siège de Jérusalem et les événements de la guerre des Juifs.",
-   "long": "En tant que témoin oculaire, Josèphe relate la révolte juive contre Rome (66–73 apr. J.-C.), le siège dévastateur de Jérusalem par Titus, la destruction du Second Temple et la résistance à Massada. L'une des sources non bibliques les plus importantes sur la Palestine du premier siècle et pour comprendre les paroles de Jésus concernant la chute de Jérusalem."
-  },
-  "homiletics": {
-   "title": "Homilétique — Manuel pratique",
-   "desc": "Préparer et proclamer des sermons bibliques.",
-   "long": "Ce manuel d'homilétique initie pas à pas à l'art et à la science de la prédication chrétienne : interprétation du texte, structuration du message, types de sermons, langage, illustration, application, préparation spirituelle du prédicateur et aspects pratiques de la prédication. Un ouvrage fondamental pour les prédicateurs et les étudiants en théologie."
-  },
-  "prophets": {
-   "title": "Attention : prophètes !",
-   "desc": "Un regard critique sur les séductions des temps de la fin.",
-   "long": "Wolfgang Bühne poursuit son examen du mouvement charismatique en montrant, à l'aide d'exemples concrets, comment les « prophètes », « apôtres » et faiseurs de miracles modernes créent de fausses attentes et troublent les assemblées. Un appel à une attitude sobre et éprouvée par la Bible face à la prophétie et aux expériences extraordinaires."
-  },
-  "fire": {
-   "title": "Jouer avec le feu",
-   "desc": "Origine et développement des mouvements pentecôtiste et charismatique.",
-   "long": "Wolfgang Bühne retrace l'histoire des mouvements pentecôtiste et charismatique depuis le début du XXe siècle jusqu'à la « troisième vague », examinant les dirigeants, les doctrines, les prétentions prophétiques, les signes et les prodiges à la lumière des Écritures. Non pas un réquisitoire polémique, mais une mise en garde rigoureusement documentée et animée d'un souci pastoral."
-  },
-  "luther": {
-   "title": "Me voici — La vie de Martin Luther",
-   "desc": "Biographie classique de Martin Luther.",
-   "long": "L'ouvrage de Roland Bainton est la biographie de Martin Luther la plus célèbre au monde. Il raconte son parcours, de moine augustin à réformateur : les luttes au monastère, les 95 thèses, la diète de Worms, la traduction de la Bible à la Wartbourg, la guerre des paysans, l'organisation de la nouvelle Église et ses dernières années à Wittenberg — tout en exposant avec clarté les intuitions théologiques de la Réforme."
-  },
-  "otspeaks": {
-   "title": "L'Ancien Testament s'exprime",
-   "desc": "Pourquoi l'Ancien Testament est bien plus qu'un simple monument historique.",
-   "long": "Samuel J. Schultz explore l'Ancien Testament dans son contexte historique, géographique et théologique : de la Genèse aux patriarches, de l'alliance du Sinaï à la conquête, des rois aux prophètes, jusqu'à la fin de la période perse, montrant comment l'Ancien Testament rend témoignage au Dieu vivant et annonce le Christ."
-  },
-  "ntsurvey": {
-   "title": "Survol du Nouveau Testament",
-   "desc": "Contexte et livres du Nouveau Testament.",
-   "long": "Merrill C. Tenney offre un panorama complet des 27 livres du Nouveau Testament : le contexte historique du judaïsme et de Rome, la vie de Jésus, les Actes, les épîtres pauliniennes, les épîtres générales et l'Apocalypse. Pour chaque livre : auteur, destinataires, plan, thèmes théologiques majeurs et application. Un ouvrage de référence pour les instituts bibliques et les prédicateurs."
-  },
-  "hermeneutics": {
-   "title": "Herméneutique",
-   "desc": "Principes et méthode d'interprétation de la Bible.",
-   "long": "Le manuel de Henry A. Virkler propose une introduction systématique à l'interprétation biblique : histoire de l'herméneutique, méthode historico-grammaticale, contexte, genres littéraires (récit, poésie, sagesse, prophétie, paraboles, épîtres), typologie et application. Rigoureux, structuré avec clarté et enrichi de nombreux exercices pratiques."
-  },
-  "howtoread": {
-   "title": "La Bible pas à pas",
-   "desc": "Une compréhension profonde de la Bible à la portée de chaque lecteur.",
-   "long": "Ce classique international de Fee et Stuart montre comment aborder correctement les différents genres de la Bible : récits, lois, psaumes, sagesse, prophéties, évangiles, paraboles, épîtres et apocalypse. Chaque chapitre abonde en exemples et en repères pratiques, illustrant comment une lecture attentive conduit à une interprétation fidèle et à une application pertinente."
-  },
-  "ntexegesis": {
-   "title": "Exégèse du Nouveau Testament",
-   "desc": "Étude historique de l'intention originelle de l'auteur biblique.",
-   "long": "Gordon D. Fee détaille étape par étape le cheminement allant de l'observation initiale à l'exégèse aboutie d'un texte du Nouveau Testament : critique textuelle, comparaison des versions, contexte historico-culturel, contexte littéraire, grammaire, analyse lexicale, contexte biblique et théologique, littérature secondaire et application. Pour les prédicateurs, les étudiants et les lecteurs attentifs de la Bible."
-  }
- },
- "it": {
-  "history2": {
-   "title": "Storia del cristianesimo, Vol. 2 — Dalla Riforma ai giorni nostri",
-   "desc": "La vita della Chiesa dal XVI secolo al nostro tempo.",
-   "long": "Il secondo volume del classico di Justo L. González copre la Riforma, la risposta cattolica, la diffusione del cristianesimo nel Nuovo Mondo, i grandi risvegli, l'era delle missioni, le sfide teologiche della modernità e la crescita della Chiesa in Asia, Africa e America Latina. Una panoramica superba per pastori, studenti e lettori laici."
-  },
-  "history1": {
-   "title": "Storia del cristianesimo, Vol. 1 — Dalla Chiesa primitiva alla Riforma",
-   "desc": "Come la fede cristiana si è diffusa in tutto il mondo.",
-   "long": "Il primo volume spazia dal Nuovo Testamento alla Chiesa primitiva, le persecuzioni, i concili, il monachesimo, il papato medievale, la scolastica e i precursori della Riforma. González unisce un'accurata ricerca accademica a un linguaggio accessibile, collocando sempre la storia della Chiesa nel suo contesto politico e culturale."
-  },
-  "answers": {
-   "title": "Il libro delle risposte",
-   "desc": "Risposte a 12 domande comuni sulla Genesi e sulle origini.",
-   "long": "Ken Ham, Andrew Snelling e Carl Wieland rispondono a dodici delle domande più frequenti su Genesi, creazione ed evoluzione: da dove veniva la moglie di Caino, cosa dire dei dinosauri, come conciliare milioni di anni con la Bibbia, se il Diluvio sia storico, come spiegare la diversità delle razze. Una risorsa preziosa per genitori, insegnanti e giovani."
-  },
-  "cults": {
-   "title": "Sette e religioni mondiali alla luce della Bibbia",
-   "desc": "Panoramica delle principali sette e religioni con una valutazione biblica.",
-   "long": "Nikolai Porublev offre una panoramica equilibrata delle principali religioni mondiali (Islam, Induismo, Buddismo, Ebraismo) e di note sette e movimenti pseudo-cristiani (Testimoni di Geova, Mormoni, Scienza Cristiana, New Age). Per ciascun movimento ne presenta la storia, gli insegnamenti, i testi sacri e le pratiche, valutandoli poi alla luce della Scrittura: una guida utile per la testimonianza dei credenti."
-  },
-  "twobabylons": {
-   "title": "Le due Babilonie",
-   "desc": "Studio del 1853 sulle radici pagane di molti riti religiosi.",
-   "long": "Pubblicata per la prima volta nel 1853, l'opera di Alexander Hislop si avvale di ampie prove storiche per rintracciare i parallelismi tra gli antichi culti babilonesi e le tradizioni religiose successive: festività, simboli, cariche e cerimonie. A lungo uno dei trattati protestanti più influenti sull'argomento, ancora oggi letto con debita riflessione critica alla luce della Scrittura."
-  },
-  "antiquities": {
-   "title": "Antichità giudaiche",
-   "desc": "Storia del popolo ebraico dalla creazione a Erode il Grande.",
-   "long": "Flavio Giuseppe (37 – ca. 100 d.C.), storico e sacerdote ebreo, scrisse questa storia in venti libri per un pubblico greco-romano: dalla creazione attraverso i patriarchi, l'esodo, i giudici e i re, l'esilio e il ritorno, i Maccabei ed Erode il Grande. Una risorsa inestimabile per comprendere il contesto storico di entrambi i Testamenti."
-  },
-  "jewishwar": {
-   "title": "La guerra giudaica",
-   "desc": "L'assedio di Gerusalemme e le vicende della guerra giudaica.",
-   "long": "Come testimone oculare, Giuseppe Flavio racconta la rivolta ebraica contro Roma (66–73 d.C.), il devastante assedio di Gerusalemme da parte di Tito, la distruzione del Secondo Tempio e la resistenza a Masada. Una delle fonti extrabibliche più importanti per la Palestina del primo secolo e per comprendere le parole di Gesù sulla caduta di Gerusalemme."
-  },
-  "homiletics": {
-   "title": "Omiletica — Manuale",
-   "desc": "Preparare ed esporre sermoni biblici.",
-   "long": "Questo manuale di omiletica introduce passo dopo passo all'arte e alla scienza della predicazione cristiana: interpretazione del testo, strutturazione del sermone, forme di predicazione, linguaggio, illustrazioni, applicazione, preparazione spirituale del predicatore e questioni pratiche di esposizione. Un'opera fondamentale per predicatori e studenti di scuole bibliche."
-  },
-  "prophets": {
-   "title": "Attenzione: profeti!",
-   "desc": "Uno sguardo critico sugli inganni della fine dei tempi.",
-   "long": "Wolfgang Bühne prosegue il suo esame del movimento carismatico, mostrando con esempi concreti come moderni \"profeti\", \"apostoli\" e taumaturghi creino false aspettative e disorientino le chiese. Un richiamo a un atteggiamento sobrio ed esaminato alla luce della Bibbia nei confronti della profezia e delle esperienze straordinarie."
-  },
-  "fire": {
-   "title": "Giocare con il fuoco",
-   "desc": "Origine e sviluppo dei movimenti pentecostale e carismatico.",
-   "long": "Wolfgang Bühne ripercorre la storia dei movimenti pentecostale e carismatico dall'inizio del XX secolo fino alla \"Terza Ondata\", esaminando leader, dottrine, rivendicazioni profetiche, segni e prodigi alla luce della Scrittura. Non una bordata polemica, bensì un avvertimento accuratamente documentato e pastoralmente responsabile."
-  },
-  "luther": {
-   "title": "Qui sto saldo — Vita di Martin Lutero",
-   "desc": "Classica biografia di Martin Lutero.",
-   "long": "\"Qui sto saldo\" di Roland Bainton è la biografia di Martin Lutero più conosciuta al mondo; racconta la sua vicenda da monaco agostiniano a Riformatore: le lotte nel monastero, le 95 tesi, la Dieta di Worms, la traduzione della Bibbia alla Wartburg, le guerre dei contadini, l'organizzazione della nuova chiesa e gli ultimi anni a Wittenberg, trasmettendo al contempo le intuizioni teologiche della Riforma."
-  },
-  "otspeaks": {
-   "title": "L'Antico Testamento parla",
-   "desc": "Perché l'Antico Testamento è molto più di un monumento storico.",
-   "long": "Samuel J. Schultz esamina l'Antico Testamento nel suo contesto storico, geografico e teologico: dalla Genesi attraverso i patriarchi, il patto del Sinai, la conquista, i re, i profeti, fino alla fine del periodo persiano, mostrando come l'Antico Testamento renda testimonianza al Dio vivente e punti verso Cristo."
-  },
-  "ntsurvey": {
-   "title": "Panorama del Nuovo Testamento",
-   "desc": "Contesto storico e libri del Nuovo Testamento.",
-   "long": "Merrill C. Tenney offre una panoramica completa dei 27 libri del Nuovo Testamento: il contesto storico del giudaismo e di Roma, la vita di Gesù, gli Atti, le epistole paoline, le epistole generali e l'Apocalisse. Per ogni libro: autore, destinatari, struttura, enfasi teologiche e applicazione. Un'opera di riferimento per scuole bibliche e predicatori."
-  },
-  "hermeneutics": {
-   "title": "Ermeneutica",
-   "desc": "Principi e processo di interpretazione della Bibbia.",
-   "long": "Il manuale di Henry A. Virkler è un'introduzione sistematica all'interpretazione biblica: storia dell'ermeneutica, metodo storico-grammaticale, contesto, generi letterari (narrativa, poesia, sapienza, profezia, parabole, epistole), tipologia e applicazione. Accademico, chiaramente strutturato e corredato di molti esercizi pratici."
-  },
-  "howtoread": {
-   "title": "Come leggere la Bibbia per coglierne tutto il valore",
-   "desc": "Una comprensione profonda della Bibbia è accessibile a ogni lettore.",
-   "long": "Il classico internazionale di Fee e Stuart mostra come leggere correttamente i diversi generi della Bibbia: narrativa, legge, salmi, sapienza, profezia, vangeli, parabole, epistole e apocalisse. Ogni capitolo è ricco di esempi e applicazioni pratiche, mostrando come una lettura attenta conduca a un'interpretazione fedele e a un'applicazione rilevante."
-  },
-  "ntexegesis": {
-   "title": "Esegesi del Nuovo Testamento",
-   "desc": "Studio storico dell'intenzione dell'autore biblico.",
-   "long": "Gordon D. Fee descrive passo dopo passo il percorso dall'osservazione a un'esegesi compiuta di un testo neotestamentario: critica testuale, confronto tra traduzioni, contesto storico-culturale, contesto letterario, grammatica, studi lessicali, contesto biblico-teologico, letteratura secondaria e applicazione. Per predicatori, studenti e lettori attenti della Bibbia."
-  }
- },
- "tr": {
-  "history2": {
-   "title": "Hristiyanlığın Öyküsü, Cilt 2 — Reform'dan Günümüze",
-   "desc": "16. yüzyıldan günümüze kilise yaşamı.",
-   "long": "Justo L. González'in klasik eserinin ikinci cildi; Reform'u, Katolik karşı-reformunu, Hristiyanlığın Yeni Dünya'ya yayılışını, büyük uyanışları, misyon çağını, modernitenin teolojik meydan okumalarını ve kilisenin Asya, Afrika ve Latin Amerika'daki büyümesini ele alıyor. Pastörler, öğrenciler ve genel okuyucular için mükemmel bir genel bakış."
-  },
-  "history1": {
-   "title": "Hristiyanlığın Öyküsü, Cilt 1 — Erken Kiliseden Reform'a",
-   "desc": "Hristiyan inancının dünyaya nasıl yayıldığı.",
-   "long": "İlk cilt; Yeni Antlaşma döneminden başlayarak erken kiliseyi, zulümleri, konsilleri, manastır yaşamını, ortaçağ papalık dönemini, skolastisizmi ve Reform'un öncülerini anlatıyor. González, titiz akademik çalışmasını anlaşılır bir dille birleştirerek kilise tarihini her zaman siyasi ve kültürel bağlamı içine yerleştiriyor."
-  },
-  "answers": {
-   "title": "Cevaplar Kitabı",
-   "desc": "Yaratılış ve kökenler hakkında sıkça sorulan 12 soruya yanıtlar.",
-   "long": "Ken Ham, Andrew Snelling ve Carl Wieland; Yaratılış, yaratılış ve evrim hakkında en sık sorulan on iki soruyu yanıtlıyor: Kayin'in karısı nereden geldi, dinozorlar ne olacak, milyonlarca yıllık süreç Kutsal Kitap'la nasıl bağdaşır, Nuh Tufanı tarihsel bir olay mıdır, ırkların çeşitliliğini nasıl açıklarız? Ebeveynler, öğretmenler ve gençler için değerli bir kaynak."
-  },
-  "cults": {
-   "title": "Kutsal Kitap Işığında Tarikatlar ve Dünya Dinleri",
-   "desc": "Kutsal Kitap temelli bir değerlendirmeyle başlıca tarikatlar ve dinlere genel bakış.",
-   "long": "Nikolai Porublev, başlıca dünya dinlerine (İslam, Hinduizm, Budizm, Yahudilik) ve tanınmış tarikatlar ile sahte Hristiyan akımlarına (Yehova'nın Şahitleri, Mormonlar, Hristiyan Bilimi, New Age) dengeli bir genel bakış sunuyor. Her akımın tarihini, öğretilerini, kutsal metinlerini ve uygulamalarını aktardıktan sonra Kutsal Yazılar ışığında değerlendiriyor; inananların tanıklığı için yararlı bir rehber."
-  },
-  "twobabylons": {
-   "title": "İki Babil",
-   "desc": "Birçok dini ayinin pagan kökenlerine dair 1853 tarihli bir inceleme.",
-   "long": "İlk olarak 1853'te yayımlanan Alexander Hislop'un bu eseri, kadim Babil kültleri ile daha sonraki dini gelenekler (bayramlar, semboller, mevkiler ve törenler) arasındaki paralellikleri kapsamlı tarihsel kanıtlarla ortaya koyuyor. Konu hakkındaki en etkili Protestan incelemelerden biri olup bugün hâlâ Kutsal Yazılar ışığında eleştirel bir yaklaşımla okunmaktadır."
-  },
-  "antiquities": {
-   "title": "Yahudilerin Eski Eserleri",
-   "desc": "Yaratılıştan Büyük Hirodes'e kadar Yahudi halkının tarihi.",
-   "long": "Yahudi tarihçi ve kâhin Flavius Josephus (MS 37 – y. 100), Greko-Romen okuyucu kitlesi için yirmi kitaptan oluşan bu tarihi kaleme aldı: yaratılıştan atalara, mısır'dan çıkışa, hâkimler ve krallara, sürgün ve dönüşe, Makabelere ve Büyük Hirodes'e kadar. Her iki Antlaşma'nın tarihsel arka planı için paha biçilmez bir kaynak."
-  },
-  "jewishwar": {
-   "title": "Yahudi Savaşı",
-   "desc": "Kudüs kuşatması ve Yahudi Savaşı olayları.",
-   "long": "Bir görgü tanığı olan Josephus, Yahudilerin Roma'ya karşı isyanını (MS 66–73), Titus tarafından gerçekleştirilen yıkıcı Kudüs kuşatmasını, İkinci Tapınak'ın yıkılışını ve Masada'daki direnişi anlatıyor. Birinci yüzyıl Filistin'i ve İsa'nın Kudüs'ün yıkılışı hakkındaki sözlerini anlamak için en önemli kutsal metin dışı kaynaklardan biri."
-  },
-  "homiletics": {
-   "title": "Vaaz Sanatı — Ders Kitabı",
-   "desc": "Kutsal Kitap'a dayalı vaazlar hazırlamak ve sunmak.",
-   "long": "Bu vaaz sanatı (homiletik) ders kitabı, Hristiyan vaazının sanatını ve bilimini adım adım tanıtıyor: metni yorumlama, vaazı yapılandırma, vaaz türleri, dil, örnekleme, uygulama, vaizin ruhsal hazırlığı ve sunumun pratik boyutları. Vaizler ve Kutsal Kitap okulu öğrencileri için temel bir başvuru kaynağı."
-  },
-  "prophets": {
-   "title": "Dikkat: Peygamberler!",
-   "desc": "Son zaman aldanışlarına eleştirel bir bakış.",
-   "long": "Wolfgang Bühne, karizmatik hareketi incelemeye devam ederek günümüzdeki 'peygamberlerin', 'elçilerin' ve mucize yaratanların nasıl sahte beklentiler oluşturduğunu ve kiliseleri nasıl huzursuz ettiğini somut örneklerle gösteriyor. Peygamberliklere ve olağanüstü deneyimlere karşı ölçülü ve Kutsal Kitap'la sınanmış bir tutum takınmaya yönelik bir çağrı."
-  },
-  "fire": {
-   "title": "Ateşle Oynamak",
-   "desc": "Pentikostal ve karizmatik hareketlerin kökeni ve gelişimi.",
-   "long": "Wolfgang Bühne, Pentikostal ve karizmatik hareketlerin tarihini 20. yüzyılın başından 'Üçüncü Dalga'ya kadar izliyor; önderleri, öğretileri, peygamberlik iddialarını, belirti ve harikaları Kutsal Yazılar ışığında inceliyor. Polemik amaçlı bir saldırı değil, dikkatle belgelenmiş, pastörel sorumlulukla yazılmış bir uyarı."
-  },
-  "luther": {
-   "title": "İşte Buradayım — Martin Luther'in Yaşamı",
-   "desc": "Martin Luther'in klasik biyografisi.",
-   "long": "Roland Bainton'ın 'İşte Buradayım' adlı eseri, Martin Luther'in Augustinusçu bir keşişten Reformcuya uzanan öyküsünü anlatan dünyanın en tanınmış biyografisidir: manastırdaki iç çatışmaları, 95 Tez'i, Worms Diyet Meclisi'ni, Wartburg'da Kutsal Kitap çevirisini, köylü savaşlarını, yeni kilisenin düzenlenmesini ve Wittenberg'deki son yıllarını anlatırken aynı zamanda Reform'un teolojik içgörülerini de aktarıyor."
-  },
-  "otspeaks": {
-   "title": "Eski Antlaşma Konuşuyor",
-   "desc": "Eski Antlaşma neden tarihsel bir anıttan çok daha fazlasıdır?",
-   "long": "Samuel J. Schultz, Eski Antlaşma'yı tarihsel, coğrafi ve teolojik bağlamında inceliyor: Yaratılış'tan atalara, Sina antlaşmasına, fethe, krallara, peygamberlere ve Pers döneminin sonuna kadar uzanarak Eski Antlaşma'nın yaşayan Tanrı'ya nasıl tanıklık ettiğini ve Mesih'e nasıl işaret ettiğini gösteriyor."
-  },
-  "ntsurvey": {
-   "title": "Yeni Antlaşma İncelemesi",
-   "desc": "Yeni Antlaşma'nın arka planı ve kitapları.",
-   "long": "Merrill C. Tenney, Yeni Antlaşma'nın 27 kitabına dair kapsamlı bir genel bakış sunuyor: Yahudilik ve Roma'nın tarihsel ortamı, İsa'nın yaşamı, Elçilerin İşleri, Pavlus'un Mektupları, Genel Mektuplar ve Esinleme. Her kitap için: yazar, muhataplar, yapı, teolojik vurgular ve uygulama. Kutsal Kitap okulları ve vaizler için standart bir kaynak."
-  },
-  "hermeneutics": {
-   "title": "Yorumbilim",
-   "desc": "Kutsal Kitap'ı yorumlamanın ilkeleri ve süreci.",
-   "long": "Henry A. Virkler'in bu ders kitabı Kutsal Kitap yorumuna sistematik bir giriştir: yorumbilim tarihi, tarihsel-dilbilgisel yöntem, bağlam, edebi türler (anlatı, şiir, bilgelik, peygamberlik, benzetmeler, mektuplar), tipoloji ve uygulama. Akademik, açık biçimde yapılandırılmış ve birçok pratik alıştırma içeren bir eser."
-  },
-  "howtoread": {
-   "title": "Kutsal Kitap Bütün Değeriyle Nasıl Okunur?",
-   "desc": "Kutsal Kitap'ı derinlemesine anlamak her okuyucu için mümkündür.",
-   "long": "Fee ve Stuart'ın uluslararası klasiği, Kutsal Kitap'ın farklı türlerinin nasıl doğru okunacağını gösteriyor: anlatı, yasa, mezmurlar, bilgelik, peygamberlik, müjdeler, benzetmeler, mektuplar, esinleme. Her bölüm örnekler ve pratik uygulamalar bakımından zengin olup dikkatli bir okumanın sadık bir yoruma ve hayatla bağlantılı bir uygulamaya nasıl yol açtığını gösteriyor."
-  },
-  "ntexegesis": {
-   "title": "Yeni Antlaşma Tefsiri",
-   "desc": "Kutsal Kitap yazarının ne kastettiğine dair tarihsel inceleme.",
-   "long": "Gordon D. Fee, bir Yeni Antlaşma metninin gözlemden tamamlanmış bir tefsirine giden yolu adım adım açıklıyor: metin eleştirisi, çevirilerin karşılaştırılması, tarihsel-kültürel bağlam, edebi bağlam, dilbilgisi, sözcük incelemeleri, Kutsal Kitap teolojisi bağlamı, ikincil literatür ve uygulama. Vaizler, öğrenciler ve Kutsal Kitap'ı derinlemesine okumak isteyenler için."
-  }
- },
- "ro": {
-  "history2": {
-   "title": "Istoria creștinismului, Vol. 2 — De la Reformă până în zilele noastre",
-   "desc": "Viața Bisericii din secolul al XVI-lea până în vremea noastră.",
-   "long": "Al doilea volum al operei clasice a lui Justo L. González acoperă Reforma, răspunsul catolic, răspândirea creștinismului în Lumea Nouă, marile treziri spirituale, epoca misiunilor, provocările teologice ale modernității și creșterea bisericii în Asia, Africa și America Latină. O privire de ansamblu excelentă pentru pastori, studenți și cititori obișnuiți."
-  },
-  "history1": {
-   "title": "Istoria creștinismului, Vol. 1 — De la Biserica primară până la Reformă",
-   "desc": "Cum s-a răspândit credința creștină în întreaga lume.",
-   "long": "Primul volum pornește de la Noul Testament, trecând prin Biserica primară, persecuții, concilii, monahism, papalitatea medievală, scolastică și precursorii Reformei. González îmbină rigoarea academică cu un limbaj accesibil și așază întotdeauna istoria bisericii în contextul ei politic și cultural."
-  },
-  "answers": {
-   "title": "Cartea răspunsurilor",
-   "desc": "Răspunsuri la 12 întrebări comune despre Geneza și origini.",
-   "long": "Ken Ham, Andrew Snelling și Carl Wieland răspund la douăsprezece dintre cele mai frecvente întrebări despre Geneza, creație și evoluție: de unde a provenit soția lui Cain, ce este cu dinozaurii, cum se împacă milioanele de ani cu Biblia, este Potopul un eveniment istoric, cum explicăm diversitatea raselor. O resursă valoroasă pentru părinți, învățători și tineri."
-  },
-  "cults": {
-   "title": "Secte și religii ale lumii în lumina Bibliei",
-   "desc": "Prezentare generală a principalelor secte și religii cu o evaluare biblică.",
-   "long": "Nikolai Porublev oferă o imagine de ansamblu echilibrată a marilor religii ale lumii (islam, hinduism, budism, iudaism) și a unor secte și mișcări pseudo-creștine bine-cunoscute (Martorii lui Iehova, mormonii, Știința Creștină, New Age). Pentru fiecare mișcare, el prezintă istoria, învățăturile, scrierile și practicile, evaluându-le apoi prin Scriptură — un ghid util pentru mărturia credincioșilor."
-  },
-  "twobabylons": {
-   "title": "Cele două Babiloane",
-   "desc": "Un studiu din 1853 despre rădăcinile păgâne ale multor rituri religioase.",
-   "long": "Publicată pentru prima dată în 1853, lucrarea lui Alexander Hislop folosește dovezi istorice ample pentru a evidenția paralelele dintre cultele vechiului Babilon și tradițiile religioase ulterioare — sărbători, simboluri, funcții ecleziastice și ceremonii. Multă vreme una dintre cele mai influente tratări protestante ale subiectului, este citită și astăzi cu reflecția critică cuvenită în lumina Scripturii."
-  },
-  "antiquities": {
-   "title": "Antichități iudaice",
-   "desc": "Istoria poporului evreu de la creație până la Irod cel Mare.",
-   "long": "Flavius Josephus (37 – c. 100 d.Hr.), istoric și preot evreu, a scris această istorie în douăzeci de cărți pentru publicul greco-roman: de la creație, prin patriarhi, exod, judecători și regi, exil și întoarcere, macabei și până la Irod cel Mare. O resursă inestimabilă pentru contextul istoric al ambelor Testamente."
-  },
-  "jewishwar": {
-   "title": "Războiul iudaic",
-   "desc": "Asediul Ierusalimului și evenimentele Războiului Iudaic.",
-   "long": "Ca martor ocular, Josephus relatează revolta evreiască împotriva Romei (66–73 d.Hr.), asediul devastator al Ierusalimului de către Titus, distrugerea celui de-al Doilea Templu și rezistența de la Masada. Una dintre cele mai importante surse nebiblice pentru Palestina primului secol și pentru înțelegerea cuvintelor lui Isus despre căderea Ierusalimului."
-  },
-  "homiletics": {
-   "title": "Omiletică — Manual",
-   "desc": "Pregătirea și susținerea predicilor biblice.",
-   "long": "Acest manual de omiletică introduce pas cu pas arta și știința predicării creștine: interpretarea textului, structurarea predicii, tipuri de predici, limbaj, ilustrații, aplicare, pregătirea spirituală a predicatorului și aspecte practice ale expunerii. O lucrare fundamentală pentru predicatori și studenți la școlile biblice."
-  },
-  "prophets": {
-   "title": "Atenție: Profeți!",
-   "desc": "O privire critică asupra amăgirilor vremurilor de pe urmă.",
-   "long": "Wolfgang Bühne își continuă analiza mișcării carismatice, arătând prin exemple concrete cum „profeții”, „apostolii” și făcătorii de minuni din zilele noastre creează așteptări false și tulbură bisericile. O chemare la o atitudine sobră și verificată biblic față de profeție și de experiențele extraordinare."
-  },
-  "fire": {
-   "title": "Jocul cu focul",
-   "desc": "Originea și dezvoltarea mișcărilor penticostale și carismatice.",
-   "long": "Wolfgang Bühne urmărește istoria mișcărilor penticostale și carismatice de la începutul secolului al XX-lea până la „al treilea val”, examinând liderii, învățăturile, pretențiile profetice, semnele și minunile în lumina Scripturii. Nu este un atac polemic, ci un avertisment atent documentat și responsabil din punct de vedere pastoral."
-  },
-  "luther": {
-   "title": "Aici stau — O viață a lui Martin Luther",
-   "desc": "Biografia clasică a lui Martin Luther.",
-   "long": "Cartea „Aici stau” de Roland Bainton este cea mai cunoscută biografie a lui Martin Luther la nivel mondial, relatând drumul său de la călugăr augustinian la Reformator: frământările din mănăstire, cele 95 de teze, Dieta de la Worms, traducerea Bibliei la Wartburg, războaiele țărănești, organizarea noii biserici și ultimii ani la Wittenberg — prezentând totodată convingerile teologice fundamentale ale Reformei."
-  },
-  "otspeaks": {
-   "title": "Vechiul Testament vorbește",
-   "desc": "De ce Vechiul Testament este mult mai mult decât un monument istoric.",
-   "long": "Samuel J. Schultz analizează Vechiul Testament în contextul său istoric, geografic și teologic: de la Geneza, prin patriarhi, legământul de la Sinai, cucerirea Canaanului, regi și profeți, până la sfârșitul perioadei persane, arătând cum Vechiul Testament dă mărturie despre Dumnezeul cel viu și arată spre Hristos."
-  },
-  "ntsurvey": {
-   "title": "Studiu introductiv al Noului Testament",
-   "desc": "Contextul și cărțile Noului Testament.",
-   "long": "Merrill C. Tenney oferă o privire de ansamblu cuprinzătoare asupra celor 27 de cărți ale Noului Testament: cadrul istoric al iudaismului și al Romei, viața lui Isus, Faptele Apostolilor, epistolele pauline, epistolele generale și Apocalipsa. Pentru fiecare carte sunt prezentate: autorul, destinatarii, structura, accentele teologice și aplicarea practică. O lucrare de referință pentru școlile biblice și predicatori."
-  },
-  "hermeneutics": {
-   "title": "Hermeneutică",
-   "desc": "Principiile și procesul interpretării Bibliei.",
-   "long": "Manualul lui Henry A. Virkler este o introducere sistematică în interpretarea biblică: istoria hermeneuticii, metoda istorico-gramaticală, contextul, genurile literare (narațiune, poezie, înțelepciune, profeție, parabole, epistole), tipologia și aplicarea. Riguros din punct de vedere academic, clar structurat, însoțit de numeroase exerciții practice."
-  },
-  "howtoread": {
-   "title": "Cum să citim Biblia cu folos",
-   "desc": "O înțelegere profundă a Bibliei este accesibilă oricărui cititor.",
-   "long": "Lucrarea clasică internațională a autorilor Fee și Stuart arată cum să citim corect diferitele genuri literare ale Bibliei — narațiune, lege, psalmi, înțelepciune, profeție, evanghelii, parabole, epistole, apocalipsă. Fiecare capitol este bogat în exemple și aplicații practice, arătând cum o citire atentă conduce la o interpretare fidelă și o aplicare relevantă."
-  },
-  "ntexegesis": {
-   "title": "Exegeza Noului Testament",
-   "desc": "Studiul istoric al intenției autorului biblic.",
-   "long": "Gordon D. Fee descrie pas cu pas drumul de la observație la o exegeză completă a unui text din Noul Testament: critica textuală, compararea traducerilor, contextul istorico-cultural, contextul literar, gramatica, studiile de cuvinte, contextul biblico-teologic, literatura secundară și aplicarea. Destinată predicatorilor, studenților și cititorilor serioși ai Bibliei."
-  }
- },
- "mn": {
-  "history2": {
-   "title": "Христийн шашны түүх, 2-р боть — Шинэчлэлээс өнөөг хүртэл",
-   "desc": "XVI зуунаас өнөө үе хүртэлх сүмийн амьдрал.",
-   "long": "Хусто Л. Гонзалесын энэхүү сонгодог бүтээлийн хоёрдугаар боть нь Шинэчлэл, Католик сүмийн хариу үйлдэл, Христийн шашин Шинэ тивд түгсэн явдал, агуу сэргэлтүүд, илгээлтийн эрин үе, орчин үеийн теологийн сорилтууд болон Ази, Африк, Латин Америк дахь сүмийн өсөлтийг хамардаг. Пасторууд, оюутнууд болон нийт итгэгчдэд зориулсан гайхалтай тойм юм."
-  },
-  "history1": {
-   "title": "Христийн шашны түүх, 1-р боть — Анхны сүмээс Шинэчлэл хүртэл",
-   "desc": "Христийн итгэл дэлхий даяар хэрхэн түгсэн тухай.",
-   "long": "Нэгдүгээр боть нь Шинэ Гэрээний үеэс эхлэн анхны сүм, хавчлага хяхалт, сүмийн чуулганууд, лам хуврагийн ёс, дундад зууны папын эрх мэдэл, схоластик болон Шинэчлэлийн анхдагчдын үеийг өгүүлдэг. Гонзалес нягт нямбай судалгааг ойлгомжтой хэл найруулгатай хослуулж, сүмийн түүхийг улс төр, соёлын нөхцөл байдалтай нь уялдуулан үзүүлжээ."
-  },
-  "answers": {
-   "title": "Хариултын ном",
-   "desc": "Эхлэл ном болон орчлон ертөнцийн үүслийн талаарх түгээмэл 12 асуултын хариулт.",
-   "long": "Кен Хэм, Эндрю Снеллинг, Карл Виланд нар Эхлэл ном, бүтээл болон хувьслын тухай хамгийн түгээмэл асуудаг арван хоёр асуултад хариулжээ: Каины эхнэр хаанаас ирсэн бэ, үлэг гүрвэлүүд юу болсон бэ, олон сая жил Библитэй хэрхэн нийцэх вэ, Их үер түүхэн үйл явдал мөн үү, арьсны өнгө, үндэстнүүдийн олон янз байдлыг хэрхэн тайлбарлах вэ. Эцэг эхчүүд, багш нар болон залуучуудад нэн үнэтэй бүтээл."
-  },
-  "cults": {
-   "title": "Гаж урсгалууд ба дэлхийн шашнууд Библийн гэрэлд",
-   "desc": "Голлох гаж урсгалууд болон шашнуудын тойм ба библийн үнэлэлт дүгнэлт.",
-   "long": "Николай Порублев дэлхийн гол шашнууд (Ислам, Хинди, Буддын шашин, Иудейн шашин) болон олны танил гаж урсгалууд, хуурамч христийн хөдөлгөөнүүдийг (Иеговагийн Гэрчүүд, Мормончууд, Христийн Шинжлэх Ухаан, Шинэ Эрин Үе) тэнцвэртэйгээр тоймлон харуулжээ. Тэрээр урсгал бүрийн түүх, сургаал, судар, зан үйлийг танилцуулж, дараа нь Бичээсээр үнэлэн дүгнэсэн нь итгэгчдэд гэрчлэл хийхэд туслах хөтөч болдог."
-  },
-  "twobabylons": {
-   "title": "Хоёр Вавилон",
-   "desc": "Олон шашны зан үйлийн харийн шүтлэгийн үндэс сурвалжийг судалсан 1853 оны бүтээл.",
-   "long": "Анх 1853 онд хэвлэгдсэн Александр Хислопын энэхүү бүтээл нь эртний Вавилоны шүтлэг болон хожмын шашны уламжлалуудын баяр наадам, бэлгэдэл, тушаал дэвшил, зан үйлийн ижил төстэй талуудыг түүхийн өргөн хүрээтэй баримтад тулгуурлан мөшгижээ. Энэ сэдвээрх Протестант ертөнцийн хамгийн нөлөө бүхий бүтээлүүдийн нэг бөгөөд Бичээсийн гэрэлд шүүмжлэлтэйгээр эргэцүүлэн уншигдсаар байна."
-  },
-  "antiquities": {
-   "title": "Иудейн эртний түүх",
-   "desc": "Бүтээлээс эхлээд Их Херод хаан хүртэлх Еврей ард түмний түүх.",
-   "long": "Иудейн түүхч бөгөөд тахилч Иосиф Флавий (МЭ 37 – ойролцоогоор 100) грек-ромын уншигчдад зориулан энэхүү хорин боть түүхийг бүтээжээ: бүтээлээс эхлээд өвөг дээдсийн үе, Египетээс гарсан нь, шүүгчид ба хаад, цөллөг ба эргэн ирэлт, Маккавейн үе, Их Херод хаан хүртэлх цаг үеийг хамардаг. Хуучин ба Шинэ Гэрээний түүхэн нөхцөл байдлыг ойлгоход үнэлж баршгүй эх сурвалж юм."
-  },
-  "jewishwar": {
-   "title": "Иудейн дайн",
-   "desc": "Иерусалимын бүслэлт болон Иудейн дайны үйл явдлууд.",
-   "long": "Иосиф Флавий өөрийн биеэр гэрч болсны хувьд Ромын эсрэг Иудейн бослого (МЭ 66–73), Тит жанжны Иерусалимыг сүйрүүлсэн бүслэлт, Хоёр дахь сүмийн сүйрэл, Масада дахь эсэргүүцлийг хүүрнэн өгүүлдэг. Нэгдүгээр зууны Палестиныг болон Иерусалимын уналтын талаарх Есүсийн үгсийг ойлгоход Библийн бус хамгийн чухал эх сурвалжуудын нэг юм."
-  },
-  "homiletics": {
-   "title": "Гомилетик — Сурах бичиг",
-   "desc": "Библийн номлол бэлтгэх ба хүргэх тухай.",
-   "long": "Гомилетикийн энэхүү сурах бичиг нь Христийн номлолын урлаг болон шинжлэх ухааныг алхам алхмаар заадаг: бичвэрийг тайлбарлах, номлолыг бүтэцжүүлэх, номлолын хэлбэрүүд, хэл найруулга, жишээ зураглал, хэрэгжүүлэлт, номлогчийн сүнслэг бэлтгэл болон номлол хүргэх практик асуудлууд. Номлогчид болон Библийн сургуулийн оюутнуудад зориулсан суурь бүтээл."
-  },
-  "prophets": {
-   "title": "Болгоомжил: Эш үзүүлэгчид!",
-   "desc": "Төгсгөлийн цаг үеийн мэхлэлтүүдийг шүүмжлэлтэйгээр авч үзэх нь.",
-   "long": "Вольфганг Бюне харизматик хөдөлгөөний талаарх судалгаагаа үргэлжлүүлэн, орчин үеийн 'эш үзүүлэгчид', 'элч нар' болон гайхамшиг үйлдэгчид чуулгануудад хэрхэн хуурамч хүлээлт үүсгэж, бужигнуулж буйг бодит жишээн дээр харуулжээ. Эш үзүүлэг болон ер бусын туршлагуудад эрүүл ухаанаар, Библиэр шалгагдсан хандлагатай байхыг уриалсан бүтээл."
-  },
-  "fire": {
-   "title": "Галтай наадах нь",
-   "desc": "Пентекост ба харизматик хөдөлгөөний үүсэл, хөгжил.",
-   "long": "Вольфганг Бюне Пентекост ба харизматик хөдөлгөөний түүхийг XX зууны эхэн үеэс 'Гурав дахь давалгаа' хүртэл судалж, удирдагчид, сургаалууд, эш үзүүллэгийн мэдэгдлүүд, тэмдэг гайхамшгуудыг Бичээсийн гэрэлд нягтлан үзжээ. Энэ нь хий хоосон маргаан бус, харин нягт нямбай баримтжуулсан, хоньчны хариуцлага бүхий сэрэмжлүүлэг юм."
-  },
-  "luther": {
-   "title": "Би энд зогсож байна — Мартин Лютерийн амьдрал",
-   "desc": "Мартин Лютерийн сонгодог намтар.",
-   "long": "Роланд Бэйнтоны 'Би энд зогсож байна' хэмээх ном нь Мартин Лютерийн дэлхийд хамгийн алдартай намтар бөгөөд түүний Августины лам байснаас эхлээд Шинэчлэгч болсон замналыг өгүүлдэг: хийд дэх дотоод тэмцэл, 95 сэдэв, Вормсын хурал, Вартбург цайзад Библийг орчуулсан явдал, тариачдын дайн, шинэ чуулганы зохион байгуулалт болон Виттенберг дэх сүүлийн он жилүүд — мөн түүнчлэн Шинэчлэлийн теологийн ойлголтуудыг дамжуулдаг."
-  },
-  "otspeaks": {
-   "title": "Хуучин Гэрээ өгүүлж байна",
-   "desc": "Хуучин Гэрээ яагаад зөвхөн түүхийн дурсгалаас хавьгүй илүү зүйл болох тухай.",
-   "long": "Сэмюэл Ж. Шульц Хуучин Гэрээг түүх, газар зүй, теологийн хүрээнд тоймлон авч үзжээ: Эхлэл номоос өвөг дээдэс, Синайн гэрээ, газар нутгийг эзлэн авсан нь, хаад, эш үзүүлэгчдээс эхлээд Персийн эзэнт гүрний төгсгөл хүртэл судалж, Хуучин Гэрээ нь амьд Бурханыг хэрхэн гэрчилж, Христ рүү хэрхэн заадгийг харуулсан байна."
-  },
-  "ntsurvey": {
-   "title": "Шинэ Гэрээний тойм",
-   "desc": "Шинэ Гэрээний номууд ба түүхэн нөхцөл байдал.",
-   "long": "Меррилл С. Тенни Шинэ Гэрээний 27 номыг бүхэлд нь тоймлон харуулжээ: Иудей болон Ромын түүхэн нөхцөл, Есүсийн амьдрал, Үйлс, Паулын захидлууд, Ерөнхий захидлууд болон Илчлэлт. Ном бүрийн зохиогч, хүлээн авагчид, бүтэц, теологийн онцлог болон хэрэгжүүлэлтийг багтаасан. Библийн сургуулиуд болон номлогчдод зориулсан жишиг бүтээл юм."
-  },
-  "hermeneutics": {
-   "title": "Герменевтик",
-   "desc": "Библийг тайлбарлах зарчим ба үйл явц.",
-   "long": "Хенри А. Вирклер энэхүү сурах бичигтээ библийн тайлбарлалын талаар системтэй удиртгалыг өгчээ: герменевтикийн түүх, түүх-хэл зүйн арга, хам сэдэв, уран зохиолын төрөл жанрууд (хүүрнэл, яруу найраг, мэргэн ухаан, эш үзүүлэг, сургаалт зүйрлэл, захидал), бэлгэдэл (типологи) болон практик хэрэгжүүлэлт. Эрдэм шинжилгээний үндэслэлтэй, ойлгомжтой бүтэцтэй, олон тооны практик дасгалуудтай."
-  },
-  "howtoread": {
-   "title": "Библийг бүх үнэ цэнээр нь хэрхэн унших вэ",
-   "desc": "Библийн гүн гүнзгий ойлголт уншигч бүрд боломжтой.",
-   "long": "Фи ба Стюарт нарын олон улсын сонгодог бүтээл нь Библийн янз бүрийн төрөл жанрыг (хүүрнэл, хууль, дуулал, мэргэн ухаан, эш үзүүлэг, сайн мэдээ, сургаалт зүйрлэл, захидал, илчлэлт) хэрхэн зөв уншихыг заадаг. Бүлэг бүр нь жишээ ба практик хэрэглээгээр баялаг бөгөөд анхааралтай унших нь хэрхэн үнэнч тайлбарлал ба бодит хэрэгжүүлэлтэд хүргэдгийг харуулдаг."
-  },
-  "ntexegesis": {
-   "title": "Шинэ Гэрээний экзегез",
-   "desc": "Библийн зохиогчийн санаа зорилгыг түүхэн талаас нь судлах нь.",
-   "long": "Гордон Д. Фи нь Шинэ Гэрээний эх бичвэрийг ажиглахаас эхлээд бүрэн гүйцэд экзегез (тайлбарлал) хийх хүртэлх алхмуудыг тайлбарласан: эх бичвэрийн шүүмжлэл, орчуулгуудын харьцуулалт, түүх-соёлын нөхцөл байдал, уран зохиолын хам сэдэв, хэл зүй, үгийн судалгаа, библи-теологийн хам сэдэв, нэмэлт ном зохиол болон хэрэгжүүлэлт. Номлогчид, оюутнууд болон Библийг нухацтай судалдаг уншигчдад зориулав."
-  }
- }
 }
