@@ -43,7 +43,7 @@ const BOOKS: Book[] = [
   { id: "twobabylons", img: "https://propovednik.my1.ru/Buch-Titel/Buch_Dva_Vavilona.jpg", author: "Alexander Hislop", cat: "apologetics", readUrl: "https://www.moreofgod.ru/lib/literature/dva_vavilona" },
   { id: "antiquities", img: "https://propovednik.my1.ru/Buch-Titel/Buch_Iudejskie_drevnosti-tom_1.jpg", author: "Flavius Josephus", cat: "early", readUrl: "https://soteria.ru/s3122/" },
   { id: "jewishwar", img: "https://propovednik.my1.ru/Buch-Titel/Buch_Iudejskaya_vojna-1.jpg", author: "Flavius Josephus", cat: "early", readUrl: "https://soteria.ru/s3158/" },
-  { id: "homiletics", img: "https://propovednik.my1.ru/Buch-Titel/Buch_Gomiletika_1.jpg", author: "", cat: "homiletics", readUrl: "https://soteria.ru/s5994/" },
+  { id: "homiletics", img: "https://propovednik.my1.ru/Buch-Titel/Buch_Gomiletika_1.jpg", author: "", cat: "homiletics", readUrl: "https://www.blagovestnik.org/books/00100.htm" },
   { id: "prophets", img: "https://propovednik.my1.ru/Buch-Titel/Buch_Ostorozhno_proroki.jpg", author: "Wolfgang Bühne", cat: "apologetics", readUrl: "https://soteria.ru/s3954/" },
   { id: "fire", img: "https://propovednik.my1.ru/Buch-Titel/Buch_Igra_s_ognjom-1.jpg", author: "Wolfgang Bühne", cat: "apologetics", readUrl: "https://azbyka.ru/otechnik/sekty/igra-s-ognem/" },
   { id: "luther", img: "https://propovednik.my1.ru/Buch-Titel/Buch_Na_sem_stoju.jpg", author: "Roland Bainton", cat: "reformation", readUrl: "https://soteria.ru/s1407/" },
