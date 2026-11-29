@@ -105,6 +105,16 @@ if ($method === 'POST') {
     }
     $s['daily'] = $daily;
 
+    // Monatliche Summen (24 Monate) für Jahresübersicht
+    $monthly = (array)($s['monthly'] ?? []);
+    $mk = substr($today, 0, 7);
+    $mm = $monthly[$mk] ?? ['views' => 0, 'unique' => 0];
+    $mm['views'] = (int)$mm['views'] + 1;
+    if ($isUniqueToday) $mm['unique'] = (int)$mm['unique'] + 1;
+    $monthly[$mk] = $mm;
+    if (count($monthly) > 24) { ksort($monthly); $monthly = array_slice($monthly, -24, null, true); }
+    $s['monthly'] = $monthly;
+
     stats_save($s);
   } finally {
     if ($lock) { flock($lock, LOCK_UN); fclose($lock); }

@@ -27,6 +27,7 @@ export type StatsResponse = {
     paths: Record<string, number>;
     items: Record<string, number>;
     daily: Record<string, { views: number; unique: number }>;
+    monthly?: Record<string, { views: number; unique: number }>;
     since: string;
   };
 };

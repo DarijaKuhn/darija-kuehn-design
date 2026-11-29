@@ -986,6 +986,10 @@ function StatsTab({ password, onError }: { password: string; onError: (m: string
       cur.unique += v.unique;
       map.set(m, cur);
     }
+    for (const [m, v] of Object.entries(stats.monthly ?? {})) {
+      const cur = map.get(m) ?? { views: 0, unique: 0 };
+      map.set(m, { views: Math.max(cur.views, v.views), unique: Math.max(cur.unique, v.unique) });
+    }
     if (map.size === 0) return [];
     const keys = [...map.keys()].sort();
     const first = keys[0] ?? "";
@@ -1028,6 +1032,26 @@ function StatsTab({ password, onError }: { password: string; onError: (m: string
         <KpiCard label="Сегодня" value={(last30[last30.length - 1]?.[1].views ?? 0).toLocaleString("ru")} />
         <KpiCard label="Дней с данными" value={Object.keys(stats.daily).length} />
       </div>
+
+      {(() => {
+        const year = monthly.slice(-12);
+        const views = year.reduce((n, [, v]) => n + v.views, 0);
+        const uniq = year.reduce((n, [, v]) => n + v.unique, 0);
+        const perMonth = year.length ? Math.round(uniq / year.length) : 0;
+        return (
+          <div style={styles.card} data-admin-card>
+            <h2 style={styles.h2}>📅 За последний год</h2>
+            <div style={{ display: "flex", gap: 12, flexWrap: "wrap" }}>
+              <KpiCard label="Всего посещений за год" value={views.toLocaleString("ru")} />
+              <KpiCard label="Из них новых посетителей" value={uniq.toLocaleString("ru")} />
+              <KpiCard label="В среднем человек в месяц" value={"≈ " + perMonth.toLocaleString("ru")} />
+            </div>
+            <p style={{ margin: "10px 0 0", color: "#666", fontSize: 13 }}>
+              Учтено месяцев: {year.length}. «Новый посетитель» — человек, впервые зашедший на сайт в этот день; повторные заходы в тот же день считаются только как посещения.
+            </p>
+          </div>
+        );
+      })()}
 
       <div style={styles.card} data-admin-card>
         <h2 style={styles.h2}>📈 Посещения — последние 30 дней</h2>
