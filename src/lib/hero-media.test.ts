@@ -22,4 +22,10 @@ describe("Frauenkirche 2 homepage background", () => {
     assert.equal(selected.video, selectFrauenkircheBackground([]).video);
     assert.equal(selected.video.endsWith("frauenkirche2-v2.mp4"), true);
   });
+
+  test("uses absolute CDN URLs that external hosting cannot rewrite to HTML", () => {
+    const selected = selectFrauenkircheBackground([]);
+    assert.match(selected.video, /^https:\/\//);
+    assert.match(selected.image, /^https:\/\//);
+  });
 });

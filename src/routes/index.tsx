@@ -2,7 +2,7 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { useEffect, useState } from "react";
 import { useI18n } from "@/i18n";
 import { loadContent } from "@/lib/site-content";
-import { selectFrauenkircheBackground } from "@/lib/hero-media";
+import { FRAUENKIRCHE_POSTER_URL, selectFrauenkircheBackground } from "@/lib/hero-media";
 import { SNOWFLAKES } from "@/lib/snowflakes";
 
 // A touch faster than native so the background feels alive without rushing.
@@ -17,7 +17,9 @@ export const Route = createFileRoute("/")({
       { property: "og:title", content: "FECG Dresden — Евангельская церковь, богослужения Вс 10:00" },
       { property: "og:description", content: "Русскоязычная евангельская церковь в Дрездене. Воскресные богослужения в 10:00. Altenberger Str. 87, 01279 Dresden." },
       { property: "og:type", content: "website" },
+      { property: "og:image", content: FRAUENKIRCHE_POSTER_URL },
       { name: "twitter:card", content: "summary_large_image" },
+      { name: "twitter:image", content: FRAUENKIRCHE_POSTER_URL },
     ],
   }),
 });
