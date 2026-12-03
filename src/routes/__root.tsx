@@ -13,7 +13,7 @@ import {
 
 import { useState, useEffect, useRef } from "react";
 import appCss from "../styles.css?url";
-const LOGO_URL = "https://freieevangeliums-dresden.de/uploads/assets/Removal-518_86e18fc0.png";
+import { SITE_LOGO_URL, selectSiteLogo } from "@/lib/site-logo";
 import { I18nProvider, useI18n, LANGS, type Lang } from "@/i18n";
 import { CookieConsent } from "@/components/CookieConsent";
 import { loadContent } from "@/lib/site-content";
@@ -96,8 +96,8 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
           "name": "Freie Evangeliums-Christen-Gemeinde Dresden e.V.",
           "alternateName": ["FECG Dresden", "Русскоязычная евангельская церковь Дрезден"],
           "url": "https://freieevangeliums-dresden.de/",
-          "logo": "https://freieevangeliums-dresden.de/uploads/assets/Removal-518_86e18fc0.png",
-          "image": "https://freieevangeliums-dresden.de/uploads/assets/Removal-518_86e18fc0.png",
+          "logo": SITE_LOGO_URL,
+          "image": SITE_LOGO_URL,
           "description": "Freie Evangeliums-Christen-Gemeinde Dresden e.V. — русскоязычная евангельская церковь (христиане-баптисты). Воскресные богослужения в 10:00.",
           "telephone": "+49 159 05316414",
           "email": "kontakt@freieevangeliums-dresden.de",
@@ -214,16 +214,13 @@ function LanguagePicker() {
 
 function Header() {
   const { t } = useI18n();
-  const [logoUrl, setLogoUrl] = useState(LOGO_URL);
+  const [logoUrl, setLogoUrl] = useState(SITE_LOGO_URL);
 
   useEffect(() => {
     let alive = true;
     loadContent().then((content) => {
       if (!alive) return;
-      const logo = content.assets
-        .filter((asset) => asset.category === "logo" && !/\.(mp4|webm|mov|m4v|ogv|3gp|3gpp)(\?|$)/i.test(asset.fileUrl))
-        .sort((a, b) => Date.parse(b.createdAt || "") - Date.parse(a.createdAt || ""))[0];
-      if (logo?.fileUrl) setLogoUrl(logo.fileUrl);
+      setLogoUrl(selectSiteLogo(content.assets));
     }).catch(() => {});
     return () => { alive = false; };
   }, []);
