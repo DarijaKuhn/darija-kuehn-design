@@ -5,8 +5,8 @@ import { loadContent } from "@/lib/site-content";
 import { selectFrauenkircheBackground } from "@/lib/hero-media";
 import { SNOWFLAKES } from "@/lib/snowflakes";
 
-// Slightly faster than native so the background feels alive without rushing.
-const HERO_VIDEO_RATE = 1.35;
+// A touch faster than native so the background feels alive without rushing.
+const HERO_VIDEO_RATE = 1.2;
 
 export const Route = createFileRoute("/")({
   component: Index,
