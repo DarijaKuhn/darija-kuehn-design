@@ -3,6 +3,10 @@ import { useEffect, useState } from "react";
 import { useI18n } from "@/i18n";
 import { loadContent } from "@/lib/site-content";
 import { selectChristmasBackground } from "@/lib/hero-media";
+import { SNOWFLAKES } from "@/lib/snowflakes";
+
+// Slightly faster than native so the background feels alive without rushing.
+const HERO_VIDEO_RATE = 1.35;
 
 export const Route = createFileRoute("/")({
   component: Index,
@@ -51,11 +55,34 @@ function Index() {
           playsInline
           preload="auto"
           aria-hidden="true"
+          onLoadedMetadata={(e) => {
+            e.currentTarget.playbackRate = HERO_VIDEO_RATE;
+          }}
           ref={(el) => {
-            if (el && window.matchMedia("(prefers-reduced-motion: reduce)").matches) el.pause();
+            if (!el) return;
+            el.playbackRate = HERO_VIDEO_RATE;
+            if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) el.pause();
           }}
         />
       )}
+      <div className="hero-snow" aria-hidden="true">
+        {SNOWFLAKES.map((flake) => (
+          <span
+            key={flake.id}
+            style={
+              {
+                "--x": flake.left,
+                "--s": flake.size,
+                "--d": flake.duration,
+                "--delay": flake.delay,
+                "--sway": flake.sway,
+                "--o": flake.opacity,
+                "--b": flake.blur,
+              } as React.CSSProperties
+            }
+          />
+        ))}
+      </div>
       <div className="hero-card">
         <p className="hero-eyebrow">{t("hero.eyebrow")}</p>
         <h1 className="hero-title">{t("hero.h1")}</h1>
