@@ -7,19 +7,19 @@ const asset = (name: string, fileUrl: string, createdAt: string): Asset => ({
   id: fileUrl, category: "banner-video", name, fileUrl, createdAt, description: "",
 });
 
-describe("Frauenkirche homepage background", () => {
-  test("selects Фрауенкирхе even when a newer unrelated banner exists", () => {
+describe("Frauenkirche 2 homepage background", () => {
+  test("selects Фрауенкирхе2 even when the older Фрауенкирхе banner exists", () => {
     assert.equal(selectFrauenkircheBackground([
-      asset("Фрауенкирхе ", "/uploads/frauenkirche.mp4", "2026-12-03"),
-      asset("Рождественская атмосфера", "/uploads/christmas.mp4", "2026-12-04"),
-    ]).video, "/uploads/frauenkirche.mp4");
+      asset("Фрауенкирхе", "/uploads/frauenkirche.mp4", "2026-12-03"),
+      asset("Фрауенкирхе2", "/uploads/frauenkirche2.mp4", "2026-12-03"),
+    ]).video, "/uploads/frauenkirche2.mp4");
   });
 
   test("uses the compatible copy of the selected original video", () => {
     const selected = selectFrauenkircheBackground([
-      asset("Фрауенкирхе ", "/uploads/assets/IMG_8507_bd36b911.mov", "2026-12-03"),
+      asset("Фрауенкирхе2", "/uploads/assets/IMG_8505_749159b3.mov", "2026-12-03"),
     ]);
     assert.equal(selected.video, selectFrauenkircheBackground([]).video);
-    assert.equal(selected.video.endsWith("frauenkirche.mp4"), true);
+    assert.equal(selected.video.endsWith("frauenkirche2-v2.mp4"), true);
   });
 });
