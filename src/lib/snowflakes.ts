@@ -30,12 +30,12 @@ export const SNOWFLAKES: Snowflake[] = Array.from({ length: COUNT }, (_, i) => {
   return {
     id: i,
     left: `${(r() * 100).toFixed(2)}%`,
-    size: `${(4.5 + r() * 11).toFixed(1)}px`,
+    size: `${(9 + r() * 12).toFixed(1)}px`,
     duration: `${(9 + r() * 11).toFixed(1)}s`,
     // negative delay starts every flake mid-flight, so the sky is never empty
     delay: `-${(r() * 20).toFixed(1)}s`,
     sway: `${(direction * (12 + r() * 42)).toFixed(0)}px`,
-    opacity: `${(0.45 + r() * 0.5).toFixed(2)}`,
-    blur: r() > 0.72 ? "1.6px" : "0px",
+    opacity: `${(0.55 + r() * 0.4).toFixed(2)}`,
+    blur: r() > 0.8 ? "0.35px" : "0px",
   };
 });

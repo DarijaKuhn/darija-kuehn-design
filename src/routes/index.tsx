@@ -80,7 +80,19 @@ function Index() {
                 "--b": flake.blur,
               } as React.CSSProperties
             }
-          />
+          >
+            <svg className="snowflake-icon" viewBox="0 0 32 32" fill="none">
+              <g stroke="currentColor" strokeWidth="1.35" strokeLinecap="round" strokeLinejoin="round">
+                {[0, 60, 120, 180, 240, 300].map((angle) => (
+                  <path
+                    key={angle}
+                    d="M16 16V3M16 8l-3-3M16 8l3-3M16 12l-2-2M16 12l2-2"
+                    transform={`rotate(${angle} 16 16)`}
+                  />
+                ))}
+              </g>
+            </svg>
+          </span>
         ))}
       </div>
       <div className="hero-card">
