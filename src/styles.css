@@ -50,7 +50,7 @@ a { color: inherit; text-decoration: none; }
   display: flex; align-items: center; gap: 10px; flex-shrink: 0;
 }
 .nav-logo-img {
-  height: 26px; width: auto; display: block;
+  height: 32px; width: auto; display: block;
   object-fit: contain;
 }
 
@@ -162,7 +162,7 @@ a { color: inherit; text-decoration: none; }
 @media (max-width: 767px) {
   .nav { height: auto; }
   .nav-logo-text { display: none; }
-  .nav-logo-img { height: 20px; }
+  .nav-logo-img { height: 24px; }
   .nav-inner {
     position: relative;
     flex-wrap: wrap;
