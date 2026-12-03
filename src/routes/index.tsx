@@ -1,5 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { useI18n } from "@/i18n";
 import { loadContent } from "@/lib/site-content";
 import { FRAUENKIRCHE_POSTER_URL, selectFrauenkircheBackground } from "@/lib/hero-media";
@@ -27,6 +27,7 @@ export const Route = createFileRoute("/")({
 function Index() {
   const { t } = useI18n();
   const [heroMedia, setHeroMedia] = useState(() => selectFrauenkircheBackground([]));
+  const videoRef = useRef<HTMLVideoElement>(null);
 
   useEffect(() => {
     let alive = true;
@@ -36,6 +37,37 @@ function Index() {
     }).catch(() => {});
     return () => { alive = false; };
   }, []);
+
+  useEffect(() => {
+    const video = videoRef.current;
+    if (!video) return;
+
+    const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+    const attemptPlayback = () => {
+      video.playbackRate = HERO_VIDEO_RATE;
+      if (reducedMotion.matches) {
+        video.pause();
+        return;
+      }
+      if (!video.paused) return;
+      // iOS may reject autoplay in Low Power Mode; the same function is also
+      // called by the first touch below, which counts as user activation.
+      void video.play().catch(() => {});
+    };
+
+    attemptPlayback();
+    video.addEventListener("loadedmetadata", attemptPlayback);
+    video.addEventListener("canplay", attemptPlayback);
+    window.addEventListener("pointerdown", attemptPlayback, { passive: true });
+    window.addEventListener("touchstart", attemptPlayback, { passive: true });
+
+    return () => {
+      video.removeEventListener("loadedmetadata", attemptPlayback);
+      video.removeEventListener("canplay", attemptPlayback);
+      window.removeEventListener("pointerdown", attemptPlayback);
+      window.removeEventListener("touchstart", attemptPlayback);
+    };
+  }, [heroMedia.video]);
 
   return (
     <header
@@ -57,14 +89,7 @@ function Index() {
           playsInline
           preload="auto"
           aria-hidden="true"
-          onLoadedMetadata={(e) => {
-            e.currentTarget.playbackRate = HERO_VIDEO_RATE;
-          }}
-          ref={(el) => {
-            if (!el) return;
-            el.playbackRate = HERO_VIDEO_RATE;
-            if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) el.pause();
-          }}
+          ref={videoRef}
         />
       )}
       <div className="hero-snow" aria-hidden="true">
