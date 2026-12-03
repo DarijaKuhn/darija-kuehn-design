@@ -2,7 +2,7 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { useEffect, useState } from "react";
 import { useI18n } from "@/i18n";
 import { loadContent } from "@/lib/site-content";
-import { selectChristmasBackground } from "@/lib/hero-media";
+import { selectFrauenkircheBackground } from "@/lib/hero-media";
 import { SNOWFLAKES } from "@/lib/snowflakes";
 
 // Slightly faster than native so the background feels alive without rushing.
@@ -24,13 +24,13 @@ export const Route = createFileRoute("/")({
 
 function Index() {
   const { t } = useI18n();
-  const [heroMedia, setHeroMedia] = useState(() => selectChristmasBackground([]));
+  const [heroMedia, setHeroMedia] = useState(() => selectFrauenkircheBackground([]));
 
   useEffect(() => {
     let alive = true;
     loadContent().then((content) => {
       if (!alive) return;
-      setHeroMedia(selectChristmasBackground(content.assets));
+      setHeroMedia(selectFrauenkircheBackground(content.assets));
     }).catch(() => {});
     return () => { alive = false; };
   }, []);
