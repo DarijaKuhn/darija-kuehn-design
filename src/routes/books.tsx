@@ -14,6 +14,10 @@ export const Route = createFileRoute("/books")({
         content:
           "Empfohlene Bücher zu Theologie, Bibelauslegung, Kirchengeschichte, Apologetik und Reformation — mit ausführlichen Beschreibungen.",
       },
+      { property: "og:title", content: "Empfohlene christliche Bücher — FECG Dresden" },
+      { property: "og:description", content: "Empfohlene Bücher zu Theologie, Bibelauslegung, Kirchengeschichte, Apologetik und Reformation — mit ausführlichen Beschreibungen." },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
     ],
   }),
 });

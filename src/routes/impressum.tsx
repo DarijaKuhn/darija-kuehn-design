@@ -9,6 +9,10 @@ export const Route = createFileRoute("/impressum")({
       { title: "Impressum — FECG Dresden" },
       { name: "description", content: "Impressum / Anbieterkennzeichnung gemäß § 5 TMG für die Freie Evangeliums-Christen-Gemeinde Dresden e.V." },
       { name: "robots", content: "index, follow" },
+      { property: "og:title", content: "Impressum — FECG Dresden" },
+      { property: "og:description", content: "Impressum / Anbieterkennzeichnung gemäß § 5 TMG für die Freie Evangeliums-Christen-Gemeinde Dresden e.V." },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
     ],
   }),
 });

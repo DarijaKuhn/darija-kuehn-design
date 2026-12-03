@@ -20,6 +20,8 @@ export const Route = createFileRoute("/verses")({
         property: "og:description",
         content: "Христианские стихи о вере, покаянии, любви, Голгофе и небесной жизни.",
       },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
     ],
   }),
 });

@@ -29,6 +29,11 @@ export const Route = createFileRoute("/admin")({
     meta: [
       { title: "Admin — FECG Dresden" },
       { name: "robots", content: "noindex, nofollow" },
+      { name: "description", content: "Verwaltung der Inhalte und Besucherstatistik der FECG Dresden." },
+      { property: "og:title", content: "Admin — FECG Dresden" },
+      { property: "og:description", content: "Verwaltung der Inhalte und Besucherstatistik der FECG Dresden." },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
     ],
   }),
 });

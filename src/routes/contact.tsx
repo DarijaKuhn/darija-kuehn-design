@@ -9,6 +9,10 @@ export const Route = createFileRoute("/contact")({
     meta: [
       { title: "Kontakt — FECG Dresden" },
       { name: "description", content: "Kontakt zur FECG Dresden: kontakt@freieevangeliums-dresden.de, +49 159 05316414, Altenberger Str. 87, 01279 Dresden." },
+      { property: "og:title", content: "Kontakt — FECG Dresden" },
+      { property: "og:description", content: "Kontakt zur FECG Dresden: kontakt@freieevangeliums-dresden.de, +49 159 05316414, Altenberger Str. 87, 01279 Dresden." },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
     ],
   }),
 });

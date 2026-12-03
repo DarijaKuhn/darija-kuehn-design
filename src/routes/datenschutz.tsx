@@ -9,6 +9,10 @@ export const Route = createFileRoute("/datenschutz")({
       { title: "Datenschutzerklärung — FECG Dresden" },
       { name: "description", content: "Datenschutzerklärung gemäß DSGVO / BDSG der Freien Evangeliums-Christen-Gemeinde Dresden e.V." },
       { name: "robots", content: "index, follow" },
+      { property: "og:title", content: "Datenschutzerklärung — FECG Dresden" },
+      { property: "og:description", content: "Datenschutzerklärung gemäß DSGVO / BDSG der Freien Evangeliums-Christen-Gemeinde Dresden e.V." },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
     ],
   }),
 });

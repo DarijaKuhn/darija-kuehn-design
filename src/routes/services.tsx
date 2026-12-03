@@ -10,6 +10,10 @@ export const Route = createFileRoute("/services")({
     meta: [
       { title: "Gottesdienste — FECG Dresden" },
       { name: "description", content: "Aktueller Gottesdienstplan und Veranstaltungen der FECG Dresden. Sonntag 10:00, Mittwoch 18:00, Freitag 18:00." },
+      { property: "og:title", content: "Gottesdienste — FECG Dresden" },
+      { property: "og:description", content: "Aktueller Gottesdienstplan und Veranstaltungen der FECG Dresden. Sonntag 10:00, Mittwoch 18:00, Freitag 18:00." },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
     ],
   }),
 });

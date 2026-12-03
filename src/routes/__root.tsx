@@ -75,11 +75,9 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { property: "og:title", content: "FECG Dresden — Русскоязычная евангельская церковь" },
       { property: "og:description", content: "Богослужения каждое воскресенье в 10:00. Altenberger Str. 87, 01279 Dresden." },
       { property: "og:url", content: "https://freieevangeliums-dresden.de/" },
-      { property: "og:image", content: "https://freieevangeliums-dresden.de/uploads/assets/Removal-518_86e18fc0.png" },
       { name: "twitter:card", content: "summary_large_image" },
       { name: "twitter:title", content: "FECG Dresden — Русскоязычная евангельская церковь" },
       { name: "twitter:description", content: "Богослужения каждое воскресенье в 10:00. Altenberger Str. 87, 01279 Dresden." },
-      { name: "twitter:image", content: "https://freieevangeliums-dresden.de/uploads/assets/Removal-518_86e18fc0.png" },
     ],
     links: [
       { rel: "stylesheet", href: appCss },

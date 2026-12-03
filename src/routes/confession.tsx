@@ -8,6 +8,10 @@ export const Route = createFileRoute("/confession")({
     meta: [
       { title: "Glaubensbekenntnis — FECG Dresden" },
       { name: "description", content: "Grundlagen unseres Glaubens: Heilige Schrift, Dreieiniger Gott, Erlösung aus Gnade, Gläubigentaufe, Abendmahl, Wiederkunft Christi." },
+      { property: "og:title", content: "Glaubensbekenntnis — FECG Dresden" },
+      { property: "og:description", content: "Grundlagen unseres Glaubens: Heilige Schrift, Dreieiniger Gott, Erlösung aus Gnade, Gläubigentaufe, Abendmahl, Wiederkunft Christi." },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
     ],
   }),
 });

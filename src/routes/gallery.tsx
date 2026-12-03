@@ -15,6 +15,10 @@ export const Route = createFileRoute("/gallery")({
     meta: [
       { title: "Fotos — FECG Dresden" },
       { name: "description", content: "Fotos aus dem Gemeindeleben der FECG Dresden." },
+      { property: "og:title", content: "Fotos — FECG Dresden" },
+      { property: "og:description", content: "Fotos aus dem Gemeindeleben der FECG Dresden." },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
     ],
   }),
 });

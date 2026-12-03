@@ -1,20 +1,8 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { useEffect, useState } from "react";
 import { useI18n } from "@/i18n";
-import { loadContent, type Asset } from "@/lib/site-content";
-
-const DEFAULT_HERO_IMAGE = "/assets/hero-bg.jpg";
-const DEFAULT_HERO_VIDEO = "/assets/sky-clouds.mov";
-
-function isVideoAsset(url: string): boolean {
-  return /\.(mp4|webm|mov|m4v|ogv|3gp|3gpp)(\?|$)/i.test(url);
-}
-
-function latestAsset(assets: Asset[], category: string, wantVideo: boolean): Asset | undefined {
-  return assets
-    .filter((asset) => asset.category === category && isVideoAsset(asset.fileUrl) === wantVideo)
-    .sort((a, b) => Date.parse(b.createdAt || "") - Date.parse(a.createdAt || ""))[0];
-}
+import { loadContent } from "@/lib/site-content";
+import { selectChristmasBackground } from "@/lib/hero-media";
 
 export const Route = createFileRoute("/")({
   component: Index,
@@ -22,24 +10,23 @@ export const Route = createFileRoute("/")({
     meta: [
       { title: "FECG Dresden — Евангельская церковь, богослужения Вс 10:00" },
       { name: "description", content: "Русскоязычная евангельская церковь в Дрездене. Воскресные богослужения в 10:00. Altenberger Str. 87, 01279 Dresden." },
+      { property: "og:title", content: "FECG Dresden — Евангельская церковь, богослужения Вс 10:00" },
+      { property: "og:description", content: "Русскоязычная евангельская церковь в Дрездене. Воскресные богослужения в 10:00. Altenberger Str. 87, 01279 Dresden." },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
     ],
   }),
 });
 
 function Index() {
   const { t } = useI18n();
-  const [heroMedia, setHeroMedia] = useState({ image: DEFAULT_HERO_IMAGE, video: DEFAULT_HERO_VIDEO });
+  const [heroMedia, setHeroMedia] = useState(() => selectChristmasBackground([]));
 
   useEffect(() => {
     let alive = true;
     loadContent().then((content) => {
       if (!alive) return;
-      const banner = latestAsset(content.assets, "banner", false);
-      const bannerVideo = latestAsset(content.assets, "banner-video", true);
-      setHeroMedia({
-        image: banner?.fileUrl || DEFAULT_HERO_IMAGE,
-        video: bannerVideo?.fileUrl || (banner ? "" : DEFAULT_HERO_VIDEO),
-      });
+      setHeroMedia(selectChristmasBackground(content.assets));
     }).catch(() => {});
     return () => { alive = false; };
   }, []);
@@ -50,20 +37,23 @@ function Index() {
       id="start"
       role="banner"
       aria-label={t("hero.imgAlt")}
-      style={{ backgroundImage: `url(${heroMedia.image})` }}
     >
+      <img className="hero-poster" src={heroMedia.image} alt="" aria-hidden="true" />
       {heroMedia.video && (
         <video
           key={heroMedia.video}
           className="hero-video"
           src={heroMedia.video}
+          poster={heroMedia.image}
           autoPlay
           loop
           muted
           playsInline
           preload="auto"
           aria-hidden="true"
-          ref={(el) => { if (el) el.playbackRate = 0.35; }}
+          ref={(el) => {
+            if (el && window.matchMedia("(prefers-reduced-motion: reduce)").matches) el.pause();
+          }}
         />
       )}
       <div className="hero-card">

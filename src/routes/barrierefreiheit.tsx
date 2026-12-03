@@ -17,6 +17,8 @@ export const Route = createFileRoute("/barrierefreiheit")({
         property: "og:description",
         content: "Erklärung zur digitalen Barrierefreiheit gemäß BFSG / WCAG 2.1 AA.",
       },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
     ],
     links: [
       { rel: "canonical", href: "https://freieevangeliums-dresden.de/barrierefreiheit" },

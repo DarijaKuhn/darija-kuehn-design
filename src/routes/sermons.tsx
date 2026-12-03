@@ -9,6 +9,10 @@ export const Route = createFileRoute("/sermons")({
     meta: [
       { title: "Predigten — FECG Dresden" },
       { name: "description", content: "Audioarchiv der Predigten und Bibelstunden der FECG Dresden." },
+      { property: "og:title", content: "Predigten — FECG Dresden" },
+      { property: "og:description", content: "Audioarchiv der Predigten und Bibelstunden der FECG Dresden." },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
     ],
   }),
 });

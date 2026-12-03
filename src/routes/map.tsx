@@ -9,6 +9,12 @@ export const Route = createFileRoute("/map")({
     meta: [
       { title: "Anfahrt — FECG Dresden, Altenberger Str. 87" },
       { name: "description", content: "Adresse: Altenberger Strasse 87, 01279 Dresden. Bus 87 (Liebenauer Strasse), Tram 1 & 2 (Marienberger Strasse), kostenlose Parkplätze." },
+      { property: "og:title", content: "Anfahrt — FECG Dresden, Altenberger Str. 87" },
+      { property: "og:description", content: "Adresse: Altenberger Strasse 87, 01279 Dresden. Bus 87 (Liebenauer Strasse), Tram 1 & 2 (Marienberger Strasse), kostenlose Parkplätze." },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
+      { property: "og:image", content: "https://freieevangeliums-dresden.de/uploads/assets/___________f306492b.jpg" },
+      { name: "twitter:image", content: "https://freieevangeliums-dresden.de/uploads/assets/___________f306492b.jpg" },
     ],
   }),
 });
