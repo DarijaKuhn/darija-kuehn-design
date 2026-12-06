@@ -154,6 +154,19 @@ function Index() {
           </div>
         </div>
 
+        <div className="hero-schedule hero-schedule-christmas" aria-label={t("hero.schedule")}>
+          <div className="hs-card hs-card-christmas">
+            <div className="hs-day">{t("hero.dec24")}</div>
+            <div className="hs-time">16:00</div>
+            <div className="hs-name">{t("hero.christmasChildren")}</div>
+          </div>
+          <div className="hs-card hs-card-christmas">
+            <div className="hs-day">{t("hero.dec25")}</div>
+            <div className="hs-time">11:00</div>
+            <div className="hs-name">{t("hero.christmasFestive")}</div>
+          </div>
+        </div>
+
         <div style={{ marginTop: 20, display: "flex", gap: "1rem", flexWrap: "wrap", justifyContent: "center" }}>
           <Link to="/map" className="btn btn-primary">{t("hero.findUs")}</Link>
           <Link to="/services" className="btn btn-outline">{t("hero.servicesEvents")}</Link>
