@@ -916,3 +916,79 @@ footer a:hover { color: #fff; }
   .sermon-title { font-size: 16px; line-height: 1.3; }
   .sermon-meta { font-size: 12.5px; }
 }
+
+/* ─────── 404 ─────── */
+.notfound {
+  position: relative;
+  min-height: 100svh;
+  display: grid;
+  place-items: center;
+  padding: calc(var(--nav-h, 64px) + 48px) 24px 80px;
+  overflow: hidden;
+  background:
+    radial-gradient(1100px 520px at 50% -8%, rgba(96,165,250,.38), transparent 62%),
+    linear-gradient(180deg, #0b1520 0%, #12283f 52%, #0b1520 100%);
+}
+.notfound-card {
+  position: relative;
+  z-index: 3;
+  width: 100%;
+  max-width: 560px;
+  padding: 44px 40px 36px;
+  text-align: center;
+  display: flex; flex-direction: column; align-items: center;
+  border-radius: 32px;
+  background: rgba(255,255,255,0.72);
+  backdrop-filter: blur(28px) saturate(160%);
+  -webkit-backdrop-filter: blur(28px) saturate(160%);
+  border: 1px solid rgba(255,255,255,0.6);
+  box-shadow:
+    0 30px 80px -20px rgba(15,23,42,.45),
+    0 8px 24px -12px rgba(96,165,250,.25),
+    inset 0 1px 0 rgba(255,255,255,.9);
+}
+.notfound-code {
+  font-size: clamp(64px, 14vw, 116px);
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: -0.04em;
+  background: var(--gradient-accent);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+}
+.notfound-title { font-size: 22px; font-weight: 700; color: var(--ink); margin-top: 8px; }
+.notfound-desc { font-size: 15px; color: var(--ink-2); margin-top: 10px; max-width: 40ch; }
+.notfound-actions { margin-top: 22px; }
+.notfound-actions .btn { padding: 12px 26px; font-size: 14px; }
+.notfound-hint {
+  margin-top: 26px;
+  font-size: 12px;
+  color: #64748b;
+  text-transform: uppercase;
+  letter-spacing: .08em;
+}
+.notfound-links { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; margin-top: 12px; }
+.notfound-link {
+  padding: 8px 16px;
+  border-radius: 100px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--accent-lavender);
+  border: 1.5px solid rgba(29,78,216,.28);
+  background: rgba(255,255,255,.6);
+  transition: all .2s;
+}
+.notfound-link:hover { background: var(--gradient-accent); color: #fff; border-color: transparent; }
+@media (max-width: 767px) {
+  .notfound { --nav-h: 100px; padding-left: 16px; padding-right: 16px; padding-bottom: 48px; }
+  .notfound-card { padding: 26px 18px 22px; border-radius: 26px; }
+  .notfound-code { font-size: clamp(52px, 16vw, 76px); }
+  .notfound-title { font-size: 19px; }
+  .notfound-desc { font-size: 14px; margin-top: 8px; }
+  .notfound-actions { margin-top: 16px; }
+  .notfound-hint { margin-top: 18px; }
+  .notfound-links { margin-top: 10px; gap: 6px; }
+  .notfound-link { padding: 7px 13px; font-size: 12.5px; }
+}

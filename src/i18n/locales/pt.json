@@ -502,6 +502,8 @@
     "galleryH1": "Fotos da vida da igreja",
     "noPhotos": "Ainda não há fotos.",
     "close": "Fechar",
+    "notFoundDesc": "A página que procura não existe ou foi movida.",
+    "notFoundHelp": "Talvez uma destas páginas ajude:",
     "notFound": "Página não encontrada",
     "home": "Ir para o início",
     "error": "Algo deu errado",

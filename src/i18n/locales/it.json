@@ -502,6 +502,8 @@
     "galleryH1": "Foto dalla vita della chiesa",
     "noPhotos": "Nessuna foto caricata.",
     "close": "Chiudi",
+    "notFoundDesc": "La pagina che cerchi non esiste o è stata spostata.",
+    "notFoundHelp": "Forse una di queste pagine può aiutarti:",
     "notFound": "Pagina non trovata",
     "home": "Alla home",
     "error": "Qualcosa è andato storto",

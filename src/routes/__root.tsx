@@ -2,10 +2,8 @@ import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import {
   Outlet,
   Link,
-  Navigate,
   createRootRouteWithContext,
   useRouter,
-  useLocation,
   HeadContent,
   Scripts,
   type ErrorComponentProps,
@@ -16,26 +14,8 @@ import appCss from "../styles.css?url";
 import { SITE_LOGO_URL, selectSiteLogo } from "@/lib/site-logo";
 import { I18nProvider, useI18n, LANGS, type Lang } from "@/i18n";
 import { CookieConsent } from "@/components/CookieConsent";
+import { NotFoundPage } from "@/components/NotFoundPage";
 import { loadContent } from "@/lib/site-content";
-
-function NotFoundComponent() {
-  const pathname = useLocation({ select: (location) => location.pathname });
-  const { t } = useI18n();
-
-  if (pathname === "/index") {
-    return <Navigate to="/" replace />;
-  }
-
-  return (
-    <div style={{ minHeight: "100vh", display: "grid", placeItems: "center", padding: 24 }}>
-      <div style={{ textAlign: "center" }}>
-        <h1 style={{ fontSize: 64, margin: 0 }}>404</h1>
-        <p style={{ color: "#7a9076" }}>{t("ui.notFound")}</p>
-        <Link to="/" className="btn btn-primary" style={{ display: "inline-block", marginTop: 16 }}>{t("ui.home")}</Link>
-      </div>
-    </div>
-  );
-}
 
 function ErrorComponent({ error, reset }: ErrorComponentProps) {
   console.error(error);
@@ -137,7 +117,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
   }),
   shellComponent: RootShell,
   component: RootComponent,
-  notFoundComponent: NotFoundComponent,
+  notFoundComponent: NotFoundPage,
   errorComponent: ErrorComponent,
 });
 

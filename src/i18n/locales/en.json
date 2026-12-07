@@ -502,6 +502,8 @@
     "galleryH1": "Photos from church life",
     "noPhotos": "No photos uploaded yet.",
     "close": "Close",
+    "notFoundDesc": "The page you are looking for doesn't exist or has moved.",
+    "notFoundHelp": "Maybe one of these pages helps:",
     "notFound": "Page not found",
     "home": "Go to home page",
     "error": "Something went wrong",

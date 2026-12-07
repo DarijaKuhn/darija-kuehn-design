@@ -502,6 +502,8 @@
     "galleryH1": "Kilise yaşamından fotoğraflar",
     "noPhotos": "Henüz fotoğraf yüklenmedi.",
     "close": "Kapat",
+    "notFoundDesc": "Aradığınız sayfa mevcut değil ya da taşındı.",
+    "notFoundHelp": "Belki bu sayfalardan biri işinize yarar:",
     "notFound": "Sayfa bulunamadı",
     "home": "Ana sayfaya",
     "error": "Bir şeyler ters gitti",

@@ -502,6 +502,8 @@
     "galleryH1": "Fotografii din viața bisericii",
     "noPhotos": "Încă nu există fotografii.",
     "close": "Închide",
+    "notFoundDesc": "Pagina pe care o căutați nu există sau a fost mutată.",
+    "notFoundHelp": "Poate că una dintre aceste pagini vă ajută:",
     "notFound": "Pagina nu a fost găsită",
     "home": "La pagina principală",
     "error": "Ceva n-a mers bine",

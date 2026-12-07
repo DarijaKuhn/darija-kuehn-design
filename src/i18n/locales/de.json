@@ -502,6 +502,8 @@
     "galleryH1": "Fotos aus dem Gemeindeleben",
     "noPhotos": "Noch keine Fotos hochgeladen.",
     "close": "Schließen",
+    "notFoundDesc": "Die Seite, die Sie suchen, wurde nicht gefunden oder ist umgezogen.",
+    "notFoundHelp": "Vielleicht finden Sie hier, was Sie suchen:",
     "notFound": "Seite nicht gefunden",
     "home": "Zur Startseite",
     "error": "Etwas ist schiefgelaufen",

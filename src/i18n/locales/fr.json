@@ -502,6 +502,8 @@
     "galleryH1": "Photos de la vie de l'église",
     "noPhotos": "Aucune photo pour le moment.",
     "close": "Fermer",
+    "notFoundDesc": "La page que vous cherchez n'existe pas ou a été déplacée.",
+    "notFoundHelp": "Peut-être l'une de ces pages vous aidera :",
     "notFound": "Page introuvable",
     "home": "Retour à l'accueil",
     "error": "Une erreur s'est produite",
